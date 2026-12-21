@@ -1,0 +1,7 @@
+{
+  "send_status": 503,
+  "note": "no SMTP here, so sending fails after the code is stored",
+  "verifier_stored": true,
+  "lifetime_seconds_from_request": 600,
+  "request_ms": 168
+}

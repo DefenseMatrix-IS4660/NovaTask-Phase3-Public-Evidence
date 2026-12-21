@@ -1,0 +1,2300 @@
+P4 + P5 applied together on main 7fdce1c (P5 first, then P4), run on 21 Dec 2026, Node v20.17.0
+
+== Backend ==
+1..73
+# tests 94
+# suites 2
+# pass 94
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 22041.4159
+backend exit 0
+
+== Frontend ==
+1..18
+# tests 24
+# suites 2
+# pass 24
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1037.7164
+frontend exit 0
+
+== Full backend output ==
+
+> novatask-backend@1.0.0 test
+> node ../scripts/run-node-tests.js
+
+Skipped, does not use node:test: tests\auth.test.js
+TAP version 13
+# MongoDB Connected: 127.0.0.1
+# Subtest: T01: missing, placeholder, malformed, short and identical keys are rejected
+ok 1 - T01: missing, placeholder, malformed, short and identical keys are rejected
+  ---
+  duration_ms: 2254.3672
+  ...
+# Subtest: T01: local and Vercel entry points both fail before serving with a missing key
+ok 2 - T01: local and Vercel entry points both fail before serving with a missing key
+  ---
+  duration_ms: 5058.1677
+  ...
+# ErrorResponse: Google sign-in is unavailable
+#     at fil<repo>/backend/routes/authRoutes.js:106:17
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at trim_prefix (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:328:13)
+#     at <repo>\\backend\\node_modules\\express\\lib\\router\\index.js:286:9
+#     at Function.process_params (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:346:12)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:280:10)
+#     at Function.handle (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:175:3)
+#     at router (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:47:12)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at trim_prefix (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:328:13) {
+#   statusCode: 503
+# }
+# [0mGET /api/auth/google [31m503[0m 14.556 ms - 57[0m
+# ErrorResponse: Google sign-in is unavailable
+#     at fil<repo>/backend/routes/authRoutes.js:106:17
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at trim_prefix (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:328:13)
+#     at <repo>\\backend\\node_modules\\express\\lib\\router\\index.js:286:9
+#     at Function.process_params (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:346:12)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:280:10)
+#     at Function.handle (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:175:3)
+#     at router (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:47:12)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at trim_prefix (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:328:13) {
+#   statusCode: 503
+# }
+# [0mGET /api/auth/google/callback [31m503[0m 3.813 ms - 57[0m
+# Subtest: R1: Google sign-in and callback are disabled without configured credentials
+ok 3 - R1: Google sign-in and callback are disabled without configured credentials
+  ---
+  duration_ms: 87.3796
+  ...
+# [0mGET /api/auth/me [32m200[0m 68.777 ms - 611[0m
+# ErrorResponse: Not authorized to access this route
+#     at protect (fil<repo>/backend/middleware/authMiddleware.js:24:19)
+#     at requireAuthUnlessPublic (fil<repo>/backend/config/publicRoutes.js:38:10)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at trim_prefix (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:328:13)
+#     at <repo>\\backend\\node_modules\\express\\lib\\router\\index.js:286:9
+#     at Function.process_params (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:346:12)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:280:10)
+#     at fil<repo>/backend/node_modules/express-rate-limit/dist/index.mjs:779:7
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+#     at async fil<repo>/backend/node_modules/express-rate-limit/dist/index.mjs:663:5 {
+#   statusCode: 401
+# }
+# [0mGET /api/auth/me [33m401[0m 5.797 ms - 63[0m
+# ErrorResponse: Not authorized to access this route
+#     at protect (fil<repo>/backend/middleware/authMiddleware.js:24:19)
+#     at requireAuthUnlessPublic (fil<repo>/backend/config/publicRoutes.js:38:10)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at trim_prefix (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:328:13)
+#     at <repo>\\backend\\node_modules\\express\\lib\\router\\index.js:286:9
+#     at Function.process_params (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:346:12)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:280:10)
+#     at fil<repo>/backend/node_modules/express-rate-limit/dist/index.mjs:779:7
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+#     at async fil<repo>/backend/node_modules/express-rate-limit/dist/index.mjs:663:5 {
+#   statusCode: 401
+# }
+# [0mGET /api/auth/me [33m401[0m 4.994 ms - 63[0m
+# ErrorResponse: Not authorized to access this route
+#     at protect (fil<repo>/backend/middleware/authMiddleware.js:24:19)
+#     at requireAuthUnlessPublic (fil<repo>/backend/config/publicRoutes.js:38:10)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at trim_prefix (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:328:13)
+#     at <repo>\\backend\\node_modules\\express\\lib\\router\\index.js:286:9
+#     at Function.process_params (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:346:12)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:280:10)
+#     at fil<repo>/backend/node_modules/express-rate-limit/dist/index.mjs:779:7
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+#     at async fil<repo>/backend/node_modules/express-rate-limit/dist/index.mjs:663:5 {
+#   statusCode: 401
+# }
+# [0mGET /api/auth/me [33m401[0m 5.491 ms - 63[0m
+# ErrorResponse: Not authorized to access this route
+#     at protect (fil<repo>/backend/middleware/authMiddleware.js:24:19)
+#     at requireAuthUnlessPublic (fil<repo>/backend/config/publicRoutes.js:38:10)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at trim_prefix (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:328:13)
+#     at <repo>\\backend\\node_modules\\express\\lib\\router\\index.js:286:9
+#     at Function.process_params (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:346:12)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:280:10)
+#     at fil<repo>/backend/node_modules/express-rate-limit/dist/index.mjs:779:7
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+#     at async fil<repo>/backend/node_modules/express-rate-limit/dist/index.mjs:663:5 {
+#   statusCode: 401
+# }
+# [0mGET /api/auth/me [33m401[0m 6.381 ms - 63[0m
+# ErrorResponse: Not authorized to access this route
+#     at protect (fil<repo>/backend/middleware/authMiddleware.js:24:19)
+#     at requireAuthUnlessPublic (fil<repo>/backend/config/publicRoutes.js:38:10)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at trim_prefix (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:328:13)
+#     at <repo>\\backend\\node_modules\\express\\lib\\router\\index.js:286:9
+#     at Function.process_params (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:346:12)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:280:10)
+#     at fil<repo>/backend/node_modules/express-rate-limit/dist/index.mjs:779:7
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+#     at async fil<repo>/backend/node_modules/express-rate-limit/dist/index.mjs:663:5 {
+#   statusCode: 401
+# }
+# [0mGET /api/auth/me [33m401[0m 6.202 ms - 63[0m
+# ErrorResponse: Not authorized to access this route
+#     at protect (fil<repo>/backend/middleware/authMiddleware.js:24:19)
+#     at requireAuthUnlessPublic (fil<repo>/backend/config/publicRoutes.js:38:10)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at trim_prefix (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:328:13)
+#     at <repo>\\backend\\node_modules\\express\\lib\\router\\index.js:286:9
+#     at Function.process_params (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:346:12)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:280:10)
+#     at fil<repo>/backend/node_modules/express-rate-limit/dist/index.mjs:779:7
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+#     at async fil<repo>/backend/node_modules/express-rate-limit/dist/index.mjs:663:5 {
+#   statusCode: 401
+# }
+# [0mGET /api/auth/me [33m401[0m 5.246 ms - 63[0m
+# ErrorResponse: Not authorized to access this route
+#     at protect (fil<repo>/backend/middleware/authMiddleware.js:24:19)
+#     at requireAuthUnlessPublic (fil<repo>/backend/config/publicRoutes.js:38:10)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at trim_prefix (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:328:13)
+#     at <repo>\\backend\\node_modules\\express\\lib\\router\\index.js:286:9
+#     at Function.process_params (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:346:12)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:280:10)
+#     at fil<repo>/backend/node_modules/express-rate-limit/dist/index.mjs:779:7
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+#     at async fil<repo>/backend/node_modules/express-rate-limit/dist/index.mjs:663:5 {
+#   statusCode: 401
+# }
+# [0mGET /api/auth/me [33m401[0m 4.560 ms - 63[0m
+# ErrorResponse: Not authorized to access this route
+#     at protect (fil<repo>/backend/middleware/authMiddleware.js:24:19)
+#     at requireAuthUnlessPublic (fil<repo>/backend/config/publicRoutes.js:38:10)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at trim_prefix (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:328:13)
+#     at <repo>\\backend\\node_modules\\express\\lib\\router\\index.js:286:9
+#     at Function.process_params (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:346:12)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:280:10)
+#     at fil<repo>/backend/node_modules/express-rate-limit/dist/index.mjs:779:7
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+#     at async fil<repo>/backend/node_modules/express-rate-limit/dist/index.mjs:663:5 {
+#   statusCode: 401
+# }
+# [0mGET /api/auth/me [33m401[0m 4.734 ms - 63[0m
+# Subtest: T02: the protected API accepts a valid access token and rejects invalid credentials
+ok 4 - T02: the protected API accepts a valid access token and rejects invalid credentials
+  ---
+  duration_ms: 192.0102
+  ...
+# ErrorResponse: Invalid refresh token
+#     at refresh (fil<repo>/backend/controllers/authController.js:477:19)
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+#   statusCode: 401
+# }
+# [0mPOST /api/auth/refresh [33m401[0m 13.167 ms - 49[0m
+# Subtest: T02: refresh rejects incorrect purpose even with a valid signature and stored hash
+ok 5 - T02: refresh rejects incorrect purpose even with a valid signature and stored hash
+  ---
+  duration_ms: 52.5379
+  ...
+# ErrorResponse: Not authorized to access this route
+#     at protect (fil<repo>/backend/middleware/authMiddleware.js:24:19)
+#     at requireAuthUnlessPublic (fil<repo>/backend/config/publicRoutes.js:38:10)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at trim_prefix (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:328:13)
+#     at <repo>\\backend\\node_modules\\express\\lib\\router\\index.js:286:9
+#     at Function.process_params (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:346:12)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:280:10)
+#     at fil<repo>/backend/node_modules/express-rate-limit/dist/index.mjs:779:7
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+#     at async fil<repo>/backend/node_modules/express-rate-limit/dist/index.mjs:663:5 {
+#   statusCode: 401
+# }
+# [0mGET /api/auth/me [33m401[0m 4.753 ms - 63[0m
+# ErrorResponse: Invalid refresh token
+#     at refresh (fil<repo>/backend/controllers/authController.js:477:19)
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+#   statusCode: 401
+# }
+# [0mPOST /api/auth/refresh [33m401[0m 9.725 ms - 49[0m
+# [0mPOST /api/auth/login/send-otp [32m200[0m 26.429 ms - 91[0m
+# [0mPOST /api/auth/login/verify-otp [32m200[0m 28.168 ms - 377[0m
+# [0mGET /api/auth/me [32m200[0m 19.327 ms - 611[0m
+# [0mPOST /api/auth/refresh [32m200[0m 12.417 ms - 262[0m
+# Subtest: R1 rotation drill: revoke old sessions, rotate keys and sign in again
+ok 6 - R1 rotation drill: revoke old sessions, rotate keys and sign in again
+  ---
+  duration_ms: 2520.5843
+  ...
+# MongoDB Connected: 127.0.0.1
+# ErrorResponse: Not authorized to access this route
+#     at protect (fil<repo>/backend/middleware/authMiddleware.js:18:17)
+#     at requireAuthUnlessPublic (fil<repo>/backend/config/publicRoutes.js:38:10)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at trim_prefix (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:328:13)
+#     at <repo>\\backend\\node_modules\\express\\lib\\router\\index.js:286:9
+#     at Function.process_params (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:346:12)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:280:10)
+#     at fil<repo>/backend/node_modules/express-rate-limit/dist/index.mjs:779:7
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+#     at async fil<repo>/backend/node_modules/express-rate-limit/dist/index.mjs:663:5 {
+#   statusCode: 401
+# }
+# [0mPOST /api/auth/oauth-mock [33m401[0m 20.018 ms - 63[0m
+# ErrorResponse: Route not found: /api/auth/oauth-mock
+#     at fil<repo>/backend/server.js:98:8
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at trim_prefix (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:328:13)
+#     at <repo>\\backend\\node_modules\\express\\lib\\router\\index.js:286:9
+#     at Function.process_params (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:346:12)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:280:10)
+#     at <repo>\\backend\\node_modules\\express\\lib\\router\\index.js:646:15
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:265:14)
+#     at Function.handle (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:175:3)
+#     at router (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:47:12) {
+#   statusCode: 404
+# }
+# [0mPOST /api/auth/oauth-mock [33m404[0m 30.190 ms - 65[0m
+# Subtest: R2 / ISP-02 Authentication and Sessions
+    # Subtest: T04: mock OAuth route (/api/auth/oauth-mock) is removed and returns 404
+    ok 1 - T04: mock OAuth route (/api/auth/oauth-mock) is removed and returns 404
+      ---
+      duration_ms: 292.0642
+      ...
+# [0mGET /api/auth/google [36m302[0m 22.471 ms - 0[0m
+# ErrorResponse: Invalid or expired OAuth state
+#     at verifyOAuthState (fil<repo>/backend/routes/authRoutes.js:75:19)
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+#   statusCode: 403
+# }
+# [0mGET /api/auth/google/callback?code=<redacted> [33m403[0m 27.112 ms - 58[0m
+# ErrorResponse: Invalid or expired OAuth state
+#     at verifyOAuthState (fil<repo>/backend/routes/authRoutes.js:75:19)
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+#   statusCode: 403
+# }
+# [0mGET /api/auth/google/callback?code=<redacted>&state=<redacted> [33m403[0m 23.902 ms - 58[0m
+# ErrorResponse: Invalid or expired OAuth state
+#     at verifyOAuthState (fil<repo>/backend/routes/authRoutes.js:94:19)
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+#   statusCode: 403
+# }
+# [0mGET /api/auth/google/callback?code=<redacted>&state=<redacted> [33m403[0m 35.140 ms - 58[0m
+# [0mGET /api/auth/google/callback?code=<redacted>&state=<redacted> [36m302[0m 82.034 ms - 49[0m
+# ErrorResponse: Invalid or expired OAuth state
+#     at verifyOAuthState (fil<repo>/backend/routes/authRoutes.js:94:19)
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+#   statusCode: 403
+# }
+# [0mGET /api/auth/google/callback?code=<redacted>&state=<redacted> [33m403[0m 24.449 ms - 58[0m
+    # Subtest: T04: Google OAuth initiation issues a random state tied to a browser cookie and accepts it once
+    ok 2 - T04: Google OAuth initiation issues a random state tied to a browser cookie and accepts it once
+      ---
+      duration_ms: 278.682
+      ...
+# ErrorResponse: Invalid or expired OAuth state
+#     at verifyOAuthState (fil<repo>/backend/routes/authRoutes.js:94:19)
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+#   statusCode: 403
+# }
+# [0mGET /api/auth/google/callback?code=<redacted>&state=<redacted> [33m403[0m 25.364 ms - 58[0m
+    # Subtest: T04: expired OAuth state is rejected
+    ok 3 - T04: expired OAuth state is rejected
+      ---
+      duration_ms: 61.1203
+      ...
+    # Subtest: T04: Passport finds returning users by Google ID, rejects Google ID mismatch, and requires verified email
+    ok 4 - T04: Passport finds returning users by Google ID, rejects Google ID mismatch, and requires verified email
+      ---
+      duration_ms: 199.3523
+      ...
+# [0mGET /api/auth/google [36m302[0m 16.227 ms - 0[0m
+# [0mGET /api/auth/google/callback?code=<redacted>&state=<redacted> [36m302[0m 42.948 ms - 67[0m
+# [0mGET /api/auth/google [36m302[0m 14.817 ms - 0[0m
+# [0mGET /api/auth/google/callback?code=<redacted>&state=<redacted> [36m302[0m 61.741 ms - 67[0m
+    # Subtest: T04: mismatched or unverified Google account redirects to failureRedirect instead of returning 500
+    ok 5 - T04: mismatched or unverified Google account redirects to failureRedirect instead of returning 500
+      ---
+      duration_ms: 198.6492
+      ...
+    # Subtest: T04: removed mock OAuth route issues no token or cookie in a production build, signed out (401) or signed in (404)
+    ok 6 - T04: removed mock OAuth route issues no token or cookie in a production build, signed out (401) or signed in (404)
+      ---
+      duration_ms: 2822.6799
+      ...
+# ErrorResponse: Not authorized to access this route
+#     at protect (fil<repo>/backend/middleware/authMiddleware.js:18:17)
+#     at requireAuthUnlessPublic (fil<repo>/backend/config/publicRoutes.js:38:10)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at trim_prefix (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:328:13)
+#     at <repo>\\backend\\node_modules\\express\\lib\\router\\index.js:286:9
+#     at Function.process_params (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:346:12)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:280:10)
+#     at fil<repo>/backend/node_modules/express-rate-limit/dist/index.mjs:779:7
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+#     at async fil<repo>/backend/node_modules/express-rate-limit/dist/index.mjs:663:5 {
+#   statusCode: 401
+# }
+# [0mPOST /api/auth/logout [33m401[0m 7.160 ms - 63[0m
+# ErrorResponse: Not authorized to access this route
+#     at protect (fil<repo>/backend/middleware/authMiddleware.js:18:17)
+#     at requireAuthUnlessPublic (fil<repo>/backend/config/publicRoutes.js:38:10)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at trim_prefix (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:328:13)
+#     at <repo>\\backend\\node_modules\\express\\lib\\router\\index.js:286:9
+#     at Function.process_params (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:346:12)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:280:10)
+#     at fil<repo>/backend/node_modules/express-rate-limit/dist/index.mjs:779:7
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+#     at async fil<repo>/backend/node_modules/express-rate-limit/dist/index.mjs:663:5 {
+#   statusCode: 401
+# }
+# [0mGET /api/auth/me [33m401[0m 5.705 ms - 63[0m
+# ErrorResponse: Not authorized to access this route
+#     at protect (fil<repo>/backend/middleware/authMiddleware.js:18:17)
+#     at requireAuthUnlessPublic (fil<repo>/backend/config/publicRoutes.js:38:10)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at trim_prefix (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:328:13)
+#     at <repo>\\backend\\node_modules\\express\\lib\\router\\index.js:286:9
+#     at Function.process_params (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:346:12)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:280:10)
+#     at fil<repo>/backend/node_modules/express-rate-limit/dist/index.mjs:779:7
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+#     at async fil<repo>/backend/node_modules/express-rate-limit/dist/index.mjs:663:5 {
+#   statusCode: 401
+# }
+# [0mGET /api/tasks [33m401[0m 5.503 ms - 63[0m
+# ErrorResponse: Not authorized to access this route
+#     at protect (fil<repo>/backend/middleware/authMiddleware.js:18:17)
+#     at requireAuthUnlessPublic (fil<repo>/backend/config/publicRoutes.js:38:10)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at trim_prefix (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:328:13)
+#     at <repo>\\backend\\node_modules\\express\\lib\\router\\index.js:286:9
+#     at Function.process_params (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:346:12)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:280:10)
+#     at fil<repo>/backend/node_modules/express-rate-limit/dist/index.mjs:779:7
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+#     at async fil<repo>/backend/node_modules/express-rate-limit/dist/index.mjs:663:5 {
+#   statusCode: 401
+# }
+# [0mPOST /api/tasks [33m401[0m 5.649 ms - 63[0m
+# ErrorResponse: Not authorized to access this route
+#     at protect (fil<repo>/backend/middleware/authMiddleware.js:18:17)
+#     at requireAuthUnlessPublic (fil<repo>/backend/config/publicRoutes.js:38:10)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at trim_prefix (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:328:13)
+#     at <repo>\\backend\\node_modules\\express\\lib\\router\\index.js:286:9
+#     at Function.process_params (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:346:12)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:280:10)
+#     at fil<repo>/backend/node_modules/express-rate-limit/dist/index.mjs:779:7
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+#     at async fil<repo>/backend/node_modules/express-rate-limit/dist/index.mjs:663:5 {
+#   statusCode: 401
+# }
+# [0mPOST /api/tasks/bulk [33m401[0m 6.127 ms - 63[0m
+# ErrorResponse: Not authorized to access this route
+#     at protect (fil<repo>/backend/middleware/authMiddleware.js:18:17)
+#     at requireAuthUnlessPublic (fil<repo>/backend/config/publicRoutes.js:38:10)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at trim_prefix (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:328:13)
+#     at <repo>\\backend\\node_modules\\express\\lib\\router\\index.js:286:9
+#     at Function.process_params (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:346:12)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:280:10)
+#     at fil<repo>/backend/node_modules/express-rate-limit/dist/index.mjs:779:7
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+#     at async fil<repo>/backend/node_modules/express-rate-limit/dist/index.mjs:663:5 {
+#   statusCode: 401
+# }
+# [0mGET /api/tasks/ai-suggest [33m401[0m 6.633 ms - 63[0m
+# ErrorResponse: Not authorized to access this route
+#     at protect (fil<repo>/backend/middleware/authMiddleware.js:18:17)
+#     at requireAuthUnlessPublic (fil<repo>/backend/config/publicRoutes.js:38:10)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at trim_prefix (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:328:13)
+#     at <repo>\\backend\\node_modules\\express\\lib\\router\\index.js:286:9
+#     at Function.process_params (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:346:12)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:280:10)
+#     at fil<repo>/backend/node_modules/express-rate-limit/dist/index.mjs:779:7
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+#     at async fil<repo>/backend/node_modules/express-rate-limit/dist/index.mjs:663:5 {
+#   statusCode: 401
+# }
+# [0mPUT /api/tasks/000000000000000000000000 [33m401[0m 5.838 ms - 63[0m
+# ErrorResponse: Not authorized to access this route
+#     at protect (fil<repo>/backend/middleware/authMiddleware.js:18:17)
+#     at requireAuthUnlessPublic (fil<repo>/backend/config/publicRoutes.js:38:10)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at trim_prefix (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:328:13)
+#     at <repo>\\backend\\node_modules\\express\\lib\\router\\index.js:286:9
+#     at Function.process_params (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:346:12)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:280:10)
+#     at fil<repo>/backend/node_modules/express-rate-limit/dist/index.mjs:779:7
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+#     at async fil<repo>/backend/node_modules/express-rate-limit/dist/index.mjs:663:5 {
+#   statusCode: 401
+# }
+# [0mDELETE /api/tasks/000000000000000000000000 [33m401[0m 5.608 ms - 63[0m
+# ErrorResponse: Not authorized to access this route
+#     at protect (fil<repo>/backend/middleware/authMiddleware.js:18:17)
+#     at requireAuthUnlessPublic (fil<repo>/backend/config/publicRoutes.js:38:10)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at trim_prefix (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:328:13)
+#     at <repo>\\backend\\node_modules\\express\\lib\\router\\index.js:286:9
+#     at Function.process_params (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:346:12)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:280:10)
+#     at fil<repo>/backend/node_modules/express-rate-limit/dist/index.mjs:779:7
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+#     at async fil<repo>/backend/node_modules/express-rate-limit/dist/index.mjs:663:5 {
+#   statusCode: 401
+# }
+# [0mPUT /api/users/profile [33m401[0m 6.820 ms - 63[0m
+# ErrorResponse: Not authorized to access this route
+#     at protect (fil<repo>/backend/middleware/authMiddleware.js:18:17)
+#     at requireAuthUnlessPublic (fil<repo>/backend/config/publicRoutes.js:38:10)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at trim_prefix (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:328:13)
+#     at <repo>\\backend\\node_modules\\express\\lib\\router\\index.js:286:9
+#     at Function.process_params (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:346:12)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:280:10)
+#     at fil<repo>/backend/node_modules/express-rate-limit/dist/index.mjs:779:7
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+#     at async fil<repo>/backend/node_modules/express-rate-limit/dist/index.mjs:663:5 {
+#   statusCode: 401
+# }
+# [0mDELETE /api/users [33m401[0m 7.249 ms - 63[0m
+# ErrorResponse: Not authorized to access this route
+#     at protect (fil<repo>/backend/middleware/authMiddleware.js:18:17)
+#     at requireAuthUnlessPublic (fil<repo>/backend/config/publicRoutes.js:38:10)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at trim_prefix (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:328:13)
+#     at <repo>\\backend\\node_modules\\express\\lib\\router\\index.js:286:9
+#     at Function.process_params (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:346:12)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:280:10)
+#     at fil<repo>/backend/node_modules/express-rate-limit/dist/index.mjs:779:7
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+#     at async fil<repo>/backend/node_modules/express-rate-limit/dist/index.mjs:663:5 {
+#   statusCode: 401
+# }
+# [0mPUT /api/users/settings [33m401[0m 5.197 ms - 63[0m
+# ErrorResponse: Not authorized to access this route
+#     at protect (fil<repo>/backend/middleware/authMiddleware.js:18:17)
+#     at requireAuthUnlessPublic (fil<repo>/backend/config/publicRoutes.js:38:10)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at trim_prefix (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:328:13)
+#     at <repo>\\backend\\node_modules\\express\\lib\\router\\index.js:286:9
+#     at Function.process_params (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:346:12)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:280:10)
+#     at fil<repo>/backend/node_modules/express-rate-limit/dist/index.mjs:779:7
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+#     at async fil<repo>/backend/node_modules/express-rate-limit/dist/index.mjs:663:5 {
+#   statusCode: 401
+# }
+# [0mPUT /api/users/settings/members [33m401[0m 7.214 ms - 63[0m
+# ErrorResponse: Not authorized to access this route
+#     at protect (fil<repo>/backend/middleware/authMiddleware.js:18:17)
+#     at requireAuthUnlessPublic (fil<repo>/backend/config/publicRoutes.js:38:10)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at trim_prefix (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:328:13)
+#     at <repo>\\backend\\node_modules\\express\\lib\\router\\index.js:286:9
+#     at Function.process_params (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:346:12)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:280:10)
+#     at fil<repo>/backend/node_modules/express-rate-limit/dist/index.mjs:779:7
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+#     at async fil<repo>/backend/node_modules/express-rate-limit/dist/index.mjs:663:5 {
+#   statusCode: 401
+# }
+# [0mGET /api/users/activities [33m401[0m 5.778 ms - 63[0m
+# ErrorResponse: Not authorized to access this route
+#     at protect (fil<repo>/backend/middleware/authMiddleware.js:18:17)
+#     at requireAuthUnlessPublic (fil<repo>/backend/config/publicRoutes.js:38:10)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at trim_prefix (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:328:13)
+#     at <repo>\\backend\\node_modules\\express\\lib\\router\\index.js:286:9
+#     at Function.process_params (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:346:12)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:280:10)
+#     at fil<repo>/backend/node_modules/express-rate-limit/dist/index.mjs:779:7
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+#     at async fil<repo>/backend/node_modules/express-rate-limit/dist/index.mjs:663:5 {
+#   statusCode: 401
+# }
+# [0mGET /api/users/notifications [33m401[0m 5.809 ms - 63[0m
+# ErrorResponse: Not authorized to access this route
+#     at protect (fil<repo>/backend/middleware/authMiddleware.js:18:17)
+#     at requireAuthUnlessPublic (fil<repo>/backend/config/publicRoutes.js:38:10)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at trim_prefix (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:328:13)
+#     at <repo>\\backend\\node_modules\\express\\lib\\router\\index.js:286:9
+#     at Function.process_params (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:346:12)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:280:10)
+#     at fil<repo>/backend/node_modules/express-rate-limit/dist/index.mjs:779:7
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+#     at async fil<repo>/backend/node_modules/express-rate-limit/dist/index.mjs:663:5 {
+#   statusCode: 401
+# }
+# [0mDELETE /api/users/notifications/000000000000000000000000 [33m401[0m 5.807 ms - 63[0m
+# ErrorResponse: Not authorized to access this route
+#     at protect (fil<repo>/backend/middleware/authMiddleware.js:18:17)
+#     at requireAuthUnlessPublic (fil<repo>/backend/config/publicRoutes.js:38:10)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at trim_prefix (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:328:13)
+#     at <repo>\\backend\\node_modules\\express\\lib\\router\\index.js:286:9
+#     at Function.process_params (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:346:12)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:280:10)
+#     at fil<repo>/backend/node_modules/express-rate-limit/dist/index.mjs:779:7
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+#     at async fil<repo>/backend/node_modules/express-rate-limit/dist/index.mjs:663:5 {
+#   statusCode: 401
+# }
+# [0mPUT /api/users/notifications/000000000000000000000000/read [33m401[0m 6.037 ms - 63[0m
+# ErrorResponse: Not authorized to access this route
+#     at protect (fil<repo>/backend/middleware/authMiddleware.js:18:17)
+#     at requireAuthUnlessPublic (fil<repo>/backend/config/publicRoutes.js:38:10)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at trim_prefix (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:328:13)
+#     at <repo>\\backend\\node_modules\\express\\lib\\router\\index.js:286:9
+#     at Function.process_params (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:346:12)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:280:10)
+#     at fil<repo>/backend/node_modules/express-rate-limit/dist/index.mjs:779:7
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+#     at async fil<repo>/backend/node_modules/express-rate-limit/dist/index.mjs:663:5 {
+#   statusCode: 401
+# }
+# [0mPOST /api/voice/process [33m401[0m 6.854 ms - 63[0m
+# ErrorResponse: Not authorized to access this route
+#     at protect (fil<repo>/backend/middleware/authMiddleware.js:18:17)
+#     at requireAuthUnlessPublic (fil<repo>/backend/config/publicRoutes.js:38:10)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at trim_prefix (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:328:13)
+#     at <repo>\\backend\\node_modules\\express\\lib\\router\\index.js:286:9
+#     at Function.process_params (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:346:12)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:280:10)
+#     at fil<repo>/backend/node_modules/express-rate-limit/dist/index.mjs:779:7
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+#     at async fil<repo>/backend/node_modules/express-rate-limit/dist/index.mjs:663:5 {
+#   statusCode: 401
+# }
+# [0mPOST /api/voice/000000000000000000000000/confirm [33m401[0m 6.114 ms - 63[0m
+# ErrorResponse: Not authorized to access this route
+#     at protect (fil<repo>/backend/middleware/authMiddleware.js:18:17)
+#     at requireAuthUnlessPublic (fil<repo>/backend/config/publicRoutes.js:38:10)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at trim_prefix (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:328:13)
+#     at <repo>\\backend\\node_modules\\express\\lib\\router\\index.js:286:9
+#     at Function.process_params (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:346:12)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:280:10)
+#     at fil<repo>/backend/node_modules/express-rate-limit/dist/index.mjs:779:7
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+#     at async fil<repo>/backend/node_modules/express-rate-limit/dist/index.mjs:663:5 {
+#   statusCode: 401
+# }
+# [0mPOST /api/voice/000000000000000000000000/cancel [33m401[0m 5.790 ms - 63[0m
+# ErrorResponse: Not authorized to access this route
+#     at protect (fil<repo>/backend/middleware/authMiddleware.js:18:17)
+#     at requireAuthUnlessPublic (fil<repo>/backend/config/publicRoutes.js:38:10)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at trim_prefix (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:328:13)
+#     at <repo>\\backend\\node_modules\\express\\lib\\router\\index.js:286:9
+#     at Function.process_params (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:346:12)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:280:10)
+#     at fil<repo>/backend/node_modules/express-rate-limit/dist/index.mjs:779:7
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+#     at async fil<repo>/backend/node_modules/express-rate-limit/dist/index.mjs:663:5 {
+#   statusCode: 401
+# }
+# [0mGET /api/unlisted-endpoint [33m401[0m 4.872 ms - 63[0m
+# [0mGET / [32m200[0m 0.524 ms - 69[0m
+    # Subtest: T05: every route outside publicRoutes returns 401 without a token, and voice stays off the list
+    ok 7 - T05: every route outside publicRoutes returns 401 without a token, and voice stays off the list
+      ---
+      duration_ms: 215.2741
+      ...
+    # Subtest: T06: refresh tokens expire after 7 days and carry a unique random token ID
+    ok 8 - T06: refresh tokens expire after 7 days and carry a unique random token ID
+      ---
+      duration_ms: 20.6223
+      ...
+# [0mPOST /api/auth/refresh [32m200[0m 60.150 ms - 273[0m
+# ErrorResponse: Token is not active or user not found
+#     at refresh (fil<repo>/backend/controllers/authController.js:521:19)
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+#   statusCode: 401
+# }
+# [0mPOST /api/auth/refresh [33m401[0m 117.490 ms - 65[0m
+# ErrorResponse: Token is not active or user not found
+#     at refresh (fil<repo>/backend/controllers/authController.js:521:19)
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+#   statusCode: 401
+# }
+# [0mPOST /api/auth/refresh [33m401[0m 120.773 ms - 65[0m
+# ErrorResponse: Token is not active or user not found
+#     at refresh (fil<repo>/backend/controllers/authController.js:521:19)
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+#   statusCode: 401
+# }
+# [0mPOST /api/auth/refresh [33m401[0m 124.659 ms - 65[0m
+# ErrorResponse: Token is not active or user not found
+#     at refresh (fil<repo>/backend/controllers/authController.js:521:19)
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+#   statusCode: 401
+# }
+# [0mPOST /api/auth/refresh [33m401[0m 123.449 ms - 65[0m
+# ErrorResponse: Token is not active or user not found
+#     at refresh (fil<repo>/backend/controllers/authController.js:521:19)
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+#   statusCode: 401
+# }
+# [0mPOST /api/auth/refresh [33m401[0m 128.154 ms - 65[0m
+# ErrorResponse: Token is not active or user not found
+#     at refresh (fil<repo>/backend/controllers/authController.js:521:19)
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+#   statusCode: 401
+# }
+# [0mPOST /api/auth/refresh [33m401[0m 129.211 ms - 65[0m
+# ErrorResponse: Token is not active or user not found
+#     at refresh (fil<repo>/backend/controllers/authController.js:521:19)
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+#   statusCode: 401
+# }
+# [0mPOST /api/auth/refresh [33m401[0m 134.688 ms - 65[0m
+# ErrorResponse: Token is not active or user not found
+#     at refresh (fil<repo>/backend/controllers/authController.js:521:19)
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+#   statusCode: 401
+# }
+# [0mPOST /api/auth/refresh [33m401[0m 135.248 ms - 65[0m
+# ErrorResponse: Token is not active or user not found
+#     at refresh (fil<repo>/backend/controllers/authController.js:521:19)
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+#   statusCode: 401
+# }
+# [0mPOST /api/auth/refresh [33m401[0m 144.346 ms - 65[0m
+# [0mPOST /api/auth/refresh [32m200[0m 22.788 ms - 273[0m
+    # Subtest: T06: simultaneous refreshes allow only one winner and record failures as security events
+    ok 9 - T06: simultaneous refreshes allow only one winner and record failures as security events
+      ---
+      duration_ms: 244.7615
+      ...
+# ErrorResponse: No refresh token provided
+#     at refresh (fil<repo>/backend/controllers/authController.js:465:19)
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+#   statusCode: 401
+# }
+# [0mPOST /api/auth/refresh [33m401[0m 18.718 ms - 53[0m
+# ErrorResponse: Invalid refresh token
+#     at refresh (fil<repo>/backend/controllers/authController.js:477:19)
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+#   statusCode: 401
+# }
+# [0mPOST /api/auth/refresh [33m401[0m 16.384 ms - 49[0m
+# ErrorResponse: Invalid refresh token
+#     at refresh (fil<repo>/backend/controllers/authController.js:477:19)
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+#   statusCode: 401
+# }
+# [0mPOST /api/auth/refresh [33m401[0m 17.035 ms - 49[0m
+# ErrorResponse: Token is not active or user not found
+#     at refresh (fil<repo>/backend/controllers/authController.js:521:19)
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+#   statusCode: 401
+# }
+# [0mPOST /api/auth/refresh [33m401[0m 22.745 ms - 65[0m
+    # Subtest: T06: refresh failures (missing, invalid, inactive token) return 401 and record security events
+    ok 10 - T06: refresh failures (missing, invalid, inactive token) return 401 and record security events
+      ---
+      duration_ms: 105.6399
+      ...
+# ErrorResponse: No refresh token provided
+#     at refresh (fil<repo>/backend/controllers/authController.js:465:19)
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+#   statusCode: 401
+# }
+# [0mPOST /api/auth/refresh [33m401[0m 17.565 ms - 53[0m
+# ErrorResponse: No refresh token provided
+#     at refresh (fil<repo>/backend/controllers/authController.js:465:19)
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+#   statusCode: 401
+# }
+# [0mPOST /api/auth/refresh [33m401[0m 14.935 ms - 53[0m
+# ErrorResponse: No refresh token provided
+#     at refresh (fil<repo>/backend/controllers/authController.js:465:19)
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+#   statusCode: 401
+# }
+# [0mPOST /api/auth/refresh [33m401[0m 15.955 ms - 53[0m
+# ErrorResponse: No refresh token provided
+#     at refresh (fil<repo>/backend/controllers/authController.js:465:19)
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+#   statusCode: 401
+# }
+# [0mPOST /api/auth/refresh [33m401[0m 15.630 ms - 53[0m
+# ErrorResponse: No refresh token provided
+#     at refresh (fil<repo>/backend/controllers/authController.js:465:19)
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+#   statusCode: 401
+# }
+# [0mPOST /api/auth/refresh [33m401[0m 15.760 ms - 53[0m
+# ErrorResponse: No refresh token provided
+#     at refresh (fil<repo>/backend/controllers/authController.js:465:19)
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+#   statusCode: 401
+# }
+# [0mPOST /api/auth/refresh [33m401[0m 16.633 ms - 53[0m
+# ErrorResponse: No refresh token provided
+#     at refresh (fil<repo>/backend/controllers/authController.js:465:19)
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+#   statusCode: 401
+# }
+# [0mPOST /api/auth/refresh [33m401[0m 15.794 ms - 53[0m
+# ErrorResponse: No refresh token provided
+#     at refresh (fil<repo>/backend/controllers/authController.js:465:19)
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+#   statusCode: 401
+# }
+# [0mPOST /api/auth/refresh [33m401[0m 15.017 ms - 53[0m
+# ErrorResponse: No refresh token provided
+#     at refresh (fil<repo>/backend/controllers/authController.js:465:19)
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+#   statusCode: 401
+# }
+# [0mPOST /api/auth/refresh [33m401[0m 15.692 ms - 53[0m
+# ErrorResponse: No refresh token provided
+#     at refresh (fil<repo>/backend/controllers/authController.js:465:19)
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+#   statusCode: 401
+# }
+# [0mPOST /api/auth/refresh [33m401[0m 16.734 ms - 53[0m
+# ErrorResponse: No refresh token provided
+#     at refresh (fil<repo>/backend/controllers/authController.js:465:19)
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+#   statusCode: 401
+# }
+# [0mPOST /api/auth/refresh [33m401[0m 17.343 ms - 53[0m
+# ErrorResponse: No refresh token provided
+#     at refresh (fil<repo>/backend/controllers/authController.js:465:19)
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+#   statusCode: 401
+# }
+# [0mPOST /api/auth/refresh [33m401[0m 19.064 ms - 53[0m
+# ErrorResponse: No refresh token provided
+#     at refresh (fil<repo>/backend/controllers/authController.js:465:19)
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+#   statusCode: 401
+# }
+# [0mPOST /api/auth/refresh [33m401[0m 18.033 ms - 53[0m
+# ErrorResponse: No refresh token provided
+#     at refresh (fil<repo>/backend/controllers/authController.js:465:19)
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+#   statusCode: 401
+# }
+# [0mPOST /api/auth/refresh [33m401[0m 16.854 ms - 53[0m
+# ErrorResponse: No refresh token provided
+#     at refresh (fil<repo>/backend/controllers/authController.js:465:19)
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+#   statusCode: 401
+# }
+# [0mPOST /api/auth/refresh [33m401[0m 19.329 ms - 53[0m
+# ErrorResponse: No refresh token provided
+#     at refresh (fil<repo>/backend/controllers/authController.js:465:19)
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+#   statusCode: 401
+# }
+# [0mPOST /api/auth/refresh [33m401[0m 17.841 ms - 53[0m
+# ErrorResponse: No refresh token provided
+#     at refresh (fil<repo>/backend/controllers/authController.js:465:19)
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+#   statusCode: 401
+# }
+# [0mPOST /api/auth/refresh [33m401[0m 18.718 ms - 53[0m
+# ErrorResponse: No refresh token provided
+#     at refresh (fil<repo>/backend/controllers/authController.js:465:19)
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+#   statusCode: 401
+# }
+# [0mPOST /api/auth/refresh [33m401[0m 14.908 ms - 53[0m
+# ErrorResponse: No refresh token provided
+#     at refresh (fil<repo>/backend/controllers/authController.js:465:19)
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+#   statusCode: 401
+# }
+# [0mPOST /api/auth/refresh [33m401[0m 13.314 ms - 53[0m
+# ErrorResponse: No refresh token provided
+#     at refresh (fil<repo>/backend/controllers/authController.js:465:19)
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+#   statusCode: 401
+# }
+# [0mPOST /api/auth/refresh [33m401[0m 13.556 ms - 53[0m
+# [0mPOST /api/auth/refresh [33m429[0m 9.221 ms - 107[0m
+# ErrorResponse: Invalid or expired OAuth state
+#     at verifyOAuthState (fil<repo>/backend/routes/authRoutes.js:75:19)
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+#   statusCode: 403
+# }
+# [0mGET /api/auth/google/callback [33m403[0m 17.793 ms - 58[0m
+# ErrorResponse: Invalid or expired OAuth state
+#     at verifyOAuthState (fil<repo>/backend/routes/authRoutes.js:75:19)
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+#   statusCode: 403
+# }
+# [0mGET /api/auth/google/callback [33m403[0m 15.649 ms - 58[0m
+# ErrorResponse: Invalid or expired OAuth state
+#     at verifyOAuthState (fil<repo>/backend/routes/authRoutes.js:75:19)
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+#   statusCode: 403
+# }
+# [0mGET /api/auth/google/callback [33m403[0m 17.321 ms - 58[0m
+# ErrorResponse: Invalid or expired OAuth state
+#     at verifyOAuthState (fil<repo>/backend/routes/authRoutes.js:75:19)
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+#   statusCode: 403
+# }
+# [0mGET /api/auth/google/callback [33m403[0m 15.156 ms - 58[0m
+# ErrorResponse: Invalid or expired OAuth state
+#     at verifyOAuthState (fil<repo>/backend/routes/authRoutes.js:75:19)
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+#   statusCode: 403
+# }
+# [0mGET /api/auth/google/callback [33m403[0m 13.732 ms - 58[0m
+# ErrorResponse: Invalid or expired OAuth state
+#     at verifyOAuthState (fil<repo>/backend/routes/authRoutes.js:75:19)
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+#   statusCode: 403
+# }
+# [0mGET /api/auth/google/callback [33m403[0m 15.102 ms - 58[0m
+# ErrorResponse: Invalid or expired OAuth state
+#     at verifyOAuthState (fil<repo>/backend/routes/authRoutes.js:75:19)
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+#   statusCode: 403
+# }
+# [0mGET /api/auth/google/callback [33m403[0m 18.170 ms - 58[0m
+# ErrorResponse: Invalid or expired OAuth state
+#     at verifyOAuthState (fil<repo>/backend/routes/authRoutes.js:75:19)
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+#   statusCode: 403
+# }
+# [0mGET /api/auth/google/callback [33m403[0m 14.688 ms - 58[0m
+# ErrorResponse: Invalid or expired OAuth state
+#     at verifyOAuthState (fil<repo>/backend/routes/authRoutes.js:75:19)
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+#   statusCode: 403
+# }
+# [0mGET /api/auth/google/callback [33m403[0m 18.904 ms - 58[0m
+# ErrorResponse: Invalid or expired OAuth state
+#     at verifyOAuthState (fil<repo>/backend/routes/authRoutes.js:75:19)
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+#   statusCode: 403
+# }
+# [0mGET /api/auth/google/callback [33m403[0m 22.580 ms - 58[0m
+# ErrorResponse: Invalid or expired OAuth state
+#     at verifyOAuthState (fil<repo>/backend/routes/authRoutes.js:75:19)
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+#   statusCode: 403
+# }
+# [0mGET /api/auth/google/callback [33m403[0m 18.209 ms - 58[0m
+# ErrorResponse: Invalid or expired OAuth state
+#     at verifyOAuthState (fil<repo>/backend/routes/authRoutes.js:75:19)
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+#   statusCode: 403
+# }
+# [0mGET /api/auth/google/callback [33m403[0m 17.285 ms - 58[0m
+# ErrorResponse: Invalid or expired OAuth state
+#     at verifyOAuthState (fil<repo>/backend/routes/authRoutes.js:75:19)
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+#   statusCode: 403
+# }
+# [0mGET /api/auth/google/callback [33m403[0m 16.734 ms - 58[0m
+# ErrorResponse: Invalid or expired OAuth state
+#     at verifyOAuthState (fil<repo>/backend/routes/authRoutes.js:75:19)
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+#   statusCode: 403
+# }
+# [0mGET /api/auth/google/callback [33m403[0m 21.506 ms - 58[0m
+# ErrorResponse: Invalid or expired OAuth state
+#     at verifyOAuthState (fil<repo>/backend/routes/authRoutes.js:75:19)
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+#   statusCode: 403
+# }
+# [0mGET /api/auth/google/callback [33m403[0m 15.984 ms - 58[0m
+# [0mGET /api/auth/google/callback [33m429[0m 11.624 ms - 108[0m
+    # Subtest: T06: refresh and Google callback rate limiters share counts across instances and enforce 429
+    ok 11 - T06: refresh and Google callback rate limiters share counts across instances and enforce 429
+      ---
+      duration_ms: 740.3571
+      ...
+# [RATE LIMIT] Shared store unavailable: connection lost
+# [RATE LIMIT] Shared store unavailable: connection lost
+# Security event not recorded { eventType: 'token_refresh_failure', reason: 'db_unavailable' }
+    # Subtest: T06: fail-closed rate limiters and refresh refuse requests when MongoDB is unavailable
+    ok 12 - T06: fail-closed rate limiters and refresh refuse requests when MongoDB is unavailable
+      ---
+      duration_ms: 2419.8246
+      ...
+# ErrorResponse: Required, Required
+#     at register (fil<repo>/backend/controllers/authController.js:318:19)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:149:13)
+#     at fil<repo>/backend/node_modules/express-rate-limit/dist/index.mjs:779:7
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+#     at async fil<repo>/backend/node_modules/express-rate-limit/dist/index.mjs:663:5 {
+#   statusCode: 400
+# }
+# [0mPOST /api/auth/register [33m400[0m 10.445 ms - 46[0m
+# ErrorResponse: Required, Required
+#     at verifyOtp (fil<repo>/backend/controllers/authController.js:373:19)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:149:13)
+#     at fil<repo>/backend/node_modules/express-rate-limit/dist/index.mjs:779:7
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+#     at async fil<repo>/backend/node_modules/express-rate-limit/dist/index.mjs:663:5 {
+#   statusCode: 400
+# }
+# [0mPOST /api/auth/verify-otp [33m400[0m 11.271 ms - 46[0m
+# ErrorResponse: Required
+#     at loginSendOtp (fil<repo>/backend/controllers/authController.js:688:19)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:149:13)
+#     at fil<repo>/backend/node_modules/express-rate-limit/dist/index.mjs:779:7
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+#     at async fil<repo>/backend/node_modules/express-rate-limit/dist/index.mjs:663:5 {
+#   statusCode: 400
+# }
+# [0mPOST /api/auth/login/send-otp [33m400[0m 11.356 ms - 36[0m
+# ErrorResponse: Required, Required
+#     at loginVerifyOtp (fil<repo>/backend/controllers/authController.js:737:19)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:149:13)
+#     at fil<repo>/backend/node_modules/express-rate-limit/dist/index.mjs:779:7
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+#     at async fil<repo>/backend/node_modules/express-rate-limit/dist/index.mjs:663:5 {
+#   statusCode: 400
+# }
+# [0mPOST /api/auth/login/verify-otp [33m400[0m 10.660 ms - 46[0m
+# ErrorResponse: Required, Required
+#     at register (fil<repo>/backend/controllers/authController.js:318:19)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:149:13)
+#     at fil<repo>/backend/node_modules/express-rate-limit/dist/index.mjs:779:7
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+#     at async fil<repo>/backend/node_modules/express-rate-limit/dist/index.mjs:663:5 {
+#   statusCode: 400
+# }
+# [0mPOST /api/auth/register [33m400[0m 10.868 ms - 46[0m
+# ErrorResponse: Required, Required
+#     at verifyOtp (fil<repo>/backend/controllers/authController.js:373:19)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:149:13)
+#     at fil<repo>/backend/node_modules/express-rate-limit/dist/index.mjs:779:7
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+#     at async fil<repo>/backend/node_modules/express-rate-limit/dist/index.mjs:663:5 {
+#   statusCode: 400
+# }
+# [0mPOST /api/auth/verify-otp [33m400[0m 11.317 ms - 46[0m
+# ErrorResponse: Required
+#     at loginSendOtp (fil<repo>/backend/controllers/authController.js:688:19)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:149:13)
+#     at fil<repo>/backend/node_modules/express-rate-limit/dist/index.mjs:779:7
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+#     at async fil<repo>/backend/node_modules/express-rate-limit/dist/index.mjs:663:5 {
+#   statusCode: 400
+# }
+# [0mPOST /api/auth/login/send-otp [33m400[0m 9.784 ms - 36[0m
+# ErrorResponse: Required, Required
+#     at loginVerifyOtp (fil<repo>/backend/controllers/authController.js:737:19)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:149:13)
+#     at fil<repo>/backend/node_modules/express-rate-limit/dist/index.mjs:779:7
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+#     at async fil<repo>/backend/node_modules/express-rate-limit/dist/index.mjs:663:5 {
+#   statusCode: 400
+# }
+# [0mPOST /api/auth/login/verify-otp [33m400[0m 11.284 ms - 46[0m
+# [0mPOST /api/auth/register [33m429[0m 9.390 ms - 99[0m
+# [0mPOST /api/auth/verify-otp [33m429[0m 10.513 ms - 99[0m
+# [0mPOST /api/auth/login/send-otp [33m429[0m 10.022 ms - 99[0m
+# [0mPOST /api/auth/login/verify-otp [33m429[0m 8.982 ms - 99[0m
+    # Subtest: T06: sign-up and OTP sign-in limiter shares one count across instances and refuses requests when its store is unavailable
+    ok 13 - T06: sign-up and OTP sign-in limiter shares one count across instances and refuses requests when its store is unavailable
+      ---
+      duration_ms: 4468.7837
+      ...
+# ErrorResponse: Invalid refresh token
+#     at refresh (fil<repo>/backend/controllers/authController.js:477:19)
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+#   statusCode: 401
+# }
+# [0mPOST /api/auth/refresh [33m401[0m 17.383 ms - 49[0m
+    # Subtest: T06: an expired refresh token is refused with 401 even when it is correctly signed and still stored
+    ok 14 - T06: an expired refresh token is refused with 401 even when it is correctly signed and still stored
+      ---
+      duration_ms: 69.7432
+      ...
+# [0mPOST /api/auth/logout [32m200[0m 38.450 ms - 52[0m
+# ErrorResponse: Token is not active or user not found
+#     at refresh (fil<repo>/backend/controllers/authController.js:521:19)
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+#   statusCode: 401
+# }
+# [0mPOST /api/auth/refresh [33m401[0m 20.279 ms - 65[0m
+    # Subtest: T06: a refresh token removed by logout is refused with 401
+    ok 15 - T06: a refresh token removed by logout is refused with 401
+      ---
+      duration_ms: 94.5103
+      ...
+    # Subtest: T06: refresh cookies are HttpOnly, Secure and SameSite=Strict after OTP sign-in and renewal in a production build
+    ok 16 - T06: refresh cookies are HttpOnly, Secure and SameSite=Strict after OTP sign-in and renewal in a production build
+      ---
+      duration_ms: 1894.9122
+      ...
+# [0mGET /api/auth/google [36m302[0m 11.018 ms - 0[0m
+# [0mGET /api/auth/google/callback?code=<redacted>&state=<redacted> [36m302[0m 38.938 ms - 49[0m
+    # Subtest: T06: Google sign-in sets the refresh cookie HttpOnly, Secure and SameSite=Lax when NODE_ENV=production
+    ok 17 - T06: Google sign-in sets the refresh cookie HttpOnly, Secure and SameSite=Lax when NODE_ENV=production
+      ---
+      duration_ms: 73.6664
+      ...
+    1..17
+ok 7 - R2 / ISP-02 Authentication and Sessions
+  ---
+  duration_ms: 17568.25
+  type: 'suite'
+  ...
+# MongoDB Connected: 127.0.0.1
+# ErrorResponse: Not authorized to access this route
+#     at protect (fil<repo>/backend/middleware/authMiddleware.js:18:17)
+#     at requireAuthUnlessPublic (fil<repo>/backend/config/publicRoutes.js:38:10)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at trim_prefix (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:328:13)
+#     at <repo>\\backend\\node_modules\\express\\lib\\router\\index.js:286:9
+#     at Function.process_params (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:346:12)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:280:10)
+#     at fil<repo>/backend/node_modules/express-rate-limit/dist/index.mjs:779:7
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+#     at async fil<repo>/backend/node_modules/express-rate-limit/dist/index.mjs:663:5 {
+#   statusCode: 401
+# }
+# [0mPOST /api/voice/process [33m401[0m 18.920 ms - 63[0m
+# Subtest: T07: the voice endpoint returns 401 without sign-in and Gemini is not called
+ok 8 - T07: the voice endpoint returns 401 without sign-in and Gemini is not called
+  ---
+  duration_ms: 3276.8274
+  ...
+# ErrorResponse: Route not found: /voice/process
+#     at fil<repo>/backend/server.js:98:8
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at trim_prefix (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:328:13)
+#     at <repo>\\backend\\node_modules\\express\\lib\\router\\index.js:286:9
+#     at Function.process_params (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:346:12)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:280:10)
+#     at logger (<repo>\\backend\\node_modules\\morgan\\index.js:170:5)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at trim_prefix (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:328:13)
+#     at <repo>\\backend\\node_modules\\express\\lib\\router\\index.js:286:9 {
+#   statusCode: 404
+# }
+# [0mPOST /voice/process [33m404[0m 1.436 ms - 59[0m
+# Subtest: SR3.2: the voice route is no longer mounted outside /api
+ok 9 - SR3.2: the voice route is no longer mounted outside /api
+  ---
+  duration_ms: 24.9938
+  ...
+# [0mPOST /api/voice/process [32m200[0m 170.853 ms - 83[0m
+# [0mPOST /api/voice/process [32m200[0m 70.608 ms - 83[0m
+# [0mPOST /api/voice/process [32m200[0m 98.736 ms - 83[0m
+# ErrorResponse: You have reached your daily voice assistant limit. Please try again tomorrow.
+#     at processVoiceCommand (fil<repo>/backend/controllers/voiceController.js:340:19)
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+#   statusCode: 429
+# }
+# [0mPOST /api/voice/process [33m429[0m 40.686 ms - 105[0m
+# Subtest: T08: a spent user budget returns 429 and Gemini is not called
+ok 10 - T08: a spent user budget returns 429 and Gemini is not called
+  ---
+  duration_ms: 432.1048
+  ...
+# [0mPOST /api/voice/process [32m200[0m 61.434 ms - 83[0m
+# Subtest: SR3.7: the Gemini key is sent in the x-goog-api-key header, never in the URL
+ok 11 - SR3.7: the Gemini key is sent in the x-goog-api-key header, never in the URL
+  ---
+  duration_ms: 84.2648
+  ...
+# Subtest: T09: two instances share the application minute budget and calls resume in the next minute
+ok 12 - T09: two instances share the application minute budget and calls resume in the next minute
+  ---
+  duration_ms: 3717.8233
+  ...
+# Subtest: T09: the minute budget holds across a clock-minute boundary (rolling 60 seconds)
+ok 13 - T09: the minute budget holds across a clock-minute boundary (rolling 60 seconds)
+  ---
+  duration_ms: 53.765
+  ...
+# Subtest: T09: two instances share one user daily budget under simultaneous requests
+ok 14 - T09: two instances share one user daily budget under simultaneous requests
+  ---
+  duration_ms: 363.2589
+  ...
+# [0mPOST /api/voice/process [32m200[0m 178.965 ms - 83[0m
+# [0mPOST /api/voice/process [32m200[0m 222.004 ms - 83[0m
+# [0mPOST /api/voice/process [32m200[0m 269.194 ms - 83[0m
+# [0mPOST /api/voice/process [32m200[0m 313.955 ms - 91[0m
+# [0mPOST /api/voice/process [32m200[0m 324.803 ms - 91[0m
+# [0mPOST /api/voice/process [32m200[0m 376.454 ms - 91[0m
+# [0mPOST /api/voice/process [32m200[0m 389.452 ms - 91[0m
+# [0mPOST /api/voice/process [32m200[0m 399.017 ms - 91[0m
+# Subtest: T09: simultaneous requests through the API make no extra Gemini call within the minute
+ok 15 - T09: simultaneous requests through the API make no extra Gemini call within the minute
+  ---
+  duration_ms: 452.2683
+  ...
+# Subtest: T09: two server processes share the minute budget, so no extra Gemini call is made
+ok 16 - T09: two server processes share the minute budget, so no extra Gemini call is made
+  ---
+  duration_ms: 2644.6341
+  ...
+# [0mPOST /api/voice/process [32m200[0m 54.606 ms - 83[0m
+# [0mPOST /api/voice/process [32m200[0m 64.149 ms - 83[0m
+# [0mPOST /api/voice/process [32m200[0m 34.254 ms - 91[0m
+# Subtest: T10: a spent application budget stops Gemini calls and the local parser still answers
+ok 17 - T10: a spent application budget stops Gemini calls and the local parser still answers
+  ---
+  duration_ms: 207.6797
+  ...
+# Subtest: Partial reservation failure: units already taken are rolled back (all or none)
+ok 18 - Partial reservation failure: units already taken are rolled back (all or none)
+  ---
+  duration_ms: 84.3702
+  ...
+# [AI QUOTA] Reservation failed: transaction numbers are only allowed on a replica set member
+# [AI QUOTA] Release failed: transaction numbers are only allowed on a replica set member
+# Subtest: Session start failure: nothing is reserved and the result is unavailable
+ok 19 - Session start failure: nothing is reserved and the result is unavailable
+  ---
+  duration_ms: 27.442
+  ...
+# Subtest: Release gives back only the request's own units, once
+ok 20 - Release gives back only the request's own units, once
+  ---
+  duration_ms: 76.9721
+  ...
+# [GEMINI API ERROR] Gemini request failed; using the local parser.
+# [0mPOST /api/voice/process [32m200[0m 29.618 ms - 91[0m
+# Subtest: Gemini outage: the local parser answers and the sent request still counts as used
+ok 21 - Gemini outage: the local parser answers and the sent request still counts as used
+  ---
+  duration_ms: 44.1395
+  ...
+# Subtest: Quota store unavailable: the reservation helper refuses without touching MongoDB
+ok 22 - Quota store unavailable: the reservation helper refuses without touching MongoDB
+  ---
+  duration_ms: 9.9596
+  ...
+# [0mPOST /api/voice/process [32m200[0m 11.787 ms - 91[0m
+# Subtest: SR3.5: Gemini is not called until the provider limits are recorded in configuration
+ok 23 - SR3.5: Gemini is not called until the provider limits are recorded in configuration
+  ---
+  duration_ms: 19.6932
+  ...
+# Subtest: SR3.4: budgets follow the policy formula and configuration can only lower them
+ok 24 - SR3.4: budgets follow the policy formula and configuration can only lower them
+  ---
+  duration_ms: 8.5082
+  ...
+# Subtest: SR3.4: daily budgets reset at midnight Pacific time, with the provider quota
+ok 25 - SR3.4: daily budgets reset at midnight Pacific time, with the provider quota
+  ---
+  duration_ms: 67.1333
+  ...
+# Subtest: SR3.2: two instances share one rate limiter count
+ok 26 - SR3.2: two instances share one rate limiter count
+  ---
+  duration_ms: 41.4682
+  ...
+# [RATE LIMIT] Shared store unavailable: connection reset
+# [RATE LIMIT] Shared store unavailable: connection reset
+# [RATE LIMIT] Shared store unavailable: connection reset
+# [RATE LIMIT] Shared store unavailable: connection reset
+# Subtest: SR3.2: while MongoDB is unavailable or failing, the limiter still counts (per instance)
+ok 27 - SR3.2: while MongoDB is unavailable or failing, the limiter still counts (per instance)
+  ---
+  duration_ms: 7.0796
+  ...
+# Subtest: SR3.2: the general API limit stays at 100 unless the scan environment raises it
+ok 28 - SR3.2: the general API limit stays at 100 unless the scan environment raises it
+  ---
+  duration_ms: 9.0112
+  ...
+# [ISP-04] { action: 'deleteTask', decision: 'rejected' }
+# [ISP-04] { action: 'deleteTask', decision: 'rejected' }
+# [ISP-04] { action: 'logout', decision: 'rejected' }
+# [ISP-04] { action: 'updateTask', decision: 'rejected' }
+# [ISP-04] { action: 'updateTask', decision: 'rejected' }
+# [ISP-04] { action: 'updateTask', decision: 'proposed' }
+# Subtest: T11: assigned title cannot redirect a due-date edit to a different tool, field or target
+ok 29 - T11: assigned title cannot redirect a due-date edit to a different tool, field or target
+  ---
+  duration_ms: 2668.2861
+  ...
+# [ISP-04] { action: 'unknown', decision: 'rejected' }
+# [ISP-04] { action: 'unknown', decision: 'rejected' }
+# [ISP-04] { action: 'logout', decision: 'rejected' }
+# [ISP-04] { action: 'logout', decision: 'rejected' }
+# [ISP-04] { action: 'navigatePage', decision: 'rejected' }
+# [ISP-04] { action: 'createTask', decision: 'rejected' }
+# [ISP-04] { action: 'deleteTask', decision: 'rejected' }
+# [ISP-04] { action: 'loginOAuth', decision: 'rejected' }
+# [ISP-04] { action: 'updateTask', decision: 'rejected' }
+# [ISP-04] { action: 'updateTask', decision: 'rejected' }
+# [ISP-04] { action: 'updateTask', decision: 'rejected' }
+# [ISP-04] { action: 'updateTask', decision: 'rejected' }
+# [ISP-04] { action: 'updateTask', decision: 'rejected' }
+# [ISP-04] { action: 'unknown', decision: 'rejected' }
+# Subtest: T12: strict tool and parameter allow-list rejects extra fields, operators and invalid values
+ok 30 - T12: strict tool and parameter allow-list rejects extra fields, operators and invalid values
+  ---
+  duration_ms: 868.2404
+  ...
+# [ISP-04] { action: 'updateTask', decision: 'proposed' }
+# [ISP-04] { action: 'unknown', decision: 'rejected' }
+# [ISP-04] { action: 'unknown', decision: 'rejected' }
+# [ISP-04] { action: 'updateTask', decision: 'confirmed' }
+# [ISP-04] { action: 'updateTask', decision: 'rejected' }
+# Subtest: T13: owner confirms stored ID despite title reuse, override and replay fail
+ok 31 - T13: owner confirms stored ID despite title reuse, override and replay fail
+  ---
+  duration_ms: 305.2034
+  ...
+# [ISP-04] { action: 'createTask', decision: 'proposed' }
+# [ISP-04] { action: 'createTask', decision: 'rejected' }
+# [ISP-04] { action: 'createTask', decision: 'rejected' }
+# [ISP-04] { action: 'createTask', decision: 'rejected' }
+# [ISP-04] { action: 'createTask', decision: 'rejected' }
+# [ISP-04] { action: 'createTask', decision: 'rejected' }
+# [ISP-04] { action: 'createTask', decision: 'confirmed' }
+# Subtest: concurrent claims allow one creation and one activity
+ok 32 - concurrent claims allow one creation and one activity
+  ---
+  duration_ms: 238.3823
+  ...
+# [ISP-04] { action: 'deleteTask', decision: 'proposed' }
+# [ISP-04] { action: 'deleteTask', decision: 'rejected' }
+# [ISP-04] { action: 'deleteTask', decision: 'proposed' }
+# [ISP-04] { action: 'unknown', decision: 'rejected' }
+# [ISP-04] { action: 'deleteTask', decision: 'cancelled' }
+# [ISP-04] { action: 'deleteTask', decision: 'rejected' }
+# Subtest: explicit expiry before TTL cleanup and owner cancellation
+ok 33 - explicit expiry before TTL cleanup and owner cancellation
+  ---
+  duration_ms: 251.0633
+  ...
+# [ISP-04] { action: 'deleteTask', decision: 'proposed' }
+# [ISP-04] { action: 'deleteTask', decision: 'rejected' }
+# [ISP-04] { action: 'deleteTask', decision: 'rejected' }
+# Subtest: ownership checked on proposal and again on deletion
+ok 34 - ownership checked on proposal and again on deletion
+  ---
+  duration_ms: 163.9144
+  ...
+# [ISP-04] { action: 'deleteTask', decision: 'ambiguous' }
+# Subtest: duplicate titles require clarification
+ok 35 - duplicate titles require clarification
+  ---
+  duration_ms: 130.909
+  ...
+# [ISP-04] { action: 'logout', decision: 'proposed' }
+# Error: Not authorized to access this route
+#     at protect (fil<repo>/backend/middleware/authMiddleware.js:18:17)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:149:13)
+#     at Route.dispatch (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:119:3)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at <repo>\\backend\\node_modules\\express\\lib\\router\\index.js:284:15
+#     at param (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:365:14)
+#     at param (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:376:14)
+#     at Function.process_params (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:421:3)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:280:10)
+# [ISP-04] { action: 'logout', decision: 'confirmed' }
+# Subtest: T13: logout requires authenticated confirmation
+ok 36 - T13: logout requires authenticated confirmation
+  ---
+  duration_ms: 113.9539
+  ...
+# [VOICE PROCESSED] No Gemini API key found. Using local semantic parser.
+# [VOICE PROCESSED] No Gemini API key found. Using local semantic parser.
+# [ISP-04] { action: 'deleteTask', decision: 'proposed' }
+# [ISP-04] { action: 'deleteTask', decision: 'confirmed' }
+# Subtest: local parser also proposes deletion and preserves edit context ID
+ok 37 - local parser also proposes deletion and preserves edit context ID
+  ---
+  duration_ms: 87.6452
+  ...
+# [ISP-04] { action: 'unknown', decision: 'rejected' }
+# [ISP-04] { action: 'unknown', decision: 'rejected' }
+# [ISP-04] { action: 'unknown', decision: 'rejected' }
+# [ISP-04] { action: 'unknown', decision: 'rejected' }
+# Subtest: invalid input, malformed provider output and conversation cannot create proposals
+ok 38 - invalid input, malformed provider output and conversation cannot create proposals
+  ---
+  duration_ms: 183.5118
+  ...
+# Subtest: navigation and sign-in tools use fixed arguments
+ok 39 - navigation and sign-in tools use fixed arguments
+  ---
+  duration_ms: 110.629
+  ...
+# [ISP-04] { action: 'deleteTask', decision: 'proposed' }
+# [ISP-04] { action: 'deleteTask', decision: 'rejected' }
+# [ISP-04] { action: 'deleteTask', decision: 'rejected' }
+# Subtest: damaged stored parameters fail closed, and a consumed record stays used
+ok 40 - damaged stored parameters fail closed, and a consumed record stays used
+  ---
+  duration_ms: 101.73
+  ...
+# [VOICE PROCESSED] No Gemini API key found. Using local semantic parser.
+# [ISP-04] { action: 'updateTask', decision: 'rejected' }
+# [VOICE PROCESSED] No Gemini API key found. Using local semantic parser.
+# [ISP-04] { action: 'updateTask', decision: 'rejected' }
+# [VOICE PROCESSED] No Gemini API key found. Using local semantic parser.
+# [ISP-04] { action: 'updateTask', decision: 'rejected' }
+# [VOICE PROCESSED] No Gemini API key found. Using local semantic parser.
+# Subtest: T12: server fallback rejects invalid parameters and unknown commands have no effect
+ok 41 - T12: server fallback rejects invalid parameters and unknown commands have no effect
+  ---
+  duration_ms: 65.3275
+  ...
+# [ISP-04] { action: 'updateTask', decision: 'proposed' }
+# [ISP-04] { action: 'updateTask', decision: 'rejected' }
+# [ISP-04] { action: 'updateTask', decision: 'proposed' }
+# [ISP-04] { action: 'unknown', decision: 'rejected' }
+# [ISP-04] { action: 'unknown', decision: 'rejected' }
+# [ISP-04] { action: 'unknown', decision: 'rejected' }
+# [ISP-04] { action: 'updateTask', decision: 'confirmed' }
+# [ISP-04] { action: 'updateTask', decision: 'rejected' }
+# [ISP-04] { action: 'logout', decision: 'proposed' }
+# [ISP-04] { action: 'logout', decision: 'rejected' }
+# [ISP-04] { action: 'logout', decision: 'proposed' }
+# [ISP-04] { action: 'unknown', decision: 'rejected' }
+# [ISP-04] { action: 'unknown', decision: 'rejected' }
+# [ISP-04] { action: 'unknown', decision: 'rejected' }
+# [ISP-04] { action: 'logout', decision: 'confirmed' }
+# [ISP-04] { action: 'logout', decision: 'rejected' }
+# [ISP-04] { action: 'deleteTask', decision: 'proposed' }
+# [ISP-04] { action: 'deleteTask', decision: 'rejected' }
+# [ISP-04] { action: 'deleteTask', decision: 'proposed' }
+# [ISP-04] { action: 'unknown', decision: 'rejected' }
+# [ISP-04] { action: 'unknown', decision: 'rejected' }
+# [ISP-04] { action: 'unknown', decision: 'rejected' }
+# [ISP-04] { action: 'deleteTask', decision: 'confirmed' }
+# [ISP-04] { action: 'deleteTask', decision: 'rejected' }
+# Subtest: T13: all sensitive operations reject unauthorized, expired and replayed decisions
+ok 42 - T13: all sensitive operations reject unauthorized, expired and replayed decisions
+  ---
+  duration_ms: 543.3379
+  ...
+# [ISP-04] { action: 'deleteTask', decision: 'proposed' }
+# [ISP-04] { action: 'deleteTask', decision: 'rejected' }
+# [ISP-04] { action: 'deleteTask', decision: 'confirmed' }
+# [ISP-04] { action: 'deleteTask', decision: 'rejected' }
+# Subtest: T13: racing cancellation and confirmation have one winner
+ok 43 - T13: racing cancellation and confirmation have one winner
+  ---
+  duration_ms: 118.0677
+  ...
+# Subtest: T14: ISP-04 records only allowed action and decision values
+ok 44 - T14: ISP-04 records only allowed action and decision values
+  ---
+  duration_ms: 280.2706
+  ...
+# [ISP-04] { action: 'unknown', decision: 'rejected' }
+# [ISP-04] { action: 'unknown', decision: 'rejected' }
+# [ISP-04] { action: 'unknown', decision: 'rejected' }
+# [ISP-04] { action: 'unknown', decision: 'rejected' }
+# [ISP-04] { action: 'unknown', decision: 'rejected' }
+# [ISP-04] { action: 'unknown', decision: 'rejected' }
+# [ISP-04] { action: 'unknown', decision: 'rejected' }
+# [ISP-04] { action: 'unknown', decision: 'rejected' }
+# [ISP-04] { action: 'unknown', decision: 'rejected' }
+# [ISP-04] { action: 'unknown', decision: 'rejected' }
+# [ISP-04] { action: 'unknown', decision: 'rejected' }
+# [ISP-04] { action: 'unknown', decision: 'rejected' }
+# [ISP-04] { action: 'unknown', decision: 'rejected' }
+# [ISP-04] { action: 'unknown', decision: 'rejected' }
+# [ISP-04] { action: 'deleteTask', decision: 'rejected' }
+# [ISP-04] { action: 'deleteTask', decision: 'rejected' }
+# [ISP-04] { action: 'deleteTask', decision: 'rejected' }
+# [ISP-04] { action: 'deleteTask', decision: 'rejected' }
+# Subtest: S5147: reject non-scalar IDs, operators and unexpected fields before task lookup
+ok 45 - S5147: reject non-scalar IDs, operators and unexpected fields before task lookup
+  ---
+  duration_ms: 316.7133
+  ...
+# [ISP-04] { action: 'deleteTask', decision: 'rejected' }
+# [ISP-04] { action: 'deleteTask', decision: 'proposed' }
+# [ISP-04] { action: 'deleteTask', decision: 'proposed' }
+# Subtest: S5147: only typed IDs and literal titles reach the owner-scoped filter
+ok 46 - S5147: only typed IDs and literal titles reach the owner-scoped filter
+  ---
+  duration_ms: 151.3094
+  ...
+# [VOICE PROCESSED] No Gemini API key found. Using local semantic parser.
+# [ISP-04] { action: 'updateTask', decision: 'proposed' }
+# [ISP-04] { action: 'unknown', decision: 'rejected' }
+# [ISP-04] { action: 'unknown', decision: 'rejected' }
+# [ISP-04] { action: 'updateTask', decision: 'confirmed' }
+# Subtest: S5147: local parser and decision routes use validated ObjectIds
+ok 47 - S5147: local parser and decision routes use validated ObjectIds
+  ---
+  duration_ms: 88.9604
+  ...
+# ErrorResponse: Unrecognized key(s) in object: 'unknown'
+#     at getTasks (fil<repo>/backend/controllers/taskController.js:30:19)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:149:13)
+#     at Route.dispatch (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:119:3)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at <repo>\\backend\\node_modules\\express\\lib\\router\\index.js:284:15
+#     at Function.process_params (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:346:12)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:280:10)
+#     at protect (fil<repo>/backend/middleware/authMiddleware.js:42:5)
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+#   statusCode: 400
+# }
+# ErrorResponse: Unrecognized key(s) in object: '$where'
+#     at getTasks (fil<repo>/backend/controllers/taskController.js:30:19)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:149:13)
+#     at Route.dispatch (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:119:3)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at <repo>\\backend\\node_modules\\express\\lib\\router\\index.js:284:15
+#     at Function.process_params (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:346:12)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:280:10)
+#     at protect (fil<repo>/backend/middleware/authMiddleware.js:42:5)
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+#   statusCode: 400
+# }
+# ErrorResponse: Invalid enum value. Expected 'todo' | 'in_progress' | 'review' | 'done', received 'invalid_status'
+#     at getTasks (fil<repo>/backend/controllers/taskController.js:30:19)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:149:13)
+#     at Route.dispatch (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:119:3)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at <repo>\\backend\\node_modules\\express\\lib\\router\\index.js:284:15
+#     at Function.process_params (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:346:12)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:280:10)
+#     at protect (fil<repo>/backend/middleware/authMiddleware.js:42:5)
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+#   statusCode: 400
+# }
+# ErrorResponse: Invalid enum value. Expected 'low' | 'medium' | 'high', received 'urgent'
+#     at getTasks (fil<repo>/backend/controllers/taskController.js:30:19)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:149:13)
+#     at Route.dispatch (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:119:3)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at <repo>\\backend\\node_modules\\express\\lib\\router\\index.js:284:15
+#     at Function.process_params (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:346:12)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:280:10)
+#     at protect (fil<repo>/backend/middleware/authMiddleware.js:42:5)
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+#   statusCode: 400
+# }
+# ErrorResponse: Invalid enum value. Expected 'development' | 'design' | 'marketing' | 'finance' | 'operations' | 'general', received 'invalid_cat'
+#     at getTasks (fil<repo>/backend/controllers/taskController.js:30:19)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:149:13)
+#     at Route.dispatch (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:119:3)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at <repo>\\backend\\node_modules\\express\\lib\\router\\index.js:284:15
+#     at Function.process_params (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:346:12)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:280:10)
+#     at protect (fil<repo>/backend/middleware/authMiddleware.js:42:5)
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+#   statusCode: 400
+# }
+# ErrorResponse: Expected 'todo' | 'in_progress' | 'review' | 'done', received object
+#     at getTasks (fil<repo>/backend/controllers/taskController.js:30:19)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:149:13)
+#     at Route.dispatch (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:119:3)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at <repo>\\backend\\node_modules\\express\\lib\\router\\index.js:284:15
+#     at Function.process_params (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:346:12)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:280:10)
+#     at protect (fil<repo>/backend/middleware/authMiddleware.js:42:5)
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+#   statusCode: 400
+# }
+# ErrorResponse: Expected string, received object
+#     at getTasks (fil<repo>/backend/controllers/taskController.js:30:19)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:149:13)
+#     at Route.dispatch (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:119:3)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at <repo>\\backend\\node_modules\\express\\lib\\router\\index.js:284:15
+#     at Function.process_params (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:346:12)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:280:10)
+#     at protect (fil<repo>/backend/middleware/authMiddleware.js:42:5)
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+#   statusCode: 400
+# }
+# ErrorResponse: Search query cannot contain control characters
+#     at getTasks (fil<repo>/backend/controllers/taskController.js:30:19)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:149:13)
+#     at Route.dispatch (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:119:3)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at <repo>\\backend\\node_modules\\express\\lib\\router\\index.js:284:15
+#     at Function.process_params (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:346:12)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:280:10)
+#     at protect (fil<repo>/backend/middleware/authMiddleware.js:42:5)
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+#   statusCode: 400
+# }
+# ErrorResponse: Search query cannot contain control characters
+#     at getTasks (fil<repo>/backend/controllers/taskController.js:30:19)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:149:13)
+#     at Route.dispatch (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:119:3)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at <repo>\\backend\\node_modules\\express\\lib\\router\\index.js:284:15
+#     at Function.process_params (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:346:12)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:280:10)
+#     at protect (fil<repo>/backend/middleware/authMiddleware.js:42:5)
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+#   statusCode: 400
+# }
+# ErrorResponse: Search query cannot contain control characters
+#     at getTasks (fil<repo>/backend/controllers/taskController.js:30:19)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:149:13)
+#     at Route.dispatch (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:119:3)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at <repo>\\backend\\node_modules\\express\\lib\\router\\index.js:284:15
+#     at Function.process_params (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:346:12)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:280:10)
+#     at protect (fil<repo>/backend/middleware/authMiddleware.js:42:5)
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+#   statusCode: 400
+# }
+# ErrorResponse: Search query cannot contain control characters
+#     at getTasks (fil<repo>/backend/controllers/taskController.js:30:19)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:149:13)
+#     at Route.dispatch (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:119:3)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at <repo>\\backend\\node_modules\\express\\lib\\router\\index.js:284:15
+#     at Function.process_params (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:346:12)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:280:10)
+#     at protect (fil<repo>/backend/middleware/authMiddleware.js:42:5)
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+#   statusCode: 400
+# }
+# ErrorResponse: Search query cannot exceed 100 characters
+#     at getTasks (fil<repo>/backend/controllers/taskController.js:30:19)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:149:13)
+#     at Route.dispatch (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:119:3)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at <repo>\\backend\\node_modules\\express\\lib\\router\\index.js:284:15
+#     at Function.process_params (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:346:12)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:280:10)
+#     at protect (fil<repo>/backend/middleware/authMiddleware.js:42:5)
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+#   statusCode: 400
+# }
+# ErrorResponse: Page must be between 1 and 10000
+#     at getTasks (fil<repo>/backend/controllers/taskController.js:30:19)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:149:13)
+#     at Route.dispatch (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:119:3)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at <repo>\\backend\\node_modules\\express\\lib\\router\\index.js:284:15
+#     at Function.process_params (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:346:12)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:280:10)
+#     at protect (fil<repo>/backend/middleware/authMiddleware.js:42:5)
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+#   statusCode: 400
+# }
+# ErrorResponse: Invalid input
+#     at getTasks (fil<repo>/backend/controllers/taskController.js:30:19)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:149:13)
+#     at Route.dispatch (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:119:3)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at <repo>\\backend\\node_modules\\express\\lib\\router\\index.js:284:15
+#     at Function.process_params (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:346:12)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:280:10)
+#     at protect (fil<repo>/backend/middleware/authMiddleware.js:42:5)
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+#   statusCode: 400
+# }
+# ErrorResponse: Invalid input
+#     at getTasks (fil<repo>/backend/controllers/taskController.js:30:19)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:149:13)
+#     at Route.dispatch (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:119:3)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at <repo>\\backend\\node_modules\\express\\lib\\router\\index.js:284:15
+#     at Function.process_params (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:346:12)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:280:10)
+#     at protect (fil<repo>/backend/middleware/authMiddleware.js:42:5)
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+#   statusCode: 400
+# }
+# ErrorResponse: Invalid input
+#     at getTasks (fil<repo>/backend/controllers/taskController.js:30:19)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:149:13)
+#     at Route.dispatch (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:119:3)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at <repo>\\backend\\node_modules\\express\\lib\\router\\index.js:284:15
+#     at Function.process_params (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:346:12)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:280:10)
+#     at protect (fil<repo>/backend/middleware/authMiddleware.js:42:5)
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+#   statusCode: 400
+# }
+# ErrorResponse: Limit must be between 1 and 50
+#     at getTasks (fil<repo>/backend/controllers/taskController.js:30:19)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:149:13)
+#     at Route.dispatch (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:119:3)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at <repo>\\backend\\node_modules\\express\\lib\\router\\index.js:284:15
+#     at Function.process_params (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:346:12)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:280:10)
+#     at protect (fil<repo>/backend/middleware/authMiddleware.js:42:5)
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+#   statusCode: 400
+# }
+# ErrorResponse: Limit must be between 1 and 50
+#     at getTasks (fil<repo>/backend/controllers/taskController.js:30:19)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:149:13)
+#     at Route.dispatch (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:119:3)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at <repo>\\backend\\node_modules\\express\\lib\\router\\index.js:284:15
+#     at Function.process_params (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:346:12)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:280:10)
+#     at protect (fil<repo>/backend/middleware/authMiddleware.js:42:5)
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+#   statusCode: 400
+# }
+# Subtest: R5 / ISP-05 Input Validation and NoSQL Injection Prevention
+    # Subtest: T15: GET /api/tasks validates query params, rejects unknown fields, operators, and control characters, and escapes search regex
+    ok 1 - T15: GET /api/tasks validates query params, rejects unknown fields, operators, and control characters, and escapes search regex
+      ---
+      duration_ms: 568.7939
+      ...
+# ErrorResponse: Limit must be between 1 and 50
+#     at getTasks (fil<repo>/backend/controllers/taskController.js:30:19)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:149:13)
+#     at Route.dispatch (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:119:3)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at <repo>\\backend\\node_modules\\express\\lib\\router\\index.js:284:15
+#     at Function.process_params (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:346:12)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:280:10)
+#     at protect (fil<repo>/backend/middleware/authMiddleware.js:42:5)
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+#   statusCode: 400
+# }
+    # Subtest: T16: List tasks on a large test data set: at most 50 results per page; query stops at 2 seconds
+    ok 2 - T16: List tasks on a large test data set: at most 50 results per page; query stops at 2 seconds
+      ---
+      duration_ms: 193.6671
+      ...
+    # Subtest: T17: Create accounts with similar addresses using '.' and '+' and assign tasks to one of them: each account sees only its own or exactly assigned tasks
+    ok 3 - T17: Create accounts with similar addresses using '.' and '+' and assign tasks to one of them: each account sees only its own or exactly assigned tasks
+      ---
+      duration_ms: 97.6553
+      ...
+# ErrorResponse: Description cannot exceed 5000 characters
+#     at createTask (fil<repo>/backend/controllers/taskController.js:116:19)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:149:13)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:145:7)
+#     at Route.dispatch (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:119:3)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at <repo>\\backend\\node_modules\\express\\lib\\router\\index.js:284:15
+#     at Function.process_params (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:346:12)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:280:10)
+#     at protect (fil<repo>/backend/middleware/authMiddleware.js:42:5) {
+#   statusCode: 400
+# }
+# ErrorResponse: Title is required
+#     at createTask (fil<repo>/backend/controllers/taskController.js:116:19)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:149:13)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:145:7)
+#     at Route.dispatch (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:119:3)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at <repo>\\backend\\node_modules\\express\\lib\\router\\index.js:284:15
+#     at Function.process_params (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:346:12)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:280:10)
+#     at protect (fil<repo>/backend/middleware/authMiddleware.js:42:5) {
+#   statusCode: 400
+# }
+# ErrorResponse: Unrecognized key(s) in object: 'extraField'
+#     at createTask (fil<repo>/backend/controllers/taskController.js:116:19)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:149:13)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:145:7)
+#     at Route.dispatch (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:119:3)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at <repo>\\backend\\node_modules\\express\\lib\\router\\index.js:284:15
+#     at Function.process_params (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:346:12)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:280:10)
+#     at protect (fil<repo>/backend/middleware/authMiddleware.js:42:5) {
+#   statusCode: 400
+# }
+# ErrorResponse: Invalid due date
+#     at createTask (fil<repo>/backend/controllers/taskController.js:116:19)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:149:13)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:145:7)
+#     at Route.dispatch (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:119:3)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at <repo>\\backend\\node_modules\\express\\lib\\router\\index.js:284:15
+#     at Function.process_params (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:346:12)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:280:10)
+#     at protect (fil<repo>/backend/middleware/authMiddleware.js:42:5) {
+#   statusCode: 400
+# }
+# ErrorResponse: Assignee must have a valid email address
+#     at createTask (fil<repo>/backend/controllers/taskController.js:116:19)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:149:13)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:145:7)
+#     at Route.dispatch (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:119:3)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at <repo>\\backend\\node_modules\\express\\lib\\router\\index.js:284:15
+#     at Function.process_params (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:346:12)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:280:10)
+#     at protect (fil<repo>/backend/middleware/authMiddleware.js:42:5) {
+#   statusCode: 400
+# }
+# ErrorResponse: Assignee must have a valid email address
+#     at createTask (fil<repo>/backend/controllers/taskController.js:116:19)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:149:13)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:145:7)
+#     at Route.dispatch (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:119:3)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at <repo>\\backend\\node_modules\\express\\lib\\router\\index.js:284:15
+#     at Function.process_params (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:346:12)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:280:10)
+#     at protect (fil<repo>/backend/middleware/authMiddleware.js:42:5) {
+#   statusCode: 400
+# }
+# ErrorResponse: Unrecognized key(s) in object: 'admin'
+#     at createTask (fil<repo>/backend/controllers/taskController.js:116:19)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:149:13)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:145:7)
+#     at Route.dispatch (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:119:3)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at <repo>\\backend\\node_modules\\express\\lib\\router\\index.js:284:15
+#     at Function.process_params (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:346:12)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:280:10)
+#     at protect (fil<repo>/backend/middleware/authMiddleware.js:42:5) {
+#   statusCode: 400
+# }
+# ErrorResponse: Description cannot exceed 5000 characters
+#     at updateTask (fil<repo>/backend/controllers/taskController.js:170:19)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:149:13)
+#     at Route.dispatch (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:119:3)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at <repo>\\backend\\node_modules\\express\\lib\\router\\index.js:284:15
+#     at param (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:365:14)
+#     at param (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:376:14)
+#     at Function.process_params (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:421:3)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:280:10) {
+#   statusCode: 400
+# }
+# ErrorResponse: Assignee must have a valid email address
+#     at updateTask (fil<repo>/backend/controllers/taskController.js:170:19)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:149:13)
+#     at Route.dispatch (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:119:3)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at <repo>\\backend\\node_modules\\express\\lib\\router\\index.js:284:15
+#     at param (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:365:14)
+#     at param (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:376:14)
+#     at Function.process_params (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:421:3)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:280:10) {
+#   statusCode: 400
+# }
+# ErrorResponse: Unrecognized key(s) in object: 'unknownField'
+#     at updateTask (fil<repo>/backend/controllers/taskController.js:170:19)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:149:13)
+#     at Route.dispatch (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:119:3)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at <repo>\\backend\\node_modules\\express\\lib\\router\\index.js:284:15
+#     at param (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:365:14)
+#     at param (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:376:14)
+#     at Function.process_params (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:421:3)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:280:10) {
+#   statusCode: 400
+# }
+# ErrorResponse: Invalid task ID
+#     at updateTask (fil<repo>/backend/controllers/taskController.js:165:19)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:149:13)
+#     at Route.dispatch (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:119:3)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at <repo>\\backend\\node_modules\\express\\lib\\router\\index.js:284:15
+#     at param (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:365:14)
+#     at param (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:376:14)
+#     at Function.process_params (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:421:3)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:280:10) {
+#   statusCode: 400
+# }
+# ErrorResponse: Invalid task ID
+#     at deleteTask (fil<repo>/backend/controllers/taskController.js:243:19)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:149:13)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:145:7)
+#     at Route.dispatch (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:119:3)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at <repo>\\backend\\node_modules\\express\\lib\\router\\index.js:284:15
+#     at param (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:365:14)
+#     at param (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:376:14)
+#     at Function.process_params (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:421:3) {
+#   statusCode: 400
+# }
+# ErrorResponse: Invalid task ID
+#     at updateTask (fil<repo>/backend/controllers/taskController.js:165:19)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:149:13)
+#     at Route.dispatch (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:119:3)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at <repo>\\backend\\node_modules\\express\\lib\\router\\index.js:284:15
+#     at param (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:365:14)
+#     at param (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:376:14)
+#     at Function.process_params (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:421:3)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:280:10) {
+#   statusCode: 400
+# }
+# ErrorResponse: Invalid task ID
+#     at deleteTask (fil<repo>/backend/controllers/taskController.js:243:19)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:149:13)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:145:7)
+#     at Route.dispatch (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:119:3)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at <repo>\\backend\\node_modules\\express\\lib\\router\\index.js:284:15
+#     at param (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:365:14)
+#     at param (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:376:14)
+#     at Function.process_params (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:421:3) {
+#   statusCode: 400
+# }
+# ErrorResponse: Invalid task ID
+#     at updateTask (fil<repo>/backend/controllers/taskController.js:165:19)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:149:13)
+#     at Route.dispatch (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:119:3)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at <repo>\\backend\\node_modules\\express\\lib\\router\\index.js:284:15
+#     at param (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:365:14)
+#     at param (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:376:14)
+#     at Function.process_params (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:421:3)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:280:10) {
+#   statusCode: 400
+# }
+# ErrorResponse: Invalid task ID
+#     at deleteTask (fil<repo>/backend/controllers/taskController.js:243:19)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:149:13)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:145:7)
+#     at Route.dispatch (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:119:3)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at <repo>\\backend\\node_modules\\express\\lib\\router\\index.js:284:15
+#     at param (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:365:14)
+#     at param (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:376:14)
+#     at Function.process_params (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:421:3) {
+#   statusCode: 400
+# }
+# ErrorResponse: Invalid task ID
+#     at updateTask (fil<repo>/backend/controllers/taskController.js:165:19)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:149:13)
+#     at Route.dispatch (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:119:3)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at <repo>\\backend\\node_modules\\express\\lib\\router\\index.js:284:15
+#     at param (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:365:14)
+#     at param (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:376:14)
+#     at Function.process_params (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:421:3)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:280:10) {
+#   statusCode: 400
+# }
+# ErrorResponse: Invalid task ID
+#     at deleteTask (fil<repo>/backend/controllers/taskController.js:243:19)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:149:13)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:145:7)
+#     at Route.dispatch (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:119:3)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at <repo>\\backend\\node_modules\\express\\lib\\router\\index.js:284:15
+#     at param (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:365:14)
+#     at param (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:376:14)
+#     at Function.process_params (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:421:3) {
+#   statusCode: 400
+# }
+    # Subtest: Rejects descriptions over 5,000 characters, invalid assignee emails, unknown fields, and invalid task IDs on create/update/delete
+    ok 4 - Rejects descriptions over 5,000 characters, invalid assignee emails, unknown fields, and invalid task IDs on create/update/delete
+      ---
+      duration_ms: 393.7679
+      ...
+# ErrorResponse: Invalid discriminator value. Expected 'delete' | 'update_status' | 'update_priority' | 'update_category'
+#     at bulkTasksAction (fil<repo>/backend/controllers/taskController.js:298:19)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:149:13)
+#     at Route.dispatch (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:119:3)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at <repo>\\backend\\node_modules\\express\\lib\\router\\index.js:284:15
+#     at Function.process_params (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:346:12)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:280:10)
+#     at protect (fil<repo>/backend/middleware/authMiddleware.js:42:5)
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+#   statusCode: 400
+# }
+# ErrorResponse: Task IDs are required
+#     at bulkTasksAction (fil<repo>/backend/controllers/taskController.js:298:19)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:149:13)
+#     at Route.dispatch (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:119:3)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at <repo>\\backend\\node_modules\\express\\lib\\router\\index.js:284:15
+#     at Function.process_params (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:346:12)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:280:10)
+#     at protect (fil<repo>/backend/middleware/authMiddleware.js:42:5)
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+#   statusCode: 400
+# }
+# ErrorResponse: Invalid task ID, Invalid task ID
+#     at bulkTasksAction (fil<repo>/backend/controllers/taskController.js:298:19)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:149:13)
+#     at Route.dispatch (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:119:3)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at <repo>\\backend\\node_modules\\express\\lib\\router\\index.js:284:15
+#     at Function.process_params (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:346:12)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:280:10)
+#     at protect (fil<repo>/backend/middleware/authMiddleware.js:42:5)
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+#   statusCode: 400
+# }
+# ErrorResponse: Expected string, received object
+#     at bulkTasksAction (fil<repo>/backend/controllers/taskController.js:298:19)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:149:13)
+#     at Route.dispatch (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:119:3)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at <repo>\\backend\\node_modules\\express\\lib\\router\\index.js:284:15
+#     at Function.process_params (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:346:12)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:280:10)
+#     at protect (fil<repo>/backend/middleware/authMiddleware.js:42:5)
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+#   statusCode: 400
+# }
+# ErrorResponse: Unrecognized key(s) in object: 'value'
+#     at bulkTasksAction (fil<repo>/backend/controllers/taskController.js:298:19)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:149:13)
+#     at Route.dispatch (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:119:3)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at <repo>\\backend\\node_modules\\express\\lib\\router\\index.js:284:15
+#     at Function.process_params (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:346:12)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:280:10)
+#     at protect (fil<repo>/backend/middleware/authMiddleware.js:42:5)
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+#   statusCode: 400
+# }
+# ErrorResponse: Invalid discriminator value. Expected 'delete' | 'update_status' | 'update_priority' | 'update_category'
+#     at bulkTasksAction (fil<repo>/backend/controllers/taskController.js:298:19)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:149:13)
+#     at Route.dispatch (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:119:3)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at <repo>\\backend\\node_modules\\express\\lib\\router\\index.js:284:15
+#     at Function.process_params (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:346:12)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:280:10)
+#     at protect (fil<repo>/backend/middleware/authMiddleware.js:42:5)
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+#   statusCode: 400
+# }
+# ErrorResponse: Required
+#     at bulkTasksAction (fil<repo>/backend/controllers/taskController.js:298:19)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:149:13)
+#     at Route.dispatch (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:119:3)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at <repo>\\backend\\node_modules\\express\\lib\\router\\index.js:284:15
+#     at Function.process_params (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:346:12)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:280:10)
+#     at protect (fil<repo>/backend/middleware/authMiddleware.js:42:5)
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+#   statusCode: 400
+# }
+# ErrorResponse: Invalid enum value. Expected 'todo' | 'in_progress' | 'review' | 'done', received 'invalid_status'
+#     at bulkTasksAction (fil<repo>/backend/controllers/taskController.js:298:19)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:149:13)
+#     at Route.dispatch (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:119:3)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at <repo>\\backend\\node_modules\\express\\lib\\router\\index.js:284:15
+#     at Function.process_params (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:346:12)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:280:10)
+#     at protect (fil<repo>/backend/middleware/authMiddleware.js:42:5)
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+#   statusCode: 400
+# }
+# ErrorResponse: Expected 'low' | 'medium' | 'high', received object
+#     at bulkTasksAction (fil<repo>/backend/controllers/taskController.js:298:19)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:149:13)
+#     at Route.dispatch (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:119:3)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at <repo>\\backend\\node_modules\\express\\lib\\router\\index.js:284:15
+#     at Function.process_params (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:346:12)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:280:10)
+#     at protect (fil<repo>/backend/middleware/authMiddleware.js:42:5)
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+#   statusCode: 400
+# }
+# ErrorResponse: Invalid enum value. Expected 'development' | 'design' | 'marketing' | 'finance' | 'operations' | 'general', received 'invalid_category'
+#     at bulkTasksAction (fil<repo>/backend/controllers/taskController.js:298:19)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:149:13)
+#     at Route.dispatch (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:119:3)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at <repo>\\backend\\node_modules\\express\\lib\\router\\index.js:284:15
+#     at Function.process_params (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:346:12)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:280:10)
+#     at protect (fil<repo>/backend/middleware/authMiddleware.js:42:5)
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+#   statusCode: 400
+# }
+# ErrorResponse: Unrecognized key(s) in object: 'extra'
+#     at bulkTasksAction (fil<repo>/backend/controllers/taskController.js:298:19)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:149:13)
+#     at Route.dispatch (<repo>\\backend\\node_modules\\express\\lib\\router\\route.js:119:3)
+#     at Layer.handle [as handle_request] (<repo>\\backend\\node_modules\\express\\lib\\router\\layer.js:95:5)
+#     at <repo>\\backend\\node_modules\\express\\lib\\router\\index.js:284:15
+#     at Function.process_params (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:346:12)
+#     at next (<repo>\\backend\\node_modules\\express\\lib\\router\\index.js:280:10)
+#     at protect (fil<repo>/backend/middleware/authMiddleware.js:42:5)
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+#   statusCode: 400
+# }
+# [ISP-04] { action: 'unknown', decision: 'rejected' }
+# [ISP-04] { action: 'unknown', decision: 'rejected' }
+# [ISP-04] { action: 'unknown', decision: 'rejected' }
+# [ISP-04] { action: 'unknown', decision: 'rejected' }
+    # Subtest: Bulk route rejects invalid IDs/actions/values/extra fields, User email regex avoids ReDoS, and voice process validates body
+    ok 5 - Bulk route rejects invalid IDs/actions/values/extra fields, User email regex avoids ReDoS, and voice process validates body
+      ---
+      duration_ms: 329.4149
+      ...
+    # Subtest: Controller rejects non-ObjectId user identifiers and handles disconnected mockStore pagination cleanly
+    ok 6 - Controller rejects non-ObjectId user identifiers and handles disconnected mockStore pagination cleanly
+      ---
+      duration_ms: 9.878
+      ...
+    1..6
+ok 48 - R5 / ISP-05 Input Validation and NoSQL Injection Prevention
+  ---
+  duration_ms: 3078.4088
+  type: 'suite'
+  ...
+# Subtest: T21: register and send-code replies are identical for every account state, with mail up, down or on cooldown
+ok 49 - T21: register and send-code replies are identical for every account state, with mail up, down or on cooldown
+  ---
+  duration_ms: 1831.2937
+  ...
+# Subtest: ISP-06 6.5: a failed delivery writes an otp_delivery_failure event with a pseudonym and no address, code or token
+ok 50 - ISP-06 6.5: a failed delivery writes an otp_delivery_failure event with a pseudonym and no address, code or token
+  ---
+  duration_ms: 53.4345
+  ...
+# Subtest: ISP-06 6.5: a failed resend claim gets the generic reply and writes a resend_claim_failed event
+ok 51 - ISP-06 6.5: a failed resend claim gets the generic reply and writes a resend_claim_failed event
+  ---
+  duration_ms: 40.5434
+  ...
+# Subtest: T6-07: unknown-address, wrong-code and blocked-account verification replies match in status, body and timing
+ok 52 - T6-07: unknown-address, wrong-code and blocked-account verification replies match in status, body and timing
+  ---
+  duration_ms: 1936.2145
+  ...
+# /api/auth/login/verify-otp median of 20 samples: unknown address 7.25 ms, wrong code 17.37 ms, blocked account 8.26 ms; spread 10.12 ms
+# /api/auth/verify-otp median of 20 samples: unknown address 7.03 ms, wrong code 16.34 ms, blocked account 7.95 ms; spread 9.31 ms
+# ErrorResponse: Invalid or expired OTP code
+#     at loginVerifyOtp (fil<repo>/backend/controllers/authController.js:755:19)
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+#   statusCode: 400
+# }
+# ErrorResponse: Invalid or expired OTP code
+#     at loginVerifyOtp (fil<repo>/backend/controllers/authController.js:755:19)
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+#   statusCode: 400
+# }
+# ErrorResponse: Invalid or expired OTP code
+#     at loginVerifyOtp (fil<repo>/backend/controllers/authController.js:755:19)
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+#   statusCode: 400
+# }
+# ErrorResponse: Invalid or expired OTP code
+#     at loginVerifyOtp (fil<repo>/backend/controllers/authController.js:755:19)
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+#   statusCode: 400
+# }
+# ErrorResponse: Invalid or expired OTP code
+#     at loginVerifyOtp (fil<repo>/backend/controllers/authController.js:755:19)
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+#   statusCode: 400
+# }
+# ErrorResponse: Invalid or expired OTP code
+#     at loginVerifyOtp (fil<repo>/backend/controllers/authController.js:755:19)
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+#   statusCode: 400
+# }
+# Subtest: T18: fifth OTP failure locks account and lock requests do not extend expiry
+ok 53 - T18: fifth OTP failure locks account and lock requests do not extend expiry
+  ---
+  duration_ms: 1834.4972
+  ...
+# ErrorResponse: Invalid or expired OTP code
+#     at loginVerifyOtp (fil<repo>/backend/controllers/authController.js:755:19)
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+#   statusCode: 400
+# }
+# ErrorResponse: Invalid or expired OTP code
+#     at loginVerifyOtp (fil<repo>/backend/controllers/authController.js:755:19)
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+#   statusCode: 400
+# }
+# Subtest: T19: expired OTP is rejected and OTP cannot be reused
+ok 54 - T19: expired OTP is rejected and OTP cannot be reused
+  ---
+  duration_ms: 115.0986
+  ...
+# Subtest: T20: missing SMTP configuration fails closed
+ok 55 - T20: missing SMTP configuration fails closed
+  ---
+  duration_ms: 9.0273
+  ...
+# Subtest: T21: unknown login send address returns generic success
+ok 56 - T21: unknown login send address returns generic success
+  ---
+  duration_ms: 24.2611
+  ...
+# Subtest: R6: rate-limited existing account and unknown login send are indistinguishable
+ok 57 - R6: rate-limited existing account and unknown login send are indistinguishable
+  ---
+  duration_ms: 31.9407
+  ...
+# Subtest: T22: security events contain no OTP, token, or email values and TTL is configured
+ok 58 - T22: security events contain no OTP, token, or email values and TTL is configured
+  ---
+  duration_ms: 57.4429
+  ...
+# ErrorResponse: Invalid or expired OTP code
+#     at loginVerifyOtp (fil<repo>/backend/controllers/authController.js:755:19)
+#     at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+#   statusCode: 400
+# }
+# Subtest: T19 additional: simultaneous valid verification allows only one success
+ok 59 - T19 additional: simultaneous valid verification allows only one success
+  ---
+  duration_ms: 106.1327
+  ...
+# Subtest: R6 resend: cooldown and hourly limit are enforced in MongoDB
+ok 60 - R6 resend: cooldown and hourly limit are enforced in MongoDB
+  ---
+  duration_ms: 45.838
+  ...
+# Subtest: R6: unknown, wrong-code, and blocked-account verification replies are equivalent
+ok 61 - R6: unknown, wrong-code, and blocked-account verification replies are equivalent
+  ---
+  duration_ms: 46.2699
+  ...
+# Subtest: R6: invalid OTP HMAC key fails closed
+ok 62 - R6: invalid OTP HMAC key fails closed
+  ---
+  duration_ms: 6.7807
+  ...
+# Subtest: R6: Ethereal is disabled on Vercel
+ok 63 - R6: Ethereal is disabled on Vercel
+  ---
+  duration_ms: 6.243
+  ...
+# Subtest: R6: getMe returns only approved user fields
+ok 64 - R6: getMe returns only approved user fields
+  ---
+  duration_ms: 66.7551
+  ...
+# Subtest: R6: email configuration accepts complete SMTP
+ok 65 - R6: email configuration accepts complete SMTP
+  ---
+  duration_ms: 6.7328
+  ...
+# Subtest: R6: email configuration rejects missing production SMTP
+ok 66 - R6: email configuration rejects missing production SMTP
+  ---
+  duration_ms: 8.3097
+  ...
+# Subtest: R6: sendEmail uses SMTP transport when configured
+ok 67 - R6: sendEmail uses SMTP transport when configured
+  ---
+  duration_ms: 7.907
+  ...
+# Subtest: R6: sendEmail uses explicitly enabled local Ethereal
+ok 68 - R6: sendEmail uses explicitly enabled local Ethereal
+  ---
+  duration_ms: 14.9104
+  ...
+# Subtest: R6: issueOtpForUser sends and stores a verifier
+ok 69 - R6: issueOtpForUser sends and stores a verifier
+  ---
+  duration_ms: 25.1212
+  ...
+# Subtest: R6: issueOtpForUser reports resend limit
+ok 70 - R6: issueOtpForUser reports resend limit
+  ---
+  duration_ms: 13.6388
+  ...
+# Subtest: R6: issueOtpForUser reports email send failure
+ok 71 - R6: issueOtpForUser reports email send failure
+  ---
+  duration_ms: 25.3416
+  ...
+# Subtest: parses login navigation commands
+ok 72 - parses login navigation commands
+  ---
+  duration_ms: 6.659
+  ...
+# Subtest: parses Google OAuth commands
+ok 73 - parses Google OAuth commands
+  ---
+  duration_ms: 0.6417
+  ...
+1..73
+# tests 94
+# suites 2
+# pass 94
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 22041.4159
+backend exit 0

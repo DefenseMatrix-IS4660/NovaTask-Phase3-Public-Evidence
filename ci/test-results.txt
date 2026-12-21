@@ -1,0 +1,26 @@
+GitHub Actions | SonarQube scan | main 1863cc2 | 21 December 2026
+https://github.com/DefenseMatrix-IS4660/NovaTask/actions/runs/50766696963/job/156659076401
+
+Selected original log lines with source line numbers.
+
+ 184  SonarQube scan	UNKNOWN STEP	2026-12-21T09:08:43.9750135Z > novatask-backend@1.0.0 test:coverage
+ 191  SonarQube scan	UNKNOWN STEP	2026-12-21T09:08:44.1546124Z Skipped, does not use node:test: tests/auth.test.js
+2545  SonarQube scan	UNKNOWN STEP	2026-12-21T09:08:52.9994567Z # tests 94
+2546  SonarQube scan	UNKNOWN STEP	2026-12-21T09:08:52.9994863Z # suites 2
+2547  SonarQube scan	UNKNOWN STEP	2026-12-21T09:08:52.9995422Z # pass 94
+2548  SonarQube scan	UNKNOWN STEP	2026-12-21T09:08:52.9995717Z # fail 0
+2549  SonarQube scan	UNKNOWN STEP	2026-12-21T09:08:52.9996055Z # cancelled 0
+2550  SonarQube scan	UNKNOWN STEP	2026-12-21T09:08:52.9996406Z # skipped 0
+2551  SonarQube scan	UNKNOWN STEP	2026-12-21T09:08:52.9996643Z # todo 0
+2552  SonarQube scan	UNKNOWN STEP	2026-12-21T09:08:52.9997011Z # duration_ms 8810.723381
+2583  SonarQube scan	UNKNOWN STEP	2026-12-21T09:08:56.0053435Z > novatask-frontend@1.0.0 test:coverage
+2750  SonarQube scan	UNKNOWN STEP	2026-12-21T09:08:56.4113153Z # tests 24
+2751  SonarQube scan	UNKNOWN STEP	2026-12-21T09:08:56.4113377Z # suites 2
+2752  SonarQube scan	UNKNOWN STEP	2026-12-21T09:08:56.4113622Z # pass 24
+2753  SonarQube scan	UNKNOWN STEP	2026-12-21T09:08:56.4113832Z # fail 0
+2754  SonarQube scan	UNKNOWN STEP	2026-12-21T09:08:56.4114017Z # cancelled 0
+2755  SonarQube scan	UNKNOWN STEP	2026-12-21T09:08:56.4114280Z # skipped 0
+2756  SonarQube scan	UNKNOWN STEP	2026-12-21T09:08:56.4114495Z # todo 0
+2757  SonarQube scan	UNKNOWN STEP	2026-12-21T09:08:56.4114721Z # duration_ms 199.238771
+2998  SonarQube scan	UNKNOWN STEP	2026-12-21T09:09:40.9316844Z 09:09:40.931 INFO  SCM revision ID '1863cc2c2be4b536b5790000b1d00f36f6b4e3b8'
+3010  SonarQube scan	UNKNOWN STEP	2026-12-21T09:09:48.9876321Z 09:09:48.987 INFO  EXECUTION SUCCESS

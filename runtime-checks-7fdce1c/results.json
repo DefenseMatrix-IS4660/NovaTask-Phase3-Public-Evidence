@@ -1,0 +1,46 @@
+{
+  "rule43_task_status_attack": {
+    "status": 400,
+    "body": "{\"success\":false,\"error\":\"Invalid enum value. Expected 'todo' | 'in_progress' | 'review' | 'done', received 'webapps/6b28a6204b6f33bbf95d840b'\"}"
+  },
+  "rule43_task_status_random": {
+    "status": 400,
+    "body": "{\"success\":false,\"error\":\"Invalid enum value. Expected 'todo' | 'in_progress' | 'review' | 'done', received 'rlctcefhkeadthzaejdajpvexgjcdswphsslsf'\"}"
+  },
+  "rule43_settings_theme_attack": {
+    "status": 400,
+    "body": "{\"success\":false,\"error\":\"`settings` is not a valid enum value for path `theme`.\"}"
+  },
+  "rule43_settings_theme_random": {
+    "status": 400,
+    "body": "{\"success\":false,\"error\":\"`rlctcefhkeadthzaejdajpvexgjcdswphsslsf` is not a valid enum value for path `theme`.\"}"
+  },
+  "t15_repeated_filter": {
+    "status": 400,
+    "body": "{\"success\":false,\"error\":\"Expected 'todo' | 'in_progress' | 'review' | 'done', received array\"}"
+  },
+  "t15_array_filter": {
+    "status": 400,
+    "body": "{\"success\":false,\"error\":\"Expected 'todo' | 'in_progress' | 'review' | 'done', received array\"}"
+  },
+  "t15_array_search": {
+    "status": 400,
+    "body": "{\"success\":false,\"error\":\"Expected string, received array\"}"
+  },
+  "t21_send_otp_registered_send_fails": {
+    "status": 503,
+    "body": "{\"success\":false,\"error\":\"OTP sending is temporarily unavailable\"}"
+  },
+  "t21_send_otp_unknown": {
+    "status": 200,
+    "body": "{\"success\":true,\"message\":\"If the account is eligible, a verification code has been sent.\"}"
+  },
+  "t21_register_existing_unverified_send_fails": {
+    "status": 503,
+    "body": "{\"success\":false,\"error\":\"OTP sending is temporarily unavailable\"}"
+  },
+  "t21_register_verified_existing": {
+    "status": 200,
+    "body": "{\"success\":true,\"message\":\"If the account is eligible, a verification code has been sent.\"}"
+  }
+}

@@ -1,0 +1,38 @@
+﻿PR,Head commit,Check,Conclusion,Completed at (UTC),Approved at (UTC),Approval on head commit,Check finished before approval,Check URL
+#1,3ec8076,SonarCloud Code Analysis,success,2026-12-17T15:00:47Z,2026-12-17T15:23:14Z,True,True,https://github.com/DefenseMatrix-IS4660/NovaTask/runs/154407656538
+#1,3ec8076,SonarQube scan,success,2026-12-17T14:53:14Z,2026-12-17T15:23:14Z,True,True,https://github.com/DefenseMatrix-IS4660/NovaTask/actions/runs/50080969725/job/154401307949
+#2,1f72ec2,SonarCloud Code Analysis,success,2026-12-17T15:59:19Z,2026-12-17T16:37:57Z,True,True,https://github.com/DefenseMatrix-IS4660/NovaTask/runs/154452133883
+#2,1f72ec2,SonarQube scan,success,2026-12-17T15:59:23Z,2026-12-17T16:37:57Z,True,True,https://github.com/DefenseMatrix-IS4660/NovaTask/actions/runs/50094953067/job/154450911565
+#3,7e76f05,SonarCloud Code Analysis,success,2026-12-17T16:57:42Z,2026-12-17T17:10:18Z,True,True,https://github.com/DefenseMatrix-IS4660/NovaTask/runs/154495447903
+#3,7e76f05,ZAP scan,success,2026-12-17T16:59:08Z,2026-12-17T17:10:18Z,True,True,https://github.com/DefenseMatrix-IS4660/NovaTask/actions/runs/50107324289/job/154494713328
+#3,7e76f05,SonarQube scan,success,2026-12-17T16:57:44Z,2026-12-17T17:10:18Z,True,True,https://github.com/DefenseMatrix-IS4660/NovaTask/actions/runs/50107324108/job/154494710450
+#4,56a9de2,SonarCloud Code Analysis,success,2026-12-18T07:52:34Z,2026-12-18T07:59:06Z,True,True,https://github.com/DefenseMatrix-IS4660/NovaTask/runs/154988535928
+#4,56a9de2,SonarQube scan,success,2026-12-18T07:52:38Z,2026-12-18T07:59:06Z,True,True,https://github.com/DefenseMatrix-IS4660/NovaTask/actions/runs/50251531950/job/154987820516
+#4,56a9de2,SonarQube scan,success,2026-12-17T19:26:55Z,2026-12-18T07:59:06Z,True,True,https://github.com/DefenseMatrix-IS4660/NovaTask/actions/runs/50137956287/job/154602472664
+#5,b766187,SonarCloud Code Analysis,success,2026-12-18T08:27:52Z,2026-12-18T10:08:56Z,True,True,https://github.com/DefenseMatrix-IS4660/NovaTask/runs/155006025755
+#5,b766187,SonarQube scan,success,2026-12-18T08:27:55Z,2026-12-18T10:08:56Z,True,True,https://github.com/DefenseMatrix-IS4660/NovaTask/actions/runs/50256844457/job/155005455256
+#6,075f858,SonarCloud Code Analysis,success,2026-12-18T13:33:30Z,2026-12-18T15:10:04Z,True,True,https://github.com/DefenseMatrix-IS4660/NovaTask/runs/155171674097
+#6,075f858,SonarQube scan,success,2026-12-18T13:33:34Z,2026-12-18T15:10:04Z,True,True,https://github.com/DefenseMatrix-IS4660/NovaTask/actions/runs/50305719633/job/155170837801
+#7,a34cefb,SonarCloud Code Analysis,success,2026-12-20T16:37:34Z,2026-12-20T17:50:26Z,True,True,https://github.com/DefenseMatrix-IS4660/NovaTask/runs/156293478287
+#7,a34cefb,SonarQube scan,success,2026-12-20T16:37:38Z,2026-12-20T17:50:26Z,True,True,https://github.com/DefenseMatrix-IS4660/NovaTask/actions/runs/50651225005/job/156293000748
+#7,a34cefb,Gitleaks (T03),success,2026-12-20T16:36:20Z,2026-12-20T17:50:26Z,True,True,https://github.com/DefenseMatrix-IS4660/NovaTask/actions/runs/50651224900/job/156293000418
+#8,a5785da,SonarCloud Code Analysis,success,2026-12-20T11:25:35Z,2026-12-20T11:49:39Z,True,True,https://github.com/DefenseMatrix-IS4660/NovaTask/runs/156191968447
+#8,a5785da,Gitleaks (T03),success,2026-12-20T11:24:09Z,2026-12-20T11:49:39Z,True,True,https://github.com/DefenseMatrix-IS4660/NovaTask/actions/runs/50618786196/job/156191448650
+#8,a5785da,ZAP scan,success,2026-12-20T11:26:27Z,2026-12-20T11:49:39Z,True,True,https://github.com/DefenseMatrix-IS4660/NovaTask/actions/runs/50618786054/job/156191448443
+#8,a5785da,SonarQube scan,success,2026-12-20T11:25:40Z,2026-12-20T11:49:39Z,True,True,https://github.com/DefenseMatrix-IS4660/NovaTask/actions/runs/50618786086/job/156191448278
+#9,4e4a51e,SonarCloud Code Analysis,success,2026-12-20T14:08:17Z,2026-12-20T17:49:02Z,True,True,https://github.com/DefenseMatrix-IS4660/NovaTask/runs/156243288939
+#9,4e4a51e,SonarQube scan,success,2026-12-20T14:08:21Z,2026-12-20T17:49:02Z,True,True,https://github.com/DefenseMatrix-IS4660/NovaTask/actions/runs/50635225651/job/156242841045
+#9,4e4a51e,ZAP scan,success,2026-12-20T14:09:24Z,2026-12-20T17:49:02Z,True,True,https://github.com/DefenseMatrix-IS4660/NovaTask/actions/runs/50635225543/job/156242840506
+#9,4e4a51e,Gitleaks (T03),success,2026-12-20T14:07:04Z,2026-12-20T17:49:02Z,True,True,https://github.com/DefenseMatrix-IS4660/NovaTask/actions/runs/50635225545/job/156242840229
+#10,999f724,SonarCloud Code Analysis,success,2026-12-20T16:49:41Z,2026-12-20T17:50:24Z,True,True,https://github.com/DefenseMatrix-IS4660/NovaTask/runs/156297545416
+#10,999f724,SonarQube scan,success,2026-12-20T16:49:44Z,2026-12-20T17:50:24Z,True,True,https://github.com/DefenseMatrix-IS4660/NovaTask/actions/runs/50652541955/job/156297124256
+#10,999f724,Gitleaks (T03),success,2026-12-20T16:48:43Z,2026-12-20T17:50:24Z,True,True,https://github.com/DefenseMatrix-IS4660/NovaTask/actions/runs/50652541907/job/156297124155
+#11,b147eed,SonarCloud Code Analysis,success,2026-12-21T02:53:14Z,2026-12-21T03:01:35Z,True,True,https://github.com/DefenseMatrix-IS4660/NovaTask/runs/156501323268
+#11,b147eed,Gitleaks (T03),success,2026-12-21T02:51:59Z,2026-12-21T03:01:35Z,True,True,https://github.com/DefenseMatrix-IS4660/NovaTask/actions/runs/50717153250/job/156500816993
+#11,b147eed,SonarQube scan,success,2026-12-21T02:53:17Z,2026-12-21T03:01:35Z,True,True,https://github.com/DefenseMatrix-IS4660/NovaTask/actions/runs/50717153306/job/156500816971
+#12,9a823a1,SonarCloud Code Analysis,success,2026-12-21T07:25:42Z,2026-12-21T09:08:20Z,True,True,https://github.com/DefenseMatrix-IS4660/NovaTask/runs/156608045734
+#12,9a823a1,SonarQube scan,success,2026-12-21T07:25:45Z,2026-12-21T09:08:20Z,True,True,https://github.com/DefenseMatrix-IS4660/NovaTask/actions/runs/50750900682/job/156607375647
+#12,9a823a1,Gitleaks (T03),success,2026-12-21T07:24:26Z,2026-12-21T09:08:20Z,True,True,https://github.com/DefenseMatrix-IS4660/NovaTask/actions/runs/50750900690/job/156607375629
+#13,62bf798,SonarCloud Code Analysis,success,2026-12-21T07:57:56Z,2026-12-21T08:02:42Z,True,True,https://github.com/DefenseMatrix-IS4660/NovaTask/runs/156622646072
+#13,62bf798,Gitleaks (T03),success,2026-12-21T07:56:26Z,2026-12-21T08:02:42Z,True,True,https://github.com/DefenseMatrix-IS4660/NovaTask/actions/runs/50755464352/job/156621879851
+#13,62bf798,SonarQube scan,success,2026-12-21T07:57:59Z,2026-12-21T08:02:42Z,True,True,https://github.com/DefenseMatrix-IS4660/NovaTask/actions/runs/50755464350/job/156621879781

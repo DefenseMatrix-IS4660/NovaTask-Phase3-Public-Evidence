@@ -1,0 +1,12 @@
+Test runs for the two follow-up changes (21 Dec 2026)
+
+1. Both patches applied together on main 7fdce1c, local Node v20.17.0:
+   backend 94/94 pass, frontend 24/24 pass, 0 fail (full output in 'P4+P5 combined test results.txt').
+   T6-07 medians (20 samples): /api/auth/login/verify-otp median of 20 samples: unknown address 7.25 ms, wrong code 17.37 ms, blocked account 8.26 ms; spread 10.12 ms /api/auth/verify-otp median of 20 samples: unknown address 7.03 ms, wrong code 16.34 ms, blocked account 7.95 ms; spread 9.31 ms 
+
+2. CI ('SonarQube scan' check runs the full backend and frontend suites with coverage on Node 22): passed on PR #12 head 9a823a1, PR #13 head 62bf798, main 850b962 and main 1863cc2.
+
+3. R2 reported failures when running locally on Node 20.14.0. The same suites were run on Node 20.14.0 for comparison:
+   main 7fdce1c (no patch):      backend 72/84 pass, frontend 21/24 pass
+   R2 branch 62bf798:            backend 79/90 pass, frontend 21/24 pass
+   The failures are in other members' test files (T01, T07 to T13, T15 to T17, frontend apiRefresh) and also occur on main without the patch (12 backend failures there, 11 on the branch; the set varies between runs). The R2 suite passed in both runs, and CI on Node 22 passes every test, so the failures are not caused by the change. Their cause on that Node version was not investigated.

@@ -1,0 +1,1740 @@
+{
+  "total": 16,
+  "p": 1,
+  "ps": 500,
+  "paging": {
+    "pageIndex": 1,
+    "pageSize": 500,
+    "total": 16
+  },
+  "effortTotal": 389,
+  "debtTotal": 389,
+  "issues": [
+    {
+      "key": "AaKEeAlABoS4jjHNWYtn",
+      "rule": "jssecurity:S5145",
+      "severity": "MINOR",
+      "component": "DefenseMatrix-IS4660_NovaTask:backend/middleware/authMiddleware.js",
+      "project": "DefenseMatrix-IS4660_NovaTask",
+      "hash": "bcb2c9bc8f14b77771b6976d658c993e",
+      "textRange": {
+        "startLine": 30,
+        "endLine": 30,
+        "startOffset": 12,
+        "endOffset": 15
+      },
+      "flows": [
+        {
+          "locations": [
+            {
+              "component": "DefenseMatrix-IS4660_NovaTask:backend/middleware/authMiddleware.js",
+              "textRange": {
+                "startLine": 30,
+                "endLine": 30,
+                "startOffset": 12,
+                "endOffset": 15
+              },
+              "msg": "Sink: this invocation is not safe; a malicious value can be used as argument"
+            },
+            {
+              "component": "DefenseMatrix-IS4660_NovaTask:backend/middleware/authMiddleware.js",
+              "textRange": {
+                "startLine": 30,
+                "endLine": 30,
+                "startOffset": 16,
+                "endOffset": 91
+              },
+              "msg": "This concatenation can propagate malicious content to the newly created string"
+            },
+            {
+              "component": "DefenseMatrix-IS4660_NovaTask:backend/middleware/authMiddleware.js",
+              "textRange": {
+                "startLine": 30,
+                "endLine": 30,
+                "startOffset": 87,
+                "endOffset": 89
+              },
+              "msg": "A malicious value was previously assigned to field ‘id’"
+            },
+            {
+              "component": "DefenseMatrix-IS4660_NovaTask:backend/middleware/authMiddleware.js",
+              "textRange": {
+                "startLine": 22,
+                "endLine": 22,
+                "startOffset": 24,
+                "endOffset": 30
+              },
+              "msg": "Source: a user can craft an HTTP request with malicious content"
+            }
+          ]
+        }
+      ],
+      "resolution": "FIXED",
+      "status": "CLOSED",
+      "message": "Log Injection via unsanitized user input",
+      "effort": "30min",
+      "debt": "30min",
+      "tags": [
+        "cwe"
+      ],
+      "creationDate": "2026-07-07T10:38:41+0000",
+      "updateDate": "2026-12-20T11:50:44+0000",
+      "closeDate": "2026-12-20T11:50:44+0000",
+      "type": "VULNERABILITY",
+      "organization": "defensematrix-is4660",
+      "codeVariants": [],
+      "cleanCodeAttribute": "COMPLETE",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "SECURITY",
+          "severity": "LOW"
+        }
+      ],
+      "issueStatus": "FIXED",
+      "projectName": "NovaTask",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "3b05b128-71af-4ec2-a7b9-7d36a8c377dc",
+      "lastChangeSource": "ANALYSIS",
+      "producer": "SCANNER"
+    },
+    {
+      "key": "AaKEeAlABoS4jjHNWYto",
+      "rule": "jssecurity:S5145",
+      "severity": "MINOR",
+      "component": "DefenseMatrix-IS4660_NovaTask:backend/middleware/authMiddleware.js",
+      "project": "DefenseMatrix-IS4660_NovaTask",
+      "hash": "7ed28ab303db4f770274fb5c75d73b12",
+      "textRange": {
+        "startLine": 41,
+        "endLine": 41,
+        "startOffset": 14,
+        "endOffset": 17
+      },
+      "flows": [
+        {
+          "locations": [
+            {
+              "component": "DefenseMatrix-IS4660_NovaTask:backend/middleware/authMiddleware.js",
+              "textRange": {
+                "startLine": 41,
+                "endLine": 41,
+                "startOffset": 14,
+                "endOffset": 17
+              },
+              "msg": "Sink: this invocation is not safe; a malicious value can be used as argument"
+            },
+            {
+              "component": "DefenseMatrix-IS4660_NovaTask:backend/middleware/authMiddleware.js",
+              "textRange": {
+                "startLine": 41,
+                "endLine": 41,
+                "startOffset": 18,
+                "endOffset": 71
+              },
+              "msg": "This concatenation can propagate malicious content to the newly created string"
+            },
+            {
+              "component": "DefenseMatrix-IS4660_NovaTask:backend/middleware/authMiddleware.js",
+              "textRange": {
+                "startLine": 41,
+                "endLine": 41,
+                "startOffset": 67,
+                "endOffset": 69
+              },
+              "msg": "A malicious value was previously assigned to field ‘id’"
+            },
+            {
+              "component": "DefenseMatrix-IS4660_NovaTask:backend/middleware/authMiddleware.js",
+              "textRange": {
+                "startLine": 22,
+                "endLine": 22,
+                "startOffset": 24,
+                "endOffset": 30
+              },
+              "msg": "Source: a user can craft an HTTP request with malicious content"
+            }
+          ]
+        }
+      ],
+      "resolution": "FIXED",
+      "status": "CLOSED",
+      "message": "Log Injection via unsanitized user input",
+      "effort": "30min",
+      "debt": "30min",
+      "tags": [
+        "cwe"
+      ],
+      "creationDate": "2026-07-07T10:38:41+0000",
+      "updateDate": "2026-12-20T11:50:44+0000",
+      "closeDate": "2026-12-20T11:50:44+0000",
+      "type": "VULNERABILITY",
+      "organization": "defensematrix-is4660",
+      "codeVariants": [],
+      "cleanCodeAttribute": "COMPLETE",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "SECURITY",
+          "severity": "LOW"
+        }
+      ],
+      "issueStatus": "FIXED",
+      "projectName": "NovaTask",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "3b05b128-71af-4ec2-a7b9-7d36a8c377dc",
+      "lastChangeSource": "ANALYSIS",
+      "producer": "SCANNER"
+    },
+    {
+      "key": "AaKEeAmCBoS4jjHNWYui",
+      "rule": "jssecurity:S8475",
+      "severity": "MINOR",
+      "component": "DefenseMatrix-IS4660_NovaTask:frontend/src/contexts/AuthContext.jsx",
+      "project": "DefenseMatrix-IS4660_NovaTask",
+      "hash": "2c5fcf38de84f64db94e940e54db9f41",
+      "textRange": {
+        "startLine": 40,
+        "endLine": 40,
+        "startOffset": 21,
+        "endOffset": 28
+      },
+      "flows": [
+        {
+          "locations": [
+            {
+              "component": "DefenseMatrix-IS4660_NovaTask:frontend/src/contexts/AuthContext.jsx",
+              "textRange": {
+                "startLine": 40,
+                "endLine": 40,
+                "startOffset": 21,
+                "endOffset": 28
+              },
+              "msg": "Sink: this invocation is not safe; a malicious value can be used as argument"
+            },
+            {
+              "component": "DefenseMatrix-IS4660_NovaTask:frontend/src/contexts/AuthContext.jsx",
+              "textRange": {
+                "startLine": 40,
+                "endLine": 40,
+                "startOffset": 44,
+                "endOffset": 52
+              },
+              "msg": "A malicious value was previously assigned to field ‘urlToken’"
+            },
+            {
+              "component": "DefenseMatrix-IS4660_NovaTask:frontend/src/contexts/AuthContext.jsx",
+              "textRange": {
+                "startLine": 29,
+                "endLine": 29,
+                "startOffset": 10,
+                "endOffset": 18
+              },
+              "msg": "A malicious value can be assigned to field ‘urlToken’"
+            },
+            {
+              "component": "DefenseMatrix-IS4660_NovaTask:frontend/src/contexts/AuthContext.jsx",
+              "textRange": {
+                "startLine": 28,
+                "endLine": 28,
+                "startOffset": 57,
+                "endOffset": 63
+              },
+              "msg": "A malicious value was previously assigned to field ‘search’"
+            },
+            {
+              "component": "DefenseMatrix-IS4660_NovaTask:frontend/src/contexts/AuthContext.jsx",
+              "textRange": {
+                "startLine": 28,
+                "endLine": 28,
+                "startOffset": 48,
+                "endOffset": 56
+              },
+              "msg": "Source: a user can craft an HTTP request with malicious content"
+            }
+          ]
+        }
+      ],
+      "resolution": "FIXED",
+      "status": "CLOSED",
+      "message": "Browser Storage Poisoning via unsanitized user input",
+      "effort": "20min",
+      "debt": "20min",
+      "tags": [
+        "cwe"
+      ],
+      "creationDate": "2026-07-06T21:45:16+0000",
+      "updateDate": "2026-12-18T10:10:57+0000",
+      "closeDate": "2026-12-18T10:10:57+0000",
+      "type": "VULNERABILITY",
+      "organization": "defensematrix-is4660",
+      "codeVariants": [],
+      "cleanCodeAttribute": "TRUSTWORTHY",
+      "cleanCodeAttributeCategory": "RESPONSIBLE",
+      "impacts": [
+        {
+          "softwareQuality": "SECURITY",
+          "severity": "HIGH"
+        }
+      ],
+      "issueStatus": "FIXED",
+      "projectName": "NovaTask",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "dfb2dfc5-90a7-4630-95e7-f204d44aca2b",
+      "lastChangeSource": "ANALYSIS",
+      "producer": "SCANNER"
+    },
+    {
+      "key": "AaKEeAl8BoS4jjHNWYud",
+      "rule": "jssecurity:S5145",
+      "severity": "MINOR",
+      "component": "DefenseMatrix-IS4660_NovaTask:frontend/src/contexts/VoiceContext.jsx",
+      "project": "DefenseMatrix-IS4660_NovaTask",
+      "hash": "174d49ccd940710e76c31051070af5de",
+      "textRange": {
+        "startLine": 499,
+        "endLine": 499,
+        "startOffset": 14,
+        "endOffset": 17
+      },
+      "flows": [
+        {
+          "locations": [
+            {
+              "component": "DefenseMatrix-IS4660_NovaTask:frontend/src/contexts/VoiceContext.jsx",
+              "textRange": {
+                "startLine": 499,
+                "endLine": 499,
+                "startOffset": 14,
+                "endOffset": 17
+              },
+              "msg": "Sink: this invocation is not safe; a malicious value can be used as argument"
+            },
+            {
+              "component": "DefenseMatrix-IS4660_NovaTask:frontend/src/contexts/VoiceContext.jsx",
+              "textRange": {
+                "startLine": 499,
+                "endLine": 499,
+                "startOffset": 71,
+                "endOffset": 81
+              },
+              "msg": "A malicious value was previously assigned to field ‘parameters’"
+            },
+            {
+              "component": "DefenseMatrix-IS4660_NovaTask:frontend/src/contexts/VoiceContext.jsx",
+              "textRange": {
+                "startLine": 497,
+                "endLine": 497,
+                "startOffset": 22,
+                "endOffset": 32
+              },
+              "msg": "A malicious value can be assigned to field ‘parameters’"
+            },
+            {
+              "component": "DefenseMatrix-IS4660_NovaTask:frontend/src/contexts/VoiceContext.jsx",
+              "textRange": {
+                "startLine": 497,
+                "endLine": 497,
+                "startOffset": 22,
+                "endOffset": 32
+              },
+              "msg": "Source: when this remote server gets compromised, this response will contain malicious data"
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "DefenseMatrix-IS4660_NovaTask:frontend/src/contexts/VoiceContext.jsx",
+              "textRange": {
+                "startLine": 499,
+                "endLine": 499,
+                "startOffset": 14,
+                "endOffset": 17
+              },
+              "msg": "Sink: this invocation is not safe; a malicious value can be used as argument"
+            },
+            {
+              "component": "DefenseMatrix-IS4660_NovaTask:frontend/src/contexts/VoiceContext.jsx",
+              "textRange": {
+                "startLine": 499,
+                "endLine": 499,
+                "startOffset": 18,
+                "endOffset": 69
+              },
+              "msg": "This concatenation can propagate malicious content to the newly created string"
+            },
+            {
+              "component": "DefenseMatrix-IS4660_NovaTask:frontend/src/contexts/VoiceContext.jsx",
+              "textRange": {
+                "startLine": 499,
+                "endLine": 499,
+                "startOffset": 52,
+                "endOffset": 58
+              },
+              "msg": "A malicious value was previously assigned to field ‘action’"
+            },
+            {
+              "component": "DefenseMatrix-IS4660_NovaTask:frontend/src/contexts/VoiceContext.jsx",
+              "textRange": {
+                "startLine": 497,
+                "endLine": 497,
+                "startOffset": 14,
+                "endOffset": 20
+              },
+              "msg": "A malicious value can be assigned to field ‘action’"
+            },
+            {
+              "component": "DefenseMatrix-IS4660_NovaTask:frontend/src/contexts/VoiceContext.jsx",
+              "textRange": {
+                "startLine": 497,
+                "endLine": 497,
+                "startOffset": 14,
+                "endOffset": 20
+              },
+              "msg": "Source: when this remote server gets compromised, this response will contain malicious data"
+            }
+          ]
+        }
+      ],
+      "resolution": "FIXED",
+      "status": "CLOSED",
+      "message": "Log Injection via unsanitized user input",
+      "effort": "30min",
+      "debt": "30min",
+      "tags": [
+        "cwe"
+      ],
+      "creationDate": "2026-07-05T13:37:10+0000",
+      "updateDate": "2026-12-17T16:39:35+0000",
+      "closeDate": "2026-12-17T16:39:35+0000",
+      "type": "VULNERABILITY",
+      "organization": "defensematrix-is4660",
+      "codeVariants": [],
+      "cleanCodeAttribute": "COMPLETE",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "SECURITY",
+          "severity": "LOW"
+        }
+      ],
+      "issueStatus": "FIXED",
+      "projectName": "NovaTask",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "4e786c4e-7db3-4625-9408-f1de1133c134",
+      "lastChangeSource": "ANALYSIS",
+      "producer": "SCANNER"
+    },
+    {
+      "key": "AaKEeAlLBoS4jjHNWYtv",
+      "rule": "jssecurity:S5147",
+      "severity": "BLOCKER",
+      "component": "DefenseMatrix-IS4660_NovaTask:backend/controllers/taskController.js",
+      "project": "DefenseMatrix-IS4660_NovaTask",
+      "hash": "60e0e6b607264c8f84bb1c2efa27c9f9",
+      "textRange": {
+        "startLine": 39,
+        "endLine": 39,
+        "startOffset": 25,
+        "endOffset": 29
+      },
+      "flows": [
+        {
+          "locations": [
+            {
+              "component": "DefenseMatrix-IS4660_NovaTask:backend/controllers/taskController.js",
+              "textRange": {
+                "startLine": 39,
+                "endLine": 39,
+                "startOffset": 25,
+                "endOffset": 29
+              },
+              "msg": "Sink: this invocation is not safe; a malicious value can be used as argument"
+            },
+            {
+              "component": "DefenseMatrix-IS4660_NovaTask:backend/controllers/taskController.js",
+              "textRange": {
+                "startLine": 27,
+                "endLine": 27,
+                "startOffset": 26,
+                "endOffset": 34
+              },
+              "msg": "A malicious value can be assigned to field ‘priority’"
+            },
+            {
+              "component": "DefenseMatrix-IS4660_NovaTask:backend/controllers/taskController.js",
+              "textRange": {
+                "startLine": 27,
+                "endLine": 27,
+                "startOffset": 37,
+                "endOffset": 45
+              },
+              "msg": "A malicious value was previously assigned to field ‘priority’"
+            },
+            {
+              "component": "DefenseMatrix-IS4660_NovaTask:backend/controllers/taskController.js",
+              "textRange": {
+                "startLine": 13,
+                "endLine": 13,
+                "startOffset": 20,
+                "endOffset": 28
+              },
+              "msg": "A malicious value can be assigned to field ‘priority’"
+            },
+            {
+              "component": "DefenseMatrix-IS4660_NovaTask:backend/controllers/taskController.js",
+              "textRange": {
+                "startLine": 13,
+                "endLine": 13,
+                "startOffset": 20,
+                "endOffset": 28
+              },
+              "msg": "Source: a user can craft an HTTP request with malicious content"
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "DefenseMatrix-IS4660_NovaTask:backend/controllers/taskController.js",
+              "textRange": {
+                "startLine": 39,
+                "endLine": 39,
+                "startOffset": 25,
+                "endOffset": 29
+              },
+              "msg": "Sink: this invocation is not safe; a malicious value can be used as argument"
+            },
+            {
+              "component": "DefenseMatrix-IS4660_NovaTask:backend/controllers/taskController.js",
+              "textRange": {
+                "startLine": 28,
+                "endLine": 28,
+                "startOffset": 26,
+                "endOffset": 34
+              },
+              "msg": "A malicious value can be assigned to field ‘category’"
+            },
+            {
+              "component": "DefenseMatrix-IS4660_NovaTask:backend/controllers/taskController.js",
+              "textRange": {
+                "startLine": 28,
+                "endLine": 28,
+                "startOffset": 37,
+                "endOffset": 45
+              },
+              "msg": "A malicious value was previously assigned to field ‘category’"
+            },
+            {
+              "component": "DefenseMatrix-IS4660_NovaTask:backend/controllers/taskController.js",
+              "textRange": {
+                "startLine": 13,
+                "endLine": 13,
+                "startOffset": 30,
+                "endOffset": 38
+              },
+              "msg": "A malicious value can be assigned to field ‘category’"
+            },
+            {
+              "component": "DefenseMatrix-IS4660_NovaTask:backend/controllers/taskController.js",
+              "textRange": {
+                "startLine": 13,
+                "endLine": 13,
+                "startOffset": 30,
+                "endOffset": 38
+              },
+              "msg": "Source: a user can craft an HTTP request with malicious content"
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "DefenseMatrix-IS4660_NovaTask:backend/controllers/taskController.js",
+              "textRange": {
+                "startLine": 39,
+                "endLine": 39,
+                "startOffset": 25,
+                "endOffset": 29
+              },
+              "msg": "Sink: this invocation is not safe; a malicious value can be used as argument"
+            },
+            {
+              "component": "DefenseMatrix-IS4660_NovaTask:backend/controllers/taskController.js",
+              "textRange": {
+                "startLine": 26,
+                "endLine": 26,
+                "startOffset": 24,
+                "endOffset": 30
+              },
+              "msg": "A malicious value can be assigned to field ‘status’"
+            },
+            {
+              "component": "DefenseMatrix-IS4660_NovaTask:backend/controllers/taskController.js",
+              "textRange": {
+                "startLine": 26,
+                "endLine": 26,
+                "startOffset": 33,
+                "endOffset": 39
+              },
+              "msg": "A malicious value was previously assigned to field ‘status’"
+            },
+            {
+              "component": "DefenseMatrix-IS4660_NovaTask:backend/controllers/taskController.js",
+              "textRange": {
+                "startLine": 13,
+                "endLine": 13,
+                "startOffset": 12,
+                "endOffset": 18
+              },
+              "msg": "A malicious value can be assigned to field ‘status’"
+            },
+            {
+              "component": "DefenseMatrix-IS4660_NovaTask:backend/controllers/taskController.js",
+              "textRange": {
+                "startLine": 13,
+                "endLine": 13,
+                "startOffset": 12,
+                "endOffset": 18
+              },
+              "msg": "Source: a user can craft an HTTP request with malicious content"
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "DefenseMatrix-IS4660_NovaTask:backend/controllers/taskController.js",
+              "textRange": {
+                "startLine": 39,
+                "endLine": 39,
+                "startOffset": 25,
+                "endOffset": 29
+              },
+              "msg": "Sink: this invocation is not safe; a malicious value can be used as argument"
+            },
+            {
+              "component": "DefenseMatrix-IS4660_NovaTask:backend/controllers/taskController.js",
+              "textRange": {
+                "startLine": 39,
+                "endLine": 39,
+                "startOffset": 25,
+                "endOffset": 29
+              },
+              "msg": "Source: a user can craft an HTTP request with malicious content"
+            }
+          ]
+        }
+      ],
+      "resolution": "FIXED",
+      "status": "CLOSED",
+      "message": "NoSQL Injection via unsanitized user input",
+      "effort": "30min",
+      "debt": "30min",
+      "tags": [
+        "cwe"
+      ],
+      "creationDate": "2026-07-04T12:26:10+0000",
+      "updateDate": "2026-12-18T15:12:18+0000",
+      "closeDate": "2026-12-18T15:12:18+0000",
+      "type": "VULNERABILITY",
+      "organization": "defensematrix-is4660",
+      "codeVariants": [],
+      "cleanCodeAttribute": "COMPLETE",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "SECURITY",
+          "severity": "BLOCKER"
+        }
+      ],
+      "issueStatus": "FIXED",
+      "projectName": "NovaTask",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "358e916b-443f-48af-9a5d-6118103e83b5",
+      "lastChangeSource": "ANALYSIS",
+      "producer": "SCANNER"
+    },
+    {
+      "key": "AaKEeAlLBoS4jjHNWYtt",
+      "rule": "jssecurity:S5147",
+      "severity": "BLOCKER",
+      "component": "DefenseMatrix-IS4660_NovaTask:backend/controllers/taskController.js",
+      "project": "DefenseMatrix-IS4660_NovaTask",
+      "hash": "32cf995994267066c90169832e597150",
+      "textRange": {
+        "startLine": 219,
+        "endLine": 219,
+        "startOffset": 19,
+        "endOffset": 29
+      },
+      "flows": [
+        {
+          "locations": [
+            {
+              "component": "DefenseMatrix-IS4660_NovaTask:backend/controllers/taskController.js",
+              "textRange": {
+                "startLine": 219,
+                "endLine": 219,
+                "startOffset": 19,
+                "endOffset": 29
+              },
+              "msg": "Sink: this invocation is not safe; a malicious value can be used as argument"
+            },
+            {
+              "component": "DefenseMatrix-IS4660_NovaTask:backend/controllers/taskController.js",
+              "textRange": {
+                "startLine": 219,
+                "endLine": 219,
+                "startOffset": 19,
+                "endOffset": 29
+              },
+              "msg": "Source: a user can craft an HTTP request with malicious content"
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "DefenseMatrix-IS4660_NovaTask:backend/controllers/taskController.js",
+              "textRange": {
+                "startLine": 219,
+                "endLine": 219,
+                "startOffset": 19,
+                "endOffset": 29
+              },
+              "msg": "Sink: this invocation is not safe; a malicious value can be used as argument"
+            },
+            {
+              "component": "DefenseMatrix-IS4660_NovaTask:backend/controllers/taskController.js",
+              "textRange": {
+                "startLine": 219,
+                "endLine": 219,
+                "startOffset": 39,
+                "endOffset": 47
+              },
+              "msg": "A malicious value can be assigned to field ‘$in’"
+            },
+            {
+              "component": "DefenseMatrix-IS4660_NovaTask:backend/controllers/taskController.js",
+              "textRange": {
+                "startLine": 219,
+                "endLine": 219,
+                "startOffset": 44,
+                "endOffset": 47
+              },
+              "msg": "A malicious value was previously assigned to field ‘ids’"
+            },
+            {
+              "component": "DefenseMatrix-IS4660_NovaTask:backend/controllers/taskController.js",
+              "textRange": {
+                "startLine": 210,
+                "endLine": 210,
+                "startOffset": 12,
+                "endOffset": 15
+              },
+              "msg": "A malicious value can be assigned to field ‘ids’"
+            },
+            {
+              "component": "DefenseMatrix-IS4660_NovaTask:backend/controllers/taskController.js",
+              "textRange": {
+                "startLine": 210,
+                "endLine": 210,
+                "startOffset": 12,
+                "endOffset": 15
+              },
+              "msg": "Source: a user can craft an HTTP request with malicious content"
+            }
+          ]
+        }
+      ],
+      "resolution": "FIXED",
+      "status": "CLOSED",
+      "message": "NoSQL Injection via unsanitized user input",
+      "effort": "30min",
+      "debt": "30min",
+      "tags": [
+        "cwe"
+      ],
+      "creationDate": "2026-07-04T12:26:10+0000",
+      "updateDate": "2026-12-18T15:12:18+0000",
+      "closeDate": "2026-12-18T15:12:18+0000",
+      "type": "VULNERABILITY",
+      "organization": "defensematrix-is4660",
+      "codeVariants": [],
+      "cleanCodeAttribute": "COMPLETE",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "SECURITY",
+          "severity": "BLOCKER"
+        }
+      ],
+      "issueStatus": "FIXED",
+      "projectName": "NovaTask",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "358e916b-443f-48af-9a5d-6118103e83b5",
+      "lastChangeSource": "ANALYSIS",
+      "producer": "SCANNER"
+    },
+    {
+      "key": "AaKEeAlLBoS4jjHNWYtu",
+      "rule": "jssecurity:S5147",
+      "severity": "BLOCKER",
+      "component": "DefenseMatrix-IS4660_NovaTask:backend/controllers/taskController.js",
+      "project": "DefenseMatrix-IS4660_NovaTask",
+      "hash": "5e873a317cdfc66908e1401f9b003f5c",
+      "textRange": {
+        "startLine": 227,
+        "endLine": 227,
+        "startOffset": 19,
+        "endOffset": 29
+      },
+      "flows": [
+        {
+          "locations": [
+            {
+              "component": "DefenseMatrix-IS4660_NovaTask:backend/controllers/taskController.js",
+              "textRange": {
+                "startLine": 227,
+                "endLine": 227,
+                "startOffset": 19,
+                "endOffset": 29
+              },
+              "msg": "Sink: this invocation is not safe; a malicious value can be used as argument"
+            },
+            {
+              "component": "DefenseMatrix-IS4660_NovaTask:backend/controllers/taskController.js",
+              "textRange": {
+                "startLine": 227,
+                "endLine": 227,
+                "startOffset": 19,
+                "endOffset": 29
+              },
+              "msg": "Source: a user can craft an HTTP request with malicious content"
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "DefenseMatrix-IS4660_NovaTask:backend/controllers/taskController.js",
+              "textRange": {
+                "startLine": 227,
+                "endLine": 227,
+                "startOffset": 19,
+                "endOffset": 29
+              },
+              "msg": "Sink: this invocation is not safe; a malicious value can be used as argument"
+            },
+            {
+              "component": "DefenseMatrix-IS4660_NovaTask:backend/controllers/taskController.js",
+              "textRange": {
+                "startLine": 227,
+                "endLine": 227,
+                "startOffset": 39,
+                "endOffset": 47
+              },
+              "msg": "A malicious value can be assigned to field ‘$in’"
+            },
+            {
+              "component": "DefenseMatrix-IS4660_NovaTask:backend/controllers/taskController.js",
+              "textRange": {
+                "startLine": 227,
+                "endLine": 227,
+                "startOffset": 44,
+                "endOffset": 47
+              },
+              "msg": "A malicious value was previously assigned to field ‘ids’"
+            },
+            {
+              "component": "DefenseMatrix-IS4660_NovaTask:backend/controllers/taskController.js",
+              "textRange": {
+                "startLine": 210,
+                "endLine": 210,
+                "startOffset": 12,
+                "endOffset": 15
+              },
+              "msg": "A malicious value can be assigned to field ‘ids’"
+            },
+            {
+              "component": "DefenseMatrix-IS4660_NovaTask:backend/controllers/taskController.js",
+              "textRange": {
+                "startLine": 210,
+                "endLine": 210,
+                "startOffset": 12,
+                "endOffset": 15
+              },
+              "msg": "Source: a user can craft an HTTP request with malicious content"
+            }
+          ]
+        }
+      ],
+      "resolution": "FIXED",
+      "status": "CLOSED",
+      "message": "NoSQL Injection via unsanitized user input",
+      "effort": "30min",
+      "debt": "30min",
+      "tags": [
+        "cwe"
+      ],
+      "creationDate": "2026-07-04T12:26:10+0000",
+      "updateDate": "2026-12-18T15:12:18+0000",
+      "closeDate": "2026-12-18T15:12:18+0000",
+      "type": "VULNERABILITY",
+      "organization": "defensematrix-is4660",
+      "codeVariants": [],
+      "cleanCodeAttribute": "COMPLETE",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "SECURITY",
+          "severity": "BLOCKER"
+        }
+      ],
+      "issueStatus": "FIXED",
+      "projectName": "NovaTask",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "358e916b-443f-48af-9a5d-6118103e83b5",
+      "lastChangeSource": "ANALYSIS",
+      "producer": "SCANNER"
+    },
+    {
+      "key": "AaKEeAlHBoS4jjHNWYtr",
+      "rule": "jssecurity:S5145",
+      "severity": "MINOR",
+      "component": "DefenseMatrix-IS4660_NovaTask:backend/controllers/voiceController.js",
+      "project": "DefenseMatrix-IS4660_NovaTask",
+      "hash": "74c5def9b8fa1df04e7c8794996e3459",
+      "textRange": {
+        "startLine": 480,
+        "endLine": 480,
+        "startOffset": 16,
+        "endOffset": 19
+      },
+      "flows": [
+        {
+          "locations": [
+            {
+              "component": "DefenseMatrix-IS4660_NovaTask:backend/controllers/voiceController.js",
+              "textRange": {
+                "startLine": 480,
+                "endLine": 480,
+                "startOffset": 16,
+                "endOffset": 19
+              },
+              "msg": "Sink: this invocation is not safe; a malicious value can be used as argument"
+            },
+            {
+              "component": "DefenseMatrix-IS4660_NovaTask:backend/controllers/voiceController.js",
+              "textRange": {
+                "startLine": 480,
+                "endLine": 480,
+                "startOffset": 70,
+                "endOffset": 74
+              },
+              "msg": "A malicious value was previously assigned to field ‘args’"
+            },
+            {
+              "component": "DefenseMatrix-IS4660_NovaTask:backend/controllers/voiceController.js",
+              "textRange": {
+                "startLine": 478,
+                "endLine": 478,
+                "startOffset": 14,
+                "endOffset": 18
+              },
+              "msg": "A malicious value can be assigned to field ‘args’"
+            },
+            {
+              "component": "DefenseMatrix-IS4660_NovaTask:backend/controllers/voiceController.js",
+              "textRange": {
+                "startLine": 478,
+                "endLine": 478,
+                "startOffset": 34,
+                "endOffset": 38
+              },
+              "msg": "A malicious value was previously assigned to field ‘args’"
+            },
+            {
+              "component": "DefenseMatrix-IS4660_NovaTask:backend/controllers/voiceController.js",
+              "textRange": {
+                "startLine": 465,
+                "endLine": 465,
+                "startOffset": 34,
+                "endOffset": 38
+              },
+              "msg": "Source: when this remote server gets compromised, this response will contain malicious data"
+            }
+          ]
+        }
+      ],
+      "resolution": "FIXED",
+      "status": "CLOSED",
+      "message": "Log Injection via unsanitized user input",
+      "effort": "30min",
+      "debt": "30min",
+      "tags": [
+        "cwe"
+      ],
+      "creationDate": "2026-07-04T12:26:10+0000",
+      "updateDate": "2026-12-17T16:39:35+0000",
+      "closeDate": "2026-12-17T16:39:35+0000",
+      "type": "VULNERABILITY",
+      "organization": "defensematrix-is4660",
+      "codeVariants": [],
+      "cleanCodeAttribute": "COMPLETE",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "SECURITY",
+          "severity": "LOW"
+        }
+      ],
+      "issueStatus": "FIXED",
+      "projectName": "NovaTask",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "4e786c4e-7db3-4625-9408-f1de1133c134",
+      "lastChangeSource": "ANALYSIS",
+      "producer": "SCANNER"
+    },
+    {
+      "key": "AaKEeAlHBoS4jjHNWYts",
+      "rule": "jssecurity:S5145",
+      "severity": "MINOR",
+      "component": "DefenseMatrix-IS4660_NovaTask:backend/controllers/voiceController.js",
+      "project": "DefenseMatrix-IS4660_NovaTask",
+      "hash": "2c98930be4c818c736e2952eee92d7b3",
+      "textRange": {
+        "startLine": 530,
+        "endLine": 530,
+        "startOffset": 14,
+        "endOffset": 19
+      },
+      "flows": [
+        {
+          "locations": [
+            {
+              "component": "DefenseMatrix-IS4660_NovaTask:backend/controllers/voiceController.js",
+              "textRange": {
+                "startLine": 530,
+                "endLine": 530,
+                "startOffset": 14,
+                "endOffset": 19
+              },
+              "msg": "Sink: this invocation is not safe; a malicious value can be used as argument"
+            },
+            {
+              "component": "DefenseMatrix-IS4660_NovaTask:backend/controllers/voiceController.js",
+              "textRange": {
+                "startLine": 530,
+                "endLine": 530,
+                "startOffset": 51,
+                "endOffset": 58
+              },
+              "msg": "A malicious value was previously assigned to field ‘message’"
+            },
+            {
+              "component": "DefenseMatrix-IS4660_NovaTask:backend/controllers/voiceController.js",
+              "textRange": {
+                "startLine": 468,
+                "endLine": 468,
+                "startOffset": 35,
+                "endOffset": 42
+              },
+              "msg": "A malicious value was previously assigned to field ‘message’"
+            },
+            {
+              "component": "DefenseMatrix-IS4660_NovaTask:backend/controllers/voiceController.js",
+              "textRange": {
+                "startLine": 465,
+                "endLine": 465,
+                "startOffset": 34,
+                "endOffset": 38
+              },
+              "msg": "Source: when this remote server gets compromised, this response will contain malicious data"
+            }
+          ]
+        }
+      ],
+      "resolution": "FIXED",
+      "status": "CLOSED",
+      "message": "Log Injection via unsanitized user input",
+      "effort": "30min",
+      "debt": "30min",
+      "tags": [
+        "cwe"
+      ],
+      "creationDate": "2026-07-04T12:26:10+0000",
+      "updateDate": "2026-12-17T16:39:35+0000",
+      "closeDate": "2026-12-17T16:39:35+0000",
+      "type": "VULNERABILITY",
+      "organization": "defensematrix-is4660",
+      "codeVariants": [],
+      "cleanCodeAttribute": "COMPLETE",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "SECURITY",
+          "severity": "LOW"
+        }
+      ],
+      "issueStatus": "FIXED",
+      "projectName": "NovaTask",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "4e786c4e-7db3-4625-9408-f1de1133c134",
+      "lastChangeSource": "ANALYSIS",
+      "producer": "SCANNER"
+    },
+    {
+      "key": "AaKEeAlDBoS4jjHNWYtp",
+      "rule": "javascript:S5852",
+      "severity": "CRITICAL",
+      "component": "DefenseMatrix-IS4660_NovaTask:backend/models/User.js",
+      "project": "DefenseMatrix-IS4660_NovaTask",
+      "hash": "3b8c06df01366c966fff5e9538772863",
+      "textRange": {
+        "startLine": 15,
+        "endLine": 15,
+        "startOffset": 8,
+        "endOffset": 55
+      },
+      "flows": [],
+      "resolution": "FIXED",
+      "status": "CLOSED",
+      "message": "Fix this regular expression that is vulnerable to exponential backtracking, as it can lead to denial of service.",
+      "effort": "30min",
+      "debt": "30min",
+      "tags": [
+        "cwe",
+        "former-hotspot",
+        "regex",
+        "type-dependent"
+      ],
+      "creationDate": "2026-07-04T12:26:10+0000",
+      "updateDate": "2026-12-18T15:12:18+0000",
+      "closeDate": "2026-12-18T15:12:18+0000",
+      "type": "VULNERABILITY",
+      "organization": "defensematrix-is4660",
+      "codeVariants": [],
+      "cleanCodeAttribute": "EFFICIENT",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "SECURITY",
+          "severity": "HIGH"
+        }
+      ],
+      "issueStatus": "FIXED",
+      "projectName": "NovaTask",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "358e916b-443f-48af-9a5d-6118103e83b5",
+      "lastChangeSource": "ANALYSIS",
+      "producer": "SCANNER"
+    },
+    {
+      "key": "AaKEeAk7BoS4jjHNWYti",
+      "rule": "javascript:S7773",
+      "severity": "MINOR",
+      "component": "DefenseMatrix-IS4660_NovaTask:backend/utils/email.js",
+      "project": "DefenseMatrix-IS4660_NovaTask",
+      "hash": "5c477dc73389b575fa092ab95076c4da",
+      "textRange": {
+        "startLine": 12,
+        "endLine": 12,
+        "startOffset": 12,
+        "endOffset": 20
+      },
+      "flows": [],
+      "resolution": "FIXED",
+      "status": "CLOSED",
+      "message": "Prefer `Number.parseInt` over `parseInt`.",
+      "effort": "2min",
+      "debt": "2min",
+      "tags": [
+        "convention",
+        "editable-source",
+        "es2015"
+      ],
+      "creationDate": "2026-07-04T12:26:10+0000",
+      "updateDate": "2026-12-20T17:51:42+0000",
+      "closeDate": "2026-12-20T17:51:42+0000",
+      "type": "CODE_SMELL",
+      "organization": "defensematrix-is4660",
+      "codeVariants": [],
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "cleanCodeAttributeCategory": "CONSISTENT",
+      "impacts": [
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "MEDIUM"
+        },
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "LOW"
+        }
+      ],
+      "issueStatus": "FIXED",
+      "projectName": "NovaTask",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "72946895-f3bc-409f-ab2c-1167e9640891",
+      "lastChangeSource": "ANALYSIS",
+      "producer": "SCANNER"
+    },
+    {
+      "key": "AaKEeAk7BoS4jjHNWYtj",
+      "rule": "javascript:S7773",
+      "severity": "MINOR",
+      "component": "DefenseMatrix-IS4660_NovaTask:backend/utils/email.js",
+      "project": "DefenseMatrix-IS4660_NovaTask",
+      "hash": "5a0e887c02229144b713bea874c4ddb3",
+      "textRange": {
+        "startLine": 13,
+        "endLine": 13,
+        "startOffset": 52,
+        "endOffset": 60
+      },
+      "flows": [],
+      "resolution": "FIXED",
+      "status": "CLOSED",
+      "message": "Prefer `Number.parseInt` over `parseInt`.",
+      "effort": "2min",
+      "debt": "2min",
+      "tags": [
+        "convention",
+        "editable-source",
+        "es2015"
+      ],
+      "creationDate": "2026-07-04T12:26:10+0000",
+      "updateDate": "2026-12-20T17:51:42+0000",
+      "closeDate": "2026-12-20T17:51:42+0000",
+      "type": "CODE_SMELL",
+      "organization": "defensematrix-is4660",
+      "codeVariants": [],
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "cleanCodeAttributeCategory": "CONSISTENT",
+      "impacts": [
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "MEDIUM"
+        },
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "LOW"
+        }
+      ],
+      "issueStatus": "FIXED",
+      "projectName": "NovaTask",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "72946895-f3bc-409f-ab2c-1167e9640891",
+      "lastChangeSource": "ANALYSIS",
+      "producer": "SCANNER"
+    },
+    {
+      "key": "AaKEeAk7BoS4jjHNWYtk",
+      "rule": "javascript:S5332",
+      "severity": "MINOR",
+      "component": "DefenseMatrix-IS4660_NovaTask:backend/utils/email.js",
+      "project": "DefenseMatrix-IS4660_NovaTask",
+      "hash": "b44f486cf1180e1cba22f1532700af83",
+      "textRange": {
+        "startLine": 23,
+        "endLine": 23,
+        "startOffset": 18,
+        "endOffset": 44
+      },
+      "flows": [],
+      "resolution": "FIXED",
+      "status": "CLOSED",
+      "message": "Using http protocol is insecure. Use https instead.",
+      "effort": "30min",
+      "debt": "30min",
+      "tags": [
+        "cryptography",
+        "cwe",
+        "former-hotspot"
+      ],
+      "creationDate": "2026-07-04T12:26:10+0000",
+      "updateDate": "2026-12-20T17:51:42+0000",
+      "closeDate": "2026-12-20T17:51:42+0000",
+      "type": "VULNERABILITY",
+      "organization": "defensematrix-is4660",
+      "codeVariants": [],
+      "cleanCodeAttribute": "COMPLETE",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "SECURITY",
+          "severity": "LOW"
+        }
+      ],
+      "issueStatus": "FIXED",
+      "projectName": "NovaTask",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "72946895-f3bc-409f-ab2c-1167e9640891",
+      "lastChangeSource": "ANALYSIS",
+      "producer": "SCANNER"
+    },
+    {
+      "key": "AaKEeAk7BoS4jjHNWYtm",
+      "rule": "jssecurity:S5145",
+      "severity": "MINOR",
+      "component": "DefenseMatrix-IS4660_NovaTask:backend/utils/email.js",
+      "project": "DefenseMatrix-IS4660_NovaTask",
+      "hash": "979bec31be65fd08c9e3e182da4350d2",
+      "textRange": {
+        "startLine": 48,
+        "endLine": 48,
+        "startOffset": 12,
+        "endOffset": 15
+      },
+      "flows": [
+        {
+          "locations": [
+            {
+              "component": "DefenseMatrix-IS4660_NovaTask:backend/utils/email.js",
+              "textRange": {
+                "startLine": 48,
+                "endLine": 48,
+                "startOffset": 12,
+                "endOffset": 15
+              },
+              "msg": "Sink: this invocation is not safe; a malicious value can be used as argument"
+            },
+            {
+              "component": "DefenseMatrix-IS4660_NovaTask:backend/utils/email.js",
+              "textRange": {
+                "startLine": 48,
+                "endLine": 48,
+                "startOffset": 16,
+                "endOffset": 70
+              },
+              "msg": "This concatenation can propagate malicious content to the newly created string"
+            },
+            {
+              "component": "DefenseMatrix-IS4660_NovaTask:backend/utils/email.js",
+              "textRange": {
+                "startLine": 48,
+                "endLine": 48,
+                "startOffset": 63,
+                "endOffset": 68
+              },
+              "msg": "A malicious value was previously assigned to field ‘email’"
+            },
+            {
+              "component": "DefenseMatrix-IS4660_NovaTask:backend/controllers/userController.js",
+              "textRange": {
+                "startLine": 278,
+                "endLine": 278,
+                "startOffset": 16,
+                "endOffset": 25
+              },
+              "msg": "Function call: Control is passed to this function, which is on the path to a security sink"
+            },
+            {
+              "component": "DefenseMatrix-IS4660_NovaTask:backend/controllers/userController.js",
+              "textRange": {
+                "startLine": 279,
+                "endLine": 279,
+                "startOffset": 12,
+                "endOffset": 38
+              },
+              "msg": "A malicious value can be assigned to field ‘email’"
+            },
+            {
+              "component": "DefenseMatrix-IS4660_NovaTask:backend/controllers/userController.js",
+              "textRange": {
+                "startLine": 279,
+                "endLine": 279,
+                "startOffset": 19,
+                "endOffset": 24
+              },
+              "msg": "A malicious value was previously assigned to field ‘email’"
+            },
+            {
+              "component": "DefenseMatrix-IS4660_NovaTask:backend/controllers/userController.js",
+              "textRange": {
+                "startLine": 217,
+                "endLine": 217,
+                "startOffset": 12,
+                "endOffset": 17
+              },
+              "msg": "A malicious value can be assigned to field ‘email’"
+            },
+            {
+              "component": "DefenseMatrix-IS4660_NovaTask:backend/controllers/userController.js",
+              "textRange": {
+                "startLine": 217,
+                "endLine": 217,
+                "startOffset": 12,
+                "endOffset": 17
+              },
+              "msg": "Source: a user can craft an HTTP request with malicious content"
+            }
+          ]
+        }
+      ],
+      "resolution": "FIXED",
+      "status": "CLOSED",
+      "message": "Log Injection via unsanitized user input",
+      "effort": "30min",
+      "debt": "30min",
+      "tags": [
+        "cwe"
+      ],
+      "creationDate": "2026-07-04T12:26:10+0000",
+      "updateDate": "2026-12-20T17:51:42+0000",
+      "closeDate": "2026-12-20T17:51:42+0000",
+      "type": "VULNERABILITY",
+      "organization": "defensematrix-is4660",
+      "codeVariants": [],
+      "cleanCodeAttribute": "COMPLETE",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "SECURITY",
+          "severity": "LOW"
+        }
+      ],
+      "issueStatus": "FIXED",
+      "projectName": "NovaTask",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "72946895-f3bc-409f-ab2c-1167e9640891",
+      "lastChangeSource": "ANALYSIS",
+      "producer": "SCANNER"
+    },
+    {
+      "key": "AaKEeAk7BoS4jjHNWYtl",
+      "rule": "jssecurity:S5145",
+      "severity": "MINOR",
+      "component": "DefenseMatrix-IS4660_NovaTask:backend/utils/email.js",
+      "project": "DefenseMatrix-IS4660_NovaTask",
+      "hash": "cb64631065b5817d248361ca060bfb0f",
+      "textRange": {
+        "startLine": 55,
+        "endLine": 55,
+        "startOffset": 10,
+        "endOffset": 13
+      },
+      "flows": [
+        {
+          "locations": [
+            {
+              "component": "DefenseMatrix-IS4660_NovaTask:backend/utils/email.js",
+              "textRange": {
+                "startLine": 55,
+                "endLine": 55,
+                "startOffset": 10,
+                "endOffset": 13
+              },
+              "msg": "Sink: this invocation is not safe; a malicious value can be used as argument"
+            },
+            {
+              "component": "DefenseMatrix-IS4660_NovaTask:backend/utils/email.js",
+              "textRange": {
+                "startLine": 55,
+                "endLine": 55,
+                "startOffset": 14,
+                "endOffset": 77
+              },
+              "msg": "This concatenation can propagate malicious content to the newly created string"
+            },
+            {
+              "component": "DefenseMatrix-IS4660_NovaTask:backend/utils/email.js",
+              "textRange": {
+                "startLine": 55,
+                "endLine": 55,
+                "startOffset": 70,
+                "endOffset": 75
+              },
+              "msg": "A malicious value was previously assigned to field ‘email’"
+            },
+            {
+              "component": "DefenseMatrix-IS4660_NovaTask:backend/controllers/userController.js",
+              "textRange": {
+                "startLine": 278,
+                "endLine": 278,
+                "startOffset": 16,
+                "endOffset": 25
+              },
+              "msg": "Function call: Control is passed to this function, which is on the path to a security sink"
+            },
+            {
+              "component": "DefenseMatrix-IS4660_NovaTask:backend/controllers/userController.js",
+              "textRange": {
+                "startLine": 279,
+                "endLine": 279,
+                "startOffset": 12,
+                "endOffset": 38
+              },
+              "msg": "A malicious value can be assigned to field ‘email’"
+            },
+            {
+              "component": "DefenseMatrix-IS4660_NovaTask:backend/controllers/userController.js",
+              "textRange": {
+                "startLine": 279,
+                "endLine": 279,
+                "startOffset": 19,
+                "endOffset": 24
+              },
+              "msg": "A malicious value was previously assigned to field ‘email’"
+            },
+            {
+              "component": "DefenseMatrix-IS4660_NovaTask:backend/controllers/userController.js",
+              "textRange": {
+                "startLine": 217,
+                "endLine": 217,
+                "startOffset": 12,
+                "endOffset": 17
+              },
+              "msg": "A malicious value can be assigned to field ‘email’"
+            },
+            {
+              "component": "DefenseMatrix-IS4660_NovaTask:backend/controllers/userController.js",
+              "textRange": {
+                "startLine": 217,
+                "endLine": 217,
+                "startOffset": 12,
+                "endOffset": 17
+              },
+              "msg": "Source: a user can craft an HTTP request with malicious content"
+            }
+          ]
+        }
+      ],
+      "resolution": "FIXED",
+      "status": "CLOSED",
+      "message": "Log Injection via unsanitized user input",
+      "effort": "30min",
+      "debt": "30min",
+      "tags": [
+        "cwe"
+      ],
+      "creationDate": "2026-07-04T12:26:10+0000",
+      "updateDate": "2026-12-20T17:51:42+0000",
+      "closeDate": "2026-12-20T17:51:42+0000",
+      "type": "VULNERABILITY",
+      "organization": "defensematrix-is4660",
+      "codeVariants": [],
+      "cleanCodeAttribute": "COMPLETE",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "SECURITY",
+          "severity": "LOW"
+        }
+      ],
+      "issueStatus": "FIXED",
+      "projectName": "NovaTask",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "72946895-f3bc-409f-ab2c-1167e9640891",
+      "lastChangeSource": "ANALYSIS",
+      "producer": "SCANNER"
+    },
+    {
+      "key": "AaKEeAltBoS4jjHNWYuD",
+      "rule": "javascript:S9383",
+      "severity": "MAJOR",
+      "component": "DefenseMatrix-IS4660_NovaTask:frontend/src/pages/TasksPage.jsx",
+      "project": "DefenseMatrix-IS4660_NovaTask",
+      "hash": "2dd9d13e2e4a4705c9c433b8e92a6f34",
+      "textRange": {
+        "startLine": 169,
+        "endLine": 169,
+        "startOffset": 4,
+        "endOffset": 17
+      },
+      "flows": [],
+      "resolution": "FIXED",
+      "status": "CLOSED",
+      "message": "Promises must be awaited, end with a call to .catch, end with a call to .then with a rejection handler or be explicitly marked as ignored with the `void` operator.",
+      "effort": "5min",
+      "debt": "5min",
+      "tags": [
+        "async",
+        "es2017",
+        "promise",
+        "type-dependent"
+      ],
+      "creationDate": "2026-07-04T12:26:10+0000",
+      "updateDate": "2026-12-18T15:12:18+0000",
+      "closeDate": "2026-12-18T15:12:18+0000",
+      "type": "BUG",
+      "organization": "defensematrix-is4660",
+      "codeVariants": [],
+      "cleanCodeAttribute": "LOGICAL",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "FIXED",
+      "projectName": "NovaTask",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "358e916b-443f-48af-9a5d-6118103e83b5",
+      "lastChangeSource": "ANALYSIS",
+      "producer": "SCANNER"
+    }
+  ],
+  "components": [
+    {
+      "organization": "defensematrix-is4660",
+      "key": "DefenseMatrix-IS4660_NovaTask:backend/models/User.js",
+      "uuid": "AaKEeAYSBoS4jjHNWYsp",
+      "enabled": true,
+      "qualifier": "FIL",
+      "name": "User.js",
+      "longName": "backend/models/User.js",
+      "path": "backend/models/User.js"
+    },
+    {
+      "organization": "defensematrix-is4660",
+      "key": "DefenseMatrix-IS4660_NovaTask:frontend/src/pages/TasksPage.jsx",
+      "uuid": "AaKEeAYSBoS4jjHNWYtA",
+      "enabled": true,
+      "qualifier": "FIL",
+      "name": "TasksPage.jsx",
+      "longName": "frontend/src/pages/TasksPage.jsx",
+      "path": "frontend/src/pages/TasksPage.jsx"
+    },
+    {
+      "organization": "defensematrix-is4660",
+      "key": "DefenseMatrix-IS4660_NovaTask:backend/utils/email.js",
+      "uuid": "AaKEeAYSBoS4jjHNWYsd",
+      "enabled": true,
+      "qualifier": "FIL",
+      "name": "email.js",
+      "longName": "backend/utils/email.js",
+      "path": "backend/utils/email.js"
+    },
+    {
+      "organization": "defensematrix-is4660",
+      "key": "DefenseMatrix-IS4660_NovaTask:backend/controllers/voiceController.js",
+      "uuid": "AaKEeAYSBoS4jjHNWYst",
+      "enabled": true,
+      "qualifier": "FIL",
+      "name": "voiceController.js",
+      "longName": "backend/controllers/voiceController.js",
+      "path": "backend/controllers/voiceController.js"
+    },
+    {
+      "organization": "defensematrix-is4660",
+      "key": "DefenseMatrix-IS4660_NovaTask:frontend/src/contexts/AuthContext.jsx",
+      "uuid": "AaKEeAYSBoS4jjHNWYtT",
+      "enabled": true,
+      "qualifier": "FIL",
+      "name": "AuthContext.jsx",
+      "longName": "frontend/src/contexts/AuthContext.jsx",
+      "path": "frontend/src/contexts/AuthContext.jsx"
+    },
+    {
+      "organization": "defensematrix-is4660",
+      "key": "DefenseMatrix-IS4660_NovaTask:frontend/src/contexts/VoiceContext.jsx",
+      "uuid": "AaKEeAYSBoS4jjHNWYtR",
+      "enabled": true,
+      "qualifier": "FIL",
+      "name": "VoiceContext.jsx",
+      "longName": "frontend/src/contexts/VoiceContext.jsx",
+      "path": "frontend/src/contexts/VoiceContext.jsx"
+    },
+    {
+      "organization": "defensematrix-is4660",
+      "key": "DefenseMatrix-IS4660_NovaTask:backend/controllers/taskController.js",
+      "uuid": "AaKEeAYSBoS4jjHNWYsw",
+      "enabled": true,
+      "qualifier": "FIL",
+      "name": "taskController.js",
+      "longName": "backend/controllers/taskController.js",
+      "path": "backend/controllers/taskController.js"
+    },
+    {
+      "organization": "defensematrix-is4660",
+      "key": "DefenseMatrix-IS4660_NovaTask:backend/controllers/userController.js",
+      "uuid": "AaKEeAYSBoS4jjHNWYsv",
+      "enabled": true,
+      "qualifier": "FIL",
+      "name": "userController.js",
+      "longName": "backend/controllers/userController.js",
+      "path": "backend/controllers/userController.js"
+    },
+    {
+      "organization": "defensematrix-is4660",
+      "key": "DefenseMatrix-IS4660_NovaTask",
+      "uuid": "AaKEdLVTGEqqkGQoK3fT",
+      "enabled": true,
+      "qualifier": "TRK",
+      "name": "NovaTask",
+      "longName": "NovaTask"
+    },
+    {
+      "organization": "defensematrix-is4660",
+      "key": "DefenseMatrix-IS4660_NovaTask:backend/middleware/authMiddleware.js",
+      "uuid": "AaKEeAYSBoS4jjHNWYsi",
+      "enabled": true,
+      "qualifier": "FIL",
+      "name": "authMiddleware.js",
+      "longName": "backend/middleware/authMiddleware.js",
+      "path": "backend/middleware/authMiddleware.js"
+    }
+  ],
+  "organizations": [
+    {
+      "key": "defensematrix-is4660",
+      "name": "DefenseMatrix-IS4660"
+    }
+  ],
+  "rules": [
+    {
+      "key": "jssecurity:S8475",
+      "name": "Browser storage should not be poisoned",
+      "lang": "js",
+      "status": "READY",
+      "langName": "JavaScript"
+    },
+    {
+      "key": "jssecurity:S5147",
+      "name": "NoSQL operations should not be vulnerable to injection attacks",
+      "lang": "js",
+      "status": "READY",
+      "langName": "JavaScript"
+    },
+    {
+      "key": "javascript:S7773",
+      "name": "Number static methods and properties should be preferred over global equivalents",
+      "lang": "js",
+      "status": "READY",
+      "langName": "JavaScript"
+    },
+    {
+      "key": "javascript:S5852",
+      "name": "Regular expressions should not cause catastrophic backtracking",
+      "lang": "js",
+      "status": "READY",
+      "langName": "JavaScript"
+    },
+    {
+      "key": "javascript:S5332",
+      "name": "Clear-text protocols should not be used",
+      "lang": "js",
+      "status": "READY",
+      "langName": "JavaScript"
+    },
+    {
+      "key": "javascript:S9383",
+      "name": "Promises should not be left unhandled",
+      "lang": "js",
+      "status": "READY",
+      "langName": "JavaScript"
+    },
+    {
+      "key": "jssecurity:S5145",
+      "name": "Logging should not be vulnerable to injection attacks",
+      "lang": "js",
+      "status": "READY",
+      "langName": "JavaScript"
+    }
+  ],
+  "facets": []
+}

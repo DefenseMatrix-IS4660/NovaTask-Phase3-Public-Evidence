@@ -1,0 +1,38 @@
+{
+  "mode": "NODE_ENV=production (deployment-equivalent API settings), main 7fdce1c",
+  "t02_valid_current_key": {
+    "status": 200,
+    "setCookie": "none",
+    "tokenInBody": false
+  },
+  "t02_old_default_key_HS256": {
+    "status": 401,
+    "setCookie": "none",
+    "tokenInBody": false
+  },
+  "t02_old_default_key_without_purpose": {
+    "status": 401,
+    "setCookie": "none",
+    "tokenInBody": false
+  },
+  "t02_other_random_key": {
+    "status": 401,
+    "setCookie": "none",
+    "tokenInBody": false
+  },
+  "t02_alg_none": {
+    "status": 401,
+    "setCookie": "none",
+    "tokenInBody": false
+  },
+  "t04_mock_route_anonymous": {
+    "status": 401,
+    "setCookie": "none",
+    "tokenInBody": false
+  },
+  "t04_mock_route_signed_in": {
+    "status": 404,
+    "setCookie": "none",
+    "tokenInBody": false
+  }
+}

@@ -1,0 +1,41 @@
+ZAP final full scan: NovaTask, Group 4 Defense Matrix
+Workflow: ZAP DAST (.github/workflows/zap-dast.yml), scan type: full (passive and active)
+Run: https://github.com/DefenseMatrix-IS4660/NovaTask/actions/runs/50718263942
+Commit: main 7fdce1c (all six controls and the follow-up fixes merged). Run on 21 Dec 2026, Sri Lanka time.
+Target: a disposable copy started inside the pipeline (MongoDB, the API in production mode, the built front end). Nothing outside the pipeline was scanned.
+Signed-in coverage: the scan user's token was sent with every request, and .zap/seed_api.py sent one request to each API route first:
+
+[seed_api] Adding 20 API requests to the site tree
+[seed_api] GET /api/auth/me -> HTTP/1.1 200 OK
+[seed_api] GET /api/tasks?page=1&limit=20&search=report&status=todo&priority=high&category=general -> HTTP/1.1 200 OK
+[seed_api] POST /api/tasks -> HTTP/1.1 201 Created
+[seed_api] PUT /api/tasks/6b2896c3a3d128fd9ad9980f -> HTTP/1.1 200 OK
+[seed_api] POST /api/tasks/bulk -> HTTP/1.1 200 OK
+[seed_api] DELETE /api/tasks/6b2896c3a3d128fd9ad99810 -> HTTP/1.1 200 OK
+[seed_api] GET /api/tasks/ai-suggest -> HTTP/1.1 200 OK
+[seed_api] PUT /api/users/profile -> HTTP/1.1 200 OK
+[seed_api] PUT /api/users/settings -> HTTP/1.1 200 OK
+[seed_api] PUT /api/users/settings/members -> HTTP/1.1 200 OK
+[seed_api] GET /api/users/activities -> HTTP/1.1 200 OK
+[seed_api] GET /api/users/notifications -> HTTP/1.1 200 OK
+[seed_api] PUT /api/users/notifications/6b2896c3a3d128fd9ad99813/read -> HTTP/1.1 200 OK
+[seed_api] POST /api/voice/process -> HTTP/1.1 200 OK
+[seed_api] POST /api/voice/000000000000000000000000/confirm -> HTTP/1.1 410 Gone
+[seed_api] POST /api/voice/000000000000000000000000/cancel -> HTTP/1.1 410 Gone
+[seed_api] POST /api/auth/register -> HTTP/1.1 503 Service Unavailable
+[seed_api] POST /api/auth/login/send-otp -> HTTP/1.1 200 OK
+[seed_api] POST /api/auth/login/verify-otp -> HTTP/1.1 400 Bad Request
+[seed_api] POST /api/auth/refresh -> HTTP/1.1 401 Unauthorized
+
+Result summary from the job log:
+Total of 49 URLs
+WARN-NEW: Missing Anti-clickjacking Header [10020] x 6 
+WARN-NEW: X-Content-Type-Options Header Missing [10021] x 7 
+WARN-NEW: Content Security Policy (CSP) Header Not Set [10038] x 6 
+WARN-NEW: Permissions Policy Header Not Set [10063] x 6 
+WARN-NEW: Full Path Disclosure [110009] x 5 
+WARN-NEW: Cross Site Scripting Weakness (Persistent in JSON Response) [40014] x 1 
+WARN-NEW: CORS Misconfiguration [40040] x 11 
+WARN-NEW: Source Code Disclosure - File Inclusion [43] x 2 
+WARN-NEW: Cross-Origin-Resource-Policy Header Missing or Invalid [90004] x 12 
+FAIL-NEW: 0	FAIL-INPROG: 0	WARN-NEW: 9	WARN-INPROG: 0	INFO: 0	IGNORE: 0	PASS: 141

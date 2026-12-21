@@ -1,0 +1,3003 @@
+{
+  "total": 58,
+  "p": 1,
+  "ps": 500,
+  "paging": {
+    "pageIndex": 1,
+    "pageSize": 500,
+    "total": 58
+  },
+  "effortTotal": 391,
+  "debtTotal": 391,
+  "issues": [
+    {
+      "key": "AaKEeAlOBoS4jjHNWYtw",
+      "rule": "javascript:S2187",
+      "severity": "BLOCKER",
+      "component": "DefenseMatrix-IS4660_NovaTask:backend/tests/auth.test.js",
+      "project": "DefenseMatrix-IS4660_NovaTask",
+      "flows": [],
+      "status": "OPEN",
+      "message": "Add some tests to this file or delete it.",
+      "effort": "5min",
+      "debt": "5min",
+      "tags": [
+        "ava",
+        "confusing",
+        "cypress",
+        "editable-source",
+        "jasmine",
+        "jest",
+        "karma",
+        "mocha",
+        "node",
+        "playwright",
+        "tests",
+        "unused",
+        "vitest"
+      ],
+      "creationDate": "2026-07-06T21:45:16+0000",
+      "updateDate": "2026-12-17T14:43:03+0000",
+      "type": "CODE_SMELL",
+      "organization": "defensematrix-is4660",
+      "codeVariants": [],
+      "cleanCodeAttribute": "TESTED",
+      "cleanCodeAttributeCategory": "ADAPTABLE",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "BLOCKER"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "NovaTask",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "35776d12-b900-4152-9c12-2adb184be6e0",
+      "lastChangeSource": "ANALYSIS",
+      "producer": "SCANNER"
+    },
+    {
+      "key": "AaKEeAlbBoS4jjHNWYt5",
+      "rule": "javascript:S6853",
+      "severity": "MAJOR",
+      "component": "DefenseMatrix-IS4660_NovaTask:frontend/src/pages/RegisterPage.jsx",
+      "project": "DefenseMatrix-IS4660_NovaTask",
+      "line": 108,
+      "hash": "90f2e8030b28d466b2829049547591de",
+      "textRange": {
+        "startLine": 108,
+        "endLine": 108,
+        "startOffset": 17,
+        "endOffset": 22
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "A form label must be associated with a control.",
+      "effort": "5min",
+      "debt": "5min",
+      "tags": [
+        "accessibility",
+        "react"
+      ],
+      "creationDate": "2026-07-05T12:28:51+0000",
+      "updateDate": "2026-12-17T14:43:03+0000",
+      "type": "CODE_SMELL",
+      "organization": "defensematrix-is4660",
+      "codeVariants": [],
+      "cleanCodeAttribute": "LOGICAL",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "NovaTask",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "35776d12-b900-4152-9c12-2adb184be6e0",
+      "lastChangeSource": "ANALYSIS",
+      "producer": "SCANNER"
+    },
+    {
+      "key": "AaKEeAltBoS4jjHNWYuQ",
+      "rule": "javascript:S6853",
+      "severity": "MAJOR",
+      "component": "DefenseMatrix-IS4660_NovaTask:frontend/src/pages/TasksPage.jsx",
+      "project": "DefenseMatrix-IS4660_NovaTask",
+      "line": 1421,
+      "hash": "1ec89616f728427ebb314a575cc3dea1",
+      "textRange": {
+        "startLine": 1421,
+        "endLine": 1421,
+        "startOffset": 21,
+        "endOffset": 26
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "A form label must be associated with a control.",
+      "effort": "5min",
+      "debt": "5min",
+      "tags": [
+        "accessibility",
+        "react"
+      ],
+      "creationDate": "2026-07-05T12:28:51+0000",
+      "updateDate": "2026-12-17T14:43:03+0000",
+      "type": "CODE_SMELL",
+      "organization": "defensematrix-is4660",
+      "codeVariants": [],
+      "cleanCodeAttribute": "LOGICAL",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "NovaTask",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "358e916b-443f-48af-9a5d-6118103e83b5",
+      "lastChangeSource": "ANALYSIS",
+      "producer": "SCANNER"
+    },
+    {
+      "key": "AaKEeAltBoS4jjHNWYuV",
+      "rule": "javascript:S6853",
+      "severity": "MAJOR",
+      "component": "DefenseMatrix-IS4660_NovaTask:frontend/src/pages/TasksPage.jsx",
+      "project": "DefenseMatrix-IS4660_NovaTask",
+      "line": 1563,
+      "hash": "9795969a4f5cff0bbdfaafe3b87444d3",
+      "textRange": {
+        "startLine": 1563,
+        "endLine": 1563,
+        "startOffset": 21,
+        "endOffset": 26
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "A form label must be associated with a control.",
+      "effort": "5min",
+      "debt": "5min",
+      "tags": [
+        "accessibility",
+        "react"
+      ],
+      "creationDate": "2026-07-05T12:28:51+0000",
+      "updateDate": "2026-12-17T14:43:03+0000",
+      "type": "CODE_SMELL",
+      "organization": "defensematrix-is4660",
+      "codeVariants": [],
+      "cleanCodeAttribute": "LOGICAL",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "NovaTask",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "358e916b-443f-48af-9a5d-6118103e83b5",
+      "lastChangeSource": "ANALYSIS",
+      "producer": "SCANNER"
+    },
+    {
+      "key": "AaKEeAltBoS4jjHNWYuW",
+      "rule": "javascript:S6853",
+      "severity": "MAJOR",
+      "component": "DefenseMatrix-IS4660_NovaTask:frontend/src/pages/TasksPage.jsx",
+      "project": "DefenseMatrix-IS4660_NovaTask",
+      "line": 1599,
+      "hash": "77d270951f8a067e3e45b1da7a5729dc",
+      "textRange": {
+        "startLine": 1599,
+        "endLine": 1599,
+        "startOffset": 21,
+        "endOffset": 26
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "A form label must be associated with a control.",
+      "effort": "5min",
+      "debt": "5min",
+      "tags": [
+        "accessibility",
+        "react"
+      ],
+      "creationDate": "2026-07-05T12:28:51+0000",
+      "updateDate": "2026-12-17T14:43:03+0000",
+      "type": "CODE_SMELL",
+      "organization": "defensematrix-is4660",
+      "codeVariants": [],
+      "cleanCodeAttribute": "LOGICAL",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "NovaTask",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "358e916b-443f-48af-9a5d-6118103e83b5",
+      "lastChangeSource": "ANALYSIS",
+      "producer": "SCANNER"
+    },
+    {
+      "key": "AaKEeAmHBoS4jjHNWYuj",
+      "rule": "javascript:S9383",
+      "severity": "MAJOR",
+      "component": "DefenseMatrix-IS4660_NovaTask:frontend/src/layouts/DashboardLayout.jsx",
+      "project": "DefenseMatrix-IS4660_NovaTask",
+      "line": 90,
+      "hash": "77ef1f2ad6c3676938ba5d14e5fbcf20",
+      "textRange": {
+        "startLine": 90,
+        "endLine": 90,
+        "startOffset": 4,
+        "endOffset": 25
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Promises must be awaited, end with a call to .catch, end with a call to .then with a rejection handler or be explicitly marked as ignored with the `void` operator.",
+      "effort": "5min",
+      "debt": "5min",
+      "tags": [
+        "async",
+        "es2017",
+        "promise",
+        "type-dependent"
+      ],
+      "creationDate": "2026-07-04T18:36:04+0000",
+      "updateDate": "2026-12-17T14:43:03+0000",
+      "type": "BUG",
+      "organization": "defensematrix-is4660",
+      "codeVariants": [],
+      "cleanCodeAttribute": "LOGICAL",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "NovaTask",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "35776d12-b900-4152-9c12-2adb184be6e0",
+      "lastChangeSource": "ANALYSIS",
+      "producer": "SCANNER"
+    },
+    {
+      "key": "AaKEeAmHBoS4jjHNWYuk",
+      "rule": "javascript:S9383",
+      "severity": "MAJOR",
+      "component": "DefenseMatrix-IS4660_NovaTask:frontend/src/layouts/DashboardLayout.jsx",
+      "project": "DefenseMatrix-IS4660_NovaTask",
+      "line": 397,
+      "hash": "22a6ae344ab374edcf6bf74fe5340883",
+      "textRange": {
+        "startLine": 397,
+        "endLine": 397,
+        "startOffset": 36,
+        "endOffset": 57
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Promises must be awaited, end with a call to .catch, end with a call to .then with a rejection handler or be explicitly marked as ignored with the `void` operator.",
+      "effort": "5min",
+      "debt": "5min",
+      "tags": [
+        "async",
+        "es2017",
+        "promise",
+        "type-dependent"
+      ],
+      "creationDate": "2026-07-04T18:36:04+0000",
+      "updateDate": "2026-12-17T14:43:03+0000",
+      "type": "BUG",
+      "organization": "defensematrix-is4660",
+      "codeVariants": [],
+      "cleanCodeAttribute": "LOGICAL",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "NovaTask",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "35776d12-b900-4152-9c12-2adb184be6e0",
+      "lastChangeSource": "ANALYSIS",
+      "producer": "SCANNER"
+    },
+    {
+      "key": "AaKEeAmHBoS4jjHNWYul",
+      "rule": "javascript:S6848",
+      "severity": "MAJOR",
+      "component": "DefenseMatrix-IS4660_NovaTask:frontend/src/layouts/DashboardLayout.jsx",
+      "project": "DefenseMatrix-IS4660_NovaTask",
+      "line": 414,
+      "hash": "b299207c995052dd9d9b6d8b9c78319d",
+      "textRange": {
+        "startLine": 414,
+        "endLine": 414,
+        "startOffset": 20,
+        "endOffset": 96
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Avoid non-native interactive elements. If using native HTML is not possible, add an appropriate role and support for tabbing, mouse, keyboard, and touch inputs to an interactive content element.",
+      "effort": "5min",
+      "debt": "5min",
+      "tags": [
+        "accessibility",
+        "react"
+      ],
+      "creationDate": "2026-07-04T18:36:04+0000",
+      "updateDate": "2026-12-17T14:43:03+0000",
+      "type": "CODE_SMELL",
+      "organization": "defensematrix-is4660",
+      "codeVariants": [],
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "cleanCodeAttributeCategory": "CONSISTENT",
+      "impacts": [
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "MEDIUM"
+        },
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "LOW"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "NovaTask",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "35776d12-b900-4152-9c12-2adb184be6e0",
+      "lastChangeSource": "ANALYSIS",
+      "producer": "SCANNER"
+    },
+    {
+      "key": "AaKEeAmHBoS4jjHNWYum",
+      "rule": "javascript:S9383",
+      "severity": "MAJOR",
+      "component": "DefenseMatrix-IS4660_NovaTask:frontend/src/layouts/DashboardLayout.jsx",
+      "project": "DefenseMatrix-IS4660_NovaTask",
+      "line": 432,
+      "hash": "77ef1f2ad6c3676938ba5d14e5fbcf20",
+      "textRange": {
+        "startLine": 432,
+        "endLine": 432,
+        "startOffset": 32,
+        "endOffset": 53
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Promises must be awaited, end with a call to .catch, end with a call to .then with a rejection handler or be explicitly marked as ignored with the `void` operator.",
+      "effort": "5min",
+      "debt": "5min",
+      "tags": [
+        "async",
+        "es2017",
+        "promise",
+        "type-dependent"
+      ],
+      "creationDate": "2026-07-04T18:36:04+0000",
+      "updateDate": "2026-12-17T14:43:03+0000",
+      "type": "BUG",
+      "organization": "defensematrix-is4660",
+      "codeVariants": [],
+      "cleanCodeAttribute": "LOGICAL",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "NovaTask",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "35776d12-b900-4152-9c12-2adb184be6e0",
+      "lastChangeSource": "ANALYSIS",
+      "producer": "SCANNER"
+    },
+    {
+      "key": "AaKEeAmHBoS4jjHNWYun",
+      "rule": "javascript:S6848",
+      "severity": "MAJOR",
+      "component": "DefenseMatrix-IS4660_NovaTask:frontend/src/layouts/DashboardLayout.jsx",
+      "project": "DefenseMatrix-IS4660_NovaTask",
+      "line": 450,
+      "hash": "d90c26198ff23a5c54f81269ceed5c01",
+      "textRange": {
+        "startLine": 450,
+        "endLine": 465,
+        "startOffset": 28,
+        "endOffset": 29
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Avoid non-native interactive elements. If using native HTML is not possible, add an appropriate role and support for tabbing, mouse, keyboard, and touch inputs to an interactive content element.",
+      "effort": "5min",
+      "debt": "5min",
+      "tags": [
+        "accessibility",
+        "react"
+      ],
+      "creationDate": "2026-07-04T18:36:04+0000",
+      "updateDate": "2026-12-17T14:43:03+0000",
+      "type": "CODE_SMELL",
+      "organization": "defensematrix-is4660",
+      "codeVariants": [],
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "cleanCodeAttributeCategory": "CONSISTENT",
+      "impacts": [
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "MEDIUM"
+        },
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "LOW"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "NovaTask",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "35776d12-b900-4152-9c12-2adb184be6e0",
+      "lastChangeSource": "ANALYSIS",
+      "producer": "SCANNER"
+    },
+    {
+      "key": "AaKEeAmHBoS4jjHNWYuo",
+      "rule": "javascript:S9383",
+      "severity": "MAJOR",
+      "component": "DefenseMatrix-IS4660_NovaTask:frontend/src/layouts/DashboardLayout.jsx",
+      "project": "DefenseMatrix-IS4660_NovaTask",
+      "line": 456,
+      "hash": "77ef1f2ad6c3676938ba5d14e5fbcf20",
+      "textRange": {
+        "startLine": 456,
+        "endLine": 456,
+        "startOffset": 36,
+        "endOffset": 57
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Promises must be awaited, end with a call to .catch, end with a call to .then with a rejection handler or be explicitly marked as ignored with the `void` operator.",
+      "effort": "5min",
+      "debt": "5min",
+      "tags": [
+        "async",
+        "es2017",
+        "promise",
+        "type-dependent"
+      ],
+      "creationDate": "2026-07-04T18:36:04+0000",
+      "updateDate": "2026-12-17T14:43:03+0000",
+      "type": "BUG",
+      "organization": "defensematrix-is4660",
+      "codeVariants": [],
+      "cleanCodeAttribute": "LOGICAL",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "NovaTask",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "35776d12-b900-4152-9c12-2adb184be6e0",
+      "lastChangeSource": "ANALYSIS",
+      "producer": "SCANNER"
+    },
+    {
+      "key": "AaKEeAmHBoS4jjHNWYup",
+      "rule": "javascript:S6848",
+      "severity": "MAJOR",
+      "component": "DefenseMatrix-IS4660_NovaTask:frontend/src/layouts/DashboardLayout.jsx",
+      "project": "DefenseMatrix-IS4660_NovaTask",
+      "line": 493,
+      "hash": "d90c26198ff23a5c54f81269ceed5c01",
+      "textRange": {
+        "startLine": 493,
+        "endLine": 496,
+        "startOffset": 12,
+        "endOffset": 13
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Avoid non-native interactive elements. If using native HTML is not possible, add an appropriate role and support for tabbing, mouse, keyboard, and touch inputs to an interactive content element.",
+      "effort": "5min",
+      "debt": "5min",
+      "tags": [
+        "accessibility",
+        "react"
+      ],
+      "creationDate": "2026-07-04T18:36:04+0000",
+      "updateDate": "2026-12-17T14:43:03+0000",
+      "type": "CODE_SMELL",
+      "organization": "defensematrix-is4660",
+      "codeVariants": [],
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "cleanCodeAttributeCategory": "CONSISTENT",
+      "impacts": [
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "MEDIUM"
+        },
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "LOW"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "NovaTask",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "35776d12-b900-4152-9c12-2adb184be6e0",
+      "lastChangeSource": "ANALYSIS",
+      "producer": "SCANNER"
+    },
+    {
+      "key": "AaKEeAmHBoS4jjHNWYuq",
+      "rule": "javascript:S6853",
+      "severity": "MAJOR",
+      "component": "DefenseMatrix-IS4660_NovaTask:frontend/src/layouts/DashboardLayout.jsx",
+      "project": "DefenseMatrix-IS4660_NovaTask",
+      "line": 573,
+      "hash": "0ad5c7f66ac56f2e3b4c66e74a1111d3",
+      "textRange": {
+        "startLine": 573,
+        "endLine": 573,
+        "startOffset": 19,
+        "endOffset": 24
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "A form label must be associated with a control.",
+      "effort": "5min",
+      "debt": "5min",
+      "tags": [
+        "accessibility",
+        "react"
+      ],
+      "creationDate": "2026-07-04T18:36:04+0000",
+      "updateDate": "2026-12-17T14:43:03+0000",
+      "type": "CODE_SMELL",
+      "organization": "defensematrix-is4660",
+      "codeVariants": [],
+      "cleanCodeAttribute": "LOGICAL",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "NovaTask",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "35776d12-b900-4152-9c12-2adb184be6e0",
+      "lastChangeSource": "ANALYSIS",
+      "producer": "SCANNER"
+    },
+    {
+      "key": "AaKEeAltBoS4jjHNWYuK",
+      "rule": "javascript:S6848",
+      "severity": "MAJOR",
+      "component": "DefenseMatrix-IS4660_NovaTask:frontend/src/pages/TasksPage.jsx",
+      "project": "DefenseMatrix-IS4660_NovaTask",
+      "line": 716,
+      "hash": "25bf88928e3b28e4d30ac8a6951a1aaf",
+      "textRange": {
+        "startLine": 716,
+        "endLine": 716,
+        "startOffset": 16,
+        "endOffset": 101
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Avoid non-native interactive elements. If using native HTML is not possible, add an appropriate role and support for tabbing, mouse, keyboard, and touch inputs to an interactive content element.",
+      "effort": "5min",
+      "debt": "5min",
+      "tags": [
+        "accessibility",
+        "react"
+      ],
+      "creationDate": "2026-07-04T18:36:04+0000",
+      "updateDate": "2026-12-17T14:43:03+0000",
+      "type": "CODE_SMELL",
+      "organization": "defensematrix-is4660",
+      "codeVariants": [],
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "cleanCodeAttributeCategory": "CONSISTENT",
+      "impacts": [
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "MEDIUM"
+        },
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "LOW"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "NovaTask",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "358e916b-443f-48af-9a5d-6118103e83b5",
+      "lastChangeSource": "ANALYSIS",
+      "producer": "SCANNER"
+    },
+    {
+      "key": "AaKEeAltBoS4jjHNWYuL",
+      "rule": "javascript:S6853",
+      "severity": "MAJOR",
+      "component": "DefenseMatrix-IS4660_NovaTask:frontend/src/pages/TasksPage.jsx",
+      "project": "DefenseMatrix-IS4660_NovaTask",
+      "line": 719,
+      "hash": "f621a29768383dc821f59ffab486e544",
+      "textRange": {
+        "startLine": 719,
+        "endLine": 719,
+        "startOffset": 21,
+        "endOffset": 26
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "A form label must be associated with a control.",
+      "effort": "5min",
+      "debt": "5min",
+      "tags": [
+        "accessibility",
+        "react"
+      ],
+      "creationDate": "2026-07-04T18:36:04+0000",
+      "updateDate": "2026-12-17T14:43:03+0000",
+      "type": "CODE_SMELL",
+      "organization": "defensematrix-is4660",
+      "codeVariants": [],
+      "cleanCodeAttribute": "LOGICAL",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "NovaTask",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "358e916b-443f-48af-9a5d-6118103e83b5",
+      "lastChangeSource": "ANALYSIS",
+      "producer": "SCANNER"
+    },
+    {
+      "key": "AaKEeAltBoS4jjHNWYuM",
+      "rule": "javascript:S6853",
+      "severity": "MAJOR",
+      "component": "DefenseMatrix-IS4660_NovaTask:frontend/src/pages/TasksPage.jsx",
+      "project": "DefenseMatrix-IS4660_NovaTask",
+      "line": 732,
+      "hash": "dff2b09ad750d3233e9febf7dd9454e2",
+      "textRange": {
+        "startLine": 732,
+        "endLine": 732,
+        "startOffset": 21,
+        "endOffset": 26
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "A form label must be associated with a control.",
+      "effort": "5min",
+      "debt": "5min",
+      "tags": [
+        "accessibility",
+        "react"
+      ],
+      "creationDate": "2026-07-04T18:36:04+0000",
+      "updateDate": "2026-12-17T14:43:03+0000",
+      "type": "CODE_SMELL",
+      "organization": "defensematrix-is4660",
+      "codeVariants": [],
+      "cleanCodeAttribute": "LOGICAL",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "NovaTask",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "358e916b-443f-48af-9a5d-6118103e83b5",
+      "lastChangeSource": "ANALYSIS",
+      "producer": "SCANNER"
+    },
+    {
+      "key": "AaKEeAltBoS4jjHNWYuN",
+      "rule": "javascript:S6853",
+      "severity": "MAJOR",
+      "component": "DefenseMatrix-IS4660_NovaTask:frontend/src/pages/TasksPage.jsx",
+      "project": "DefenseMatrix-IS4660_NovaTask",
+      "line": 748,
+      "hash": "10f91e69f43cffcf49cdaaba7dcba31b",
+      "textRange": {
+        "startLine": 748,
+        "endLine": 748,
+        "startOffset": 21,
+        "endOffset": 26
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "A form label must be associated with a control.",
+      "effort": "5min",
+      "debt": "5min",
+      "tags": [
+        "accessibility",
+        "react"
+      ],
+      "creationDate": "2026-07-04T18:36:04+0000",
+      "updateDate": "2026-12-17T14:43:03+0000",
+      "type": "CODE_SMELL",
+      "organization": "defensematrix-is4660",
+      "codeVariants": [],
+      "cleanCodeAttribute": "LOGICAL",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "NovaTask",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "358e916b-443f-48af-9a5d-6118103e83b5",
+      "lastChangeSource": "ANALYSIS",
+      "producer": "SCANNER"
+    },
+    {
+      "key": "AaKEeAltBoS4jjHNWYuO",
+      "rule": "javascript:S6853",
+      "severity": "MAJOR",
+      "component": "DefenseMatrix-IS4660_NovaTask:frontend/src/pages/TasksPage.jsx",
+      "project": "DefenseMatrix-IS4660_NovaTask",
+      "line": 762,
+      "hash": "190b5abee7c52fc4729f07ae611fe54b",
+      "textRange": {
+        "startLine": 762,
+        "endLine": 762,
+        "startOffset": 21,
+        "endOffset": 26
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "A form label must be associated with a control.",
+      "effort": "5min",
+      "debt": "5min",
+      "tags": [
+        "accessibility",
+        "react"
+      ],
+      "creationDate": "2026-07-04T18:36:04+0000",
+      "updateDate": "2026-12-17T14:43:03+0000",
+      "type": "CODE_SMELL",
+      "organization": "defensematrix-is4660",
+      "codeVariants": [],
+      "cleanCodeAttribute": "LOGICAL",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "NovaTask",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "358e916b-443f-48af-9a5d-6118103e83b5",
+      "lastChangeSource": "ANALYSIS",
+      "producer": "SCANNER"
+    },
+    {
+      "key": "AaKEeAltBoS4jjHNWYuP",
+      "rule": "javascript:S6848",
+      "severity": "MAJOR",
+      "component": "DefenseMatrix-IS4660_NovaTask:frontend/src/pages/TasksPage.jsx",
+      "project": "DefenseMatrix-IS4660_NovaTask",
+      "line": 810,
+      "hash": "8613981550c6fd282edd864ef22d3127",
+      "textRange": {
+        "startLine": 810,
+        "endLine": 810,
+        "startOffset": 16,
+        "endOffset": 99
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Avoid non-native interactive elements. If using native HTML is not possible, add an appropriate role and support for tabbing, mouse, keyboard, and touch inputs to an interactive content element.",
+      "effort": "5min",
+      "debt": "5min",
+      "tags": [
+        "accessibility",
+        "react"
+      ],
+      "creationDate": "2026-07-04T18:36:04+0000",
+      "updateDate": "2026-12-17T14:43:03+0000",
+      "type": "CODE_SMELL",
+      "organization": "defensematrix-is4660",
+      "codeVariants": [],
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "cleanCodeAttributeCategory": "CONSISTENT",
+      "impacts": [
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "MEDIUM"
+        },
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "LOW"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "NovaTask",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "358e916b-443f-48af-9a5d-6118103e83b5",
+      "lastChangeSource": "ANALYSIS",
+      "producer": "SCANNER"
+    },
+    {
+      "key": "AaKEeAlHBoS4jjHNWYtq",
+      "rule": "javascript:S7773",
+      "severity": "MINOR",
+      "component": "DefenseMatrix-IS4660_NovaTask:backend/controllers/voiceController.js",
+      "project": "DefenseMatrix-IS4660_NovaTask",
+      "line": 43,
+      "hash": "4b9dba4722d3693be1d3ad4f8d48a765",
+      "textRange": {
+        "startLine": 43,
+        "endLine": 43,
+        "startOffset": 9,
+        "endOffset": 14
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Prefer `Number.isNaN` over `isNaN`.",
+      "effort": "2min",
+      "debt": "2min",
+      "tags": [
+        "convention",
+        "editable-source",
+        "es2015"
+      ],
+      "creationDate": "2026-07-04T12:26:10+0000",
+      "updateDate": "2026-12-17T14:43:03+0000",
+      "type": "CODE_SMELL",
+      "organization": "defensematrix-is4660",
+      "codeVariants": [],
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "cleanCodeAttributeCategory": "CONSISTENT",
+      "impacts": [
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "MEDIUM"
+        },
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "LOW"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "NovaTask",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "4e786c4e-7db3-4625-9408-f1de1133c134",
+      "lastChangeSource": "ANALYSIS",
+      "producer": "SCANNER"
+    },
+    {
+      "key": "AaKEeAlQBoS4jjHNWYtx",
+      "rule": "javascript:S1313",
+      "severity": "MINOR",
+      "component": "DefenseMatrix-IS4660_NovaTask:backend/server.js",
+      "project": "DefenseMatrix-IS4660_NovaTask",
+      "line": 5,
+      "hash": "e2254dcce58c0ead3277af16351854de",
+      "textRange": {
+        "startLine": 5,
+        "endLine": 5,
+        "startOffset": 16,
+        "endOffset": 25
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Make sure using a hardcoded IP address 8.8.8.8 is safe here.",
+      "effort": "30min",
+      "debt": "30min",
+      "tags": [
+        "former-hotspot"
+      ],
+      "creationDate": "2026-07-04T12:26:10+0000",
+      "updateDate": "2026-12-17T14:43:03+0000",
+      "type": "CODE_SMELL",
+      "organization": "defensematrix-is4660",
+      "codeVariants": [],
+      "cleanCodeAttribute": "TRUSTWORTHY",
+      "cleanCodeAttributeCategory": "RESPONSIBLE",
+      "impacts": [
+        {
+          "softwareQuality": "SECURITY",
+          "severity": "LOW"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "NovaTask",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "35776d12-b900-4152-9c12-2adb184be6e0",
+      "lastChangeSource": "ANALYSIS",
+      "producer": "SCANNER"
+    },
+    {
+      "key": "AaKEeAlQBoS4jjHNWYty",
+      "rule": "javascript:S1313",
+      "severity": "MINOR",
+      "component": "DefenseMatrix-IS4660_NovaTask:backend/server.js",
+      "project": "DefenseMatrix-IS4660_NovaTask",
+      "line": 5,
+      "hash": "e2254dcce58c0ead3277af16351854de",
+      "textRange": {
+        "startLine": 5,
+        "endLine": 5,
+        "startOffset": 27,
+        "endOffset": 36
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Make sure using a hardcoded IP address 8.8.4.4 is safe here.",
+      "effort": "30min",
+      "debt": "30min",
+      "tags": [
+        "former-hotspot"
+      ],
+      "creationDate": "2026-07-04T12:26:10+0000",
+      "updateDate": "2026-12-17T14:43:03+0000",
+      "type": "CODE_SMELL",
+      "organization": "defensematrix-is4660",
+      "codeVariants": [],
+      "cleanCodeAttribute": "TRUSTWORTHY",
+      "cleanCodeAttributeCategory": "RESPONSIBLE",
+      "impacts": [
+        {
+          "softwareQuality": "SECURITY",
+          "severity": "LOW"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "NovaTask",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "35776d12-b900-4152-9c12-2adb184be6e0",
+      "lastChangeSource": "ANALYSIS",
+      "producer": "SCANNER"
+    },
+    {
+      "key": "AaKEeAjsBoS4jjHNWYth",
+      "rule": "javascript:S9383",
+      "severity": "MAJOR",
+      "component": "DefenseMatrix-IS4660_NovaTask:backend/utils/mockStore.js",
+      "project": "DefenseMatrix-IS4660_NovaTask",
+      "line": 312,
+      "hash": "907ff32016c8e95da3b470712b3407e2",
+      "textRange": {
+        "startLine": 312,
+        "endLine": 312,
+        "startOffset": 0,
+        "endOffset": 7
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Promises must be awaited, end with a call to .catch, end with a call to .then with a rejection handler or be explicitly marked as ignored with the `void` operator.",
+      "effort": "5min",
+      "debt": "5min",
+      "tags": [
+        "async",
+        "es2017",
+        "promise",
+        "type-dependent"
+      ],
+      "creationDate": "2026-07-04T12:26:10+0000",
+      "updateDate": "2026-12-17T14:43:03+0000",
+      "type": "BUG",
+      "organization": "defensematrix-is4660",
+      "codeVariants": [],
+      "cleanCodeAttribute": "LOGICAL",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "NovaTask",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "dfb2dfc5-90a7-4630-95e7-f204d44aca2b",
+      "lastChangeSource": "ANALYSIS",
+      "producer": "SCANNER"
+    },
+    {
+      "key": "AaKEeAl0BoS4jjHNWYuY",
+      "rule": "javascript:S8786",
+      "severity": "MAJOR",
+      "component": "DefenseMatrix-IS4660_NovaTask:frontend/src/components/EmailAuthModal.jsx",
+      "project": "DefenseMatrix-IS4660_NovaTask",
+      "line": 69,
+      "hash": "6d5a746f9717fa093e75a979a002ee4f",
+      "textRange": {
+        "startLine": 69,
+        "endLine": 69,
+        "startOffset": 18,
+        "endOffset": 46
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Simplify this regular expression to reduce its runtime, as it has super-linear performance due to backtracking.",
+      "effort": "20min",
+      "debt": "20min",
+      "tags": [
+        "performance",
+        "regex"
+      ],
+      "creationDate": "2026-07-04T12:26:10+0000",
+      "updateDate": "2026-12-17T14:43:03+0000",
+      "type": "CODE_SMELL",
+      "organization": "defensematrix-is4660",
+      "codeVariants": [],
+      "cleanCodeAttribute": "EFFICIENT",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "NovaTask",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "35776d12-b900-4152-9c12-2adb184be6e0",
+      "lastChangeSource": "ANALYSIS",
+      "producer": "SCANNER"
+    },
+    {
+      "key": "AaKEeAl0BoS4jjHNWYuZ",
+      "rule": "javascript:S9383",
+      "severity": "MAJOR",
+      "component": "DefenseMatrix-IS4660_NovaTask:frontend/src/components/EmailAuthModal.jsx",
+      "project": "DefenseMatrix-IS4660_NovaTask",
+      "line": 185,
+      "hash": "6dfa6c6d258142114a364301a752d870",
+      "textRange": {
+        "startLine": 185,
+        "endLine": 185,
+        "startOffset": 6,
+        "endOffset": 24
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Promises must be awaited, end with a call to .catch, end with a call to .then with a rejection handler or be explicitly marked as ignored with the `void` operator.",
+      "effort": "5min",
+      "debt": "5min",
+      "tags": [
+        "async",
+        "es2017",
+        "promise",
+        "type-dependent"
+      ],
+      "creationDate": "2026-07-04T12:26:10+0000",
+      "updateDate": "2026-12-17T14:43:03+0000",
+      "type": "BUG",
+      "organization": "defensematrix-is4660",
+      "codeVariants": [],
+      "cleanCodeAttribute": "LOGICAL",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "NovaTask",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "35776d12-b900-4152-9c12-2adb184be6e0",
+      "lastChangeSource": "ANALYSIS",
+      "producer": "SCANNER"
+    },
+    {
+      "key": "AaKEeAl0BoS4jjHNWYua",
+      "rule": "javascript:S6853",
+      "severity": "MAJOR",
+      "component": "DefenseMatrix-IS4660_NovaTask:frontend/src/components/EmailAuthModal.jsx",
+      "project": "DefenseMatrix-IS4660_NovaTask",
+      "line": 243,
+      "hash": "c1077d543c12896016ca71c598531940",
+      "textRange": {
+        "startLine": 243,
+        "endLine": 243,
+        "startOffset": 21,
+        "endOffset": 26
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "A form label must be associated with a control.",
+      "effort": "5min",
+      "debt": "5min",
+      "tags": [
+        "accessibility",
+        "react"
+      ],
+      "creationDate": "2026-07-04T12:26:10+0000",
+      "updateDate": "2026-12-17T14:43:03+0000",
+      "type": "CODE_SMELL",
+      "organization": "defensematrix-is4660",
+      "codeVariants": [],
+      "cleanCodeAttribute": "LOGICAL",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "NovaTask",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "35776d12-b900-4152-9c12-2adb184be6e0",
+      "lastChangeSource": "ANALYSIS",
+      "producer": "SCANNER"
+    },
+    {
+      "key": "AaKEeAl0BoS4jjHNWYub",
+      "rule": "javascript:S9379",
+      "severity": "MAJOR",
+      "component": "DefenseMatrix-IS4660_NovaTask:frontend/src/components/EmailAuthModal.jsx",
+      "project": "DefenseMatrix-IS4660_NovaTask",
+      "line": 255,
+      "hash": "00bff60b62300c6dfdf2b4fa594864cd",
+      "textRange": {
+        "startLine": 255,
+        "endLine": 255,
+        "startOffset": 22,
+        "endOffset": 31
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Remove this \"autoFocus\" attribute, as it can reduce usability and accessibility for users.",
+      "effort": "5min",
+      "debt": "5min",
+      "tags": [
+        "accessibility",
+        "react"
+      ],
+      "creationDate": "2026-07-04T12:26:10+0000",
+      "updateDate": "2026-12-17T14:43:03+0000",
+      "type": "CODE_SMELL",
+      "organization": "defensematrix-is4660",
+      "codeVariants": [],
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "cleanCodeAttributeCategory": "CONSISTENT",
+      "impacts": [
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "MEDIUM"
+        },
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "LOW"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "NovaTask",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "35776d12-b900-4152-9c12-2adb184be6e0",
+      "lastChangeSource": "ANALYSIS",
+      "producer": "SCANNER"
+    },
+    {
+      "key": "AaKEeAl0BoS4jjHNWYuc",
+      "rule": "javascript:S6853",
+      "severity": "MAJOR",
+      "component": "DefenseMatrix-IS4660_NovaTask:frontend/src/components/EmailAuthModal.jsx",
+      "project": "DefenseMatrix-IS4660_NovaTask",
+      "line": 298,
+      "hash": "c1077d543c12896016ca71c598531940",
+      "textRange": {
+        "startLine": 298,
+        "endLine": 298,
+        "startOffset": 23,
+        "endOffset": 28
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "A form label must be associated with a control.",
+      "effort": "5min",
+      "debt": "5min",
+      "tags": [
+        "accessibility",
+        "react"
+      ],
+      "creationDate": "2026-07-04T12:26:10+0000",
+      "updateDate": "2026-12-17T14:43:03+0000",
+      "type": "CODE_SMELL",
+      "organization": "defensematrix-is4660",
+      "codeVariants": [],
+      "cleanCodeAttribute": "LOGICAL",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "NovaTask",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "35776d12-b900-4152-9c12-2adb184be6e0",
+      "lastChangeSource": "ANALYSIS",
+      "producer": "SCANNER"
+    },
+    {
+      "key": "AaKEeAmCBoS4jjHNWYuh",
+      "rule": "javascript:S9383",
+      "severity": "MAJOR",
+      "component": "DefenseMatrix-IS4660_NovaTask:frontend/src/contexts/AuthContext.jsx",
+      "project": "DefenseMatrix-IS4660_NovaTask",
+      "line": 48,
+      "hash": "8d74a2d132cc092e8fa915ce949003ad",
+      "textRange": {
+        "startLine": 48,
+        "endLine": 48,
+        "startOffset": 4,
+        "endOffset": 19
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Promises must be awaited, end with a call to .catch, end with a call to .then with a rejection handler or be explicitly marked as ignored with the `void` operator.",
+      "effort": "5min",
+      "debt": "5min",
+      "tags": [
+        "async",
+        "es2017",
+        "promise",
+        "type-dependent"
+      ],
+      "creationDate": "2026-07-04T12:26:10+0000",
+      "updateDate": "2026-12-17T14:43:03+0000",
+      "type": "BUG",
+      "organization": "defensematrix-is4660",
+      "codeVariants": [],
+      "cleanCodeAttribute": "LOGICAL",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "NovaTask",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "dfb2dfc5-90a7-4630-95e7-f204d44aca2b",
+      "lastChangeSource": "ANALYSIS",
+      "producer": "SCANNER"
+    },
+    {
+      "key": "AaKEeAl_BoS4jjHNWYuf",
+      "rule": "jssecurity:S8475",
+      "severity": "MINOR",
+      "component": "DefenseMatrix-IS4660_NovaTask:frontend/src/contexts/ThemeContext.jsx",
+      "project": "DefenseMatrix-IS4660_NovaTask",
+      "line": 21,
+      "hash": "886800bde86a8205af393ffbf60e4646",
+      "textRange": {
+        "startLine": 21,
+        "endLine": 21,
+        "startOffset": 17,
+        "endOffset": 24
+      },
+      "flows": [
+        {
+          "locations": [
+            {
+              "component": "DefenseMatrix-IS4660_NovaTask:frontend/src/contexts/ThemeContext.jsx",
+              "textRange": {
+                "startLine": 21,
+                "endLine": 21,
+                "startOffset": 17,
+                "endOffset": 24
+              },
+              "msg": "Sink: this invocation is not safe; a malicious value can be used as argument"
+            },
+            {
+              "component": "DefenseMatrix-IS4660_NovaTask:frontend/src/contexts/ThemeContext.jsx",
+              "textRange": {
+                "startLine": 21,
+                "endLine": 21,
+                "startOffset": 34,
+                "endOffset": 39
+              },
+              "msg": "A malicious value was previously assigned to field ‘theme’"
+            },
+            {
+              "component": "DefenseMatrix-IS4660_NovaTask:frontend/src/contexts/ThemeContext.jsx",
+              "textRange": {
+                "startLine": 6,
+                "endLine": 6,
+                "startOffset": 9,
+                "endOffset": 14
+              },
+              "msg": "A malicious value can be assigned to field ‘theme’"
+            },
+            {
+              "component": "DefenseMatrix-IS4660_NovaTask:frontend/src/contexts/ThemeContext.jsx",
+              "textRange": {
+                "startLine": 6,
+                "endLine": 6,
+                "startOffset": 9,
+                "endOffset": 14
+              },
+              "msg": "A malicious value was previously assigned to field"
+            },
+            {
+              "component": "DefenseMatrix-IS4660_NovaTask:frontend/src/contexts/ThemeContext.jsx",
+              "textRange": {
+                "startLine": 6,
+                "endLine": 6,
+                "startOffset": 56,
+                "endOffset": 63
+              },
+              "msg": "Source: browser storage may contain malicious data written by a DOM-based attack"
+            }
+          ]
+        }
+      ],
+      "status": "OPEN",
+      "message": "Browser Storage Poisoning via unsanitized user input",
+      "effort": "20min",
+      "debt": "20min",
+      "tags": [
+        "cwe"
+      ],
+      "creationDate": "2026-07-04T12:26:10+0000",
+      "updateDate": "2026-12-17T14:43:03+0000",
+      "type": "VULNERABILITY",
+      "organization": "defensematrix-is4660",
+      "codeVariants": [],
+      "cleanCodeAttribute": "TRUSTWORTHY",
+      "cleanCodeAttributeCategory": "RESPONSIBLE",
+      "impacts": [
+        {
+          "softwareQuality": "SECURITY",
+          "severity": "HIGH"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "NovaTask",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "35776d12-b900-4152-9c12-2adb184be6e0",
+      "lastChangeSource": "ANALYSIS",
+      "producer": "SCANNER"
+    },
+    {
+      "key": "AaKEeAl_BoS4jjHNWYue",
+      "rule": "jssecurity:S8475",
+      "severity": "MINOR",
+      "component": "DefenseMatrix-IS4660_NovaTask:frontend/src/contexts/ThemeContext.jsx",
+      "project": "DefenseMatrix-IS4660_NovaTask",
+      "line": 31,
+      "hash": "b74daa76bb9ea152ea3a6ff27e241359",
+      "textRange": {
+        "startLine": 31,
+        "endLine": 31,
+        "startOffset": 17,
+        "endOffset": 24
+      },
+      "flows": [
+        {
+          "locations": [
+            {
+              "component": "DefenseMatrix-IS4660_NovaTask:frontend/src/contexts/ThemeContext.jsx",
+              "textRange": {
+                "startLine": 31,
+                "endLine": 31,
+                "startOffset": 17,
+                "endOffset": 24
+              },
+              "msg": "Sink: this invocation is not safe; a malicious value can be used as argument"
+            },
+            {
+              "component": "DefenseMatrix-IS4660_NovaTask:frontend/src/contexts/ThemeContext.jsx",
+              "textRange": {
+                "startLine": 31,
+                "endLine": 31,
+                "startOffset": 41,
+                "endOffset": 53
+              },
+              "msg": "A malicious value was previously assigned to field ‘highContrast’"
+            },
+            {
+              "component": "DefenseMatrix-IS4660_NovaTask:frontend/src/contexts/ThemeContext.jsx",
+              "textRange": {
+                "startLine": 7,
+                "endLine": 7,
+                "startOffset": 9,
+                "endOffset": 21
+              },
+              "msg": "A malicious value can be assigned to field ‘highContrast’"
+            },
+            {
+              "component": "DefenseMatrix-IS4660_NovaTask:frontend/src/contexts/ThemeContext.jsx",
+              "textRange": {
+                "startLine": 7,
+                "endLine": 7,
+                "startOffset": 9,
+                "endOffset": 21
+              },
+              "msg": "A malicious value was previously assigned to field"
+            },
+            {
+              "component": "DefenseMatrix-IS4660_NovaTask:frontend/src/contexts/AuthContext.jsx",
+              "textRange": {
+                "startLine": 20,
+                "endLine": 20,
+                "startOffset": 72,
+                "endOffset": 84
+              },
+              "msg": "Source: when this remote server gets compromised, this response will contain malicious data"
+            }
+          ]
+        }
+      ],
+      "status": "OPEN",
+      "message": "Browser Storage Poisoning via unsanitized user input",
+      "effort": "20min",
+      "debt": "20min",
+      "tags": [
+        "cwe"
+      ],
+      "creationDate": "2026-07-04T12:26:10+0000",
+      "updateDate": "2026-12-17T14:43:03+0000",
+      "type": "VULNERABILITY",
+      "organization": "defensematrix-is4660",
+      "codeVariants": [],
+      "cleanCodeAttribute": "TRUSTWORTHY",
+      "cleanCodeAttributeCategory": "RESPONSIBLE",
+      "impacts": [
+        {
+          "softwareQuality": "SECURITY",
+          "severity": "HIGH"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "NovaTask",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "dfb2dfc5-90a7-4630-95e7-f204d44aca2b",
+      "lastChangeSource": "ANALYSIS",
+      "producer": "SCANNER"
+    },
+    {
+      "key": "AaKEeAl_BoS4jjHNWYug",
+      "rule": "jssecurity:S8475",
+      "severity": "MINOR",
+      "component": "DefenseMatrix-IS4660_NovaTask:frontend/src/contexts/ThemeContext.jsx",
+      "project": "DefenseMatrix-IS4660_NovaTask",
+      "line": 41,
+      "hash": "7e7d5f3f160a16f43bf2d6d127122312",
+      "textRange": {
+        "startLine": 41,
+        "endLine": 41,
+        "startOffset": 17,
+        "endOffset": 24
+      },
+      "flows": [
+        {
+          "locations": [
+            {
+              "component": "DefenseMatrix-IS4660_NovaTask:frontend/src/contexts/ThemeContext.jsx",
+              "textRange": {
+                "startLine": 41,
+                "endLine": 41,
+                "startOffset": 17,
+                "endOffset": 24
+              },
+              "msg": "Sink: this invocation is not safe; a malicious value can be used as argument"
+            },
+            {
+              "component": "DefenseMatrix-IS4660_NovaTask:frontend/src/contexts/ThemeContext.jsx",
+              "textRange": {
+                "startLine": 41,
+                "endLine": 41,
+                "startOffset": 42,
+                "endOffset": 55
+              },
+              "msg": "A malicious value was previously assigned to field ‘reducedMotion’"
+            },
+            {
+              "component": "DefenseMatrix-IS4660_NovaTask:frontend/src/contexts/ThemeContext.jsx",
+              "textRange": {
+                "startLine": 8,
+                "endLine": 8,
+                "startOffset": 9,
+                "endOffset": 22
+              },
+              "msg": "A malicious value can be assigned to field ‘reducedMotion’"
+            },
+            {
+              "component": "DefenseMatrix-IS4660_NovaTask:frontend/src/contexts/ThemeContext.jsx",
+              "textRange": {
+                "startLine": 8,
+                "endLine": 8,
+                "startOffset": 9,
+                "endOffset": 22
+              },
+              "msg": "A malicious value was previously assigned to field"
+            },
+            {
+              "component": "DefenseMatrix-IS4660_NovaTask:frontend/src/contexts/AuthContext.jsx",
+              "textRange": {
+                "startLine": 21,
+                "endLine": 21,
+                "startOffset": 74,
+                "endOffset": 87
+              },
+              "msg": "Source: when this remote server gets compromised, this response will contain malicious data"
+            }
+          ]
+        }
+      ],
+      "status": "OPEN",
+      "message": "Browser Storage Poisoning via unsanitized user input",
+      "effort": "20min",
+      "debt": "20min",
+      "tags": [
+        "cwe"
+      ],
+      "creationDate": "2026-07-04T12:26:10+0000",
+      "updateDate": "2026-12-17T14:43:03+0000",
+      "type": "VULNERABILITY",
+      "organization": "defensematrix-is4660",
+      "codeVariants": [],
+      "cleanCodeAttribute": "TRUSTWORTHY",
+      "cleanCodeAttributeCategory": "RESPONSIBLE",
+      "impacts": [
+        {
+          "softwareQuality": "SECURITY",
+          "severity": "HIGH"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "NovaTask",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "dfb2dfc5-90a7-4630-95e7-f204d44aca2b",
+      "lastChangeSource": "ANALYSIS",
+      "producer": "SCANNER"
+    },
+    {
+      "key": "AaKEeAlYBoS4jjHNWYtz",
+      "rule": "javascript:S9383",
+      "severity": "MAJOR",
+      "component": "DefenseMatrix-IS4660_NovaTask:frontend/src/pages/DashboardPage.jsx",
+      "project": "DefenseMatrix-IS4660_NovaTask",
+      "line": 73,
+      "hash": "9f2352aaf7cda2c9d3a3a16429698374",
+      "textRange": {
+        "startLine": 73,
+        "endLine": 73,
+        "startOffset": 4,
+        "endOffset": 25
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Promises must be awaited, end with a call to .catch, end with a call to .then with a rejection handler or be explicitly marked as ignored with the `void` operator.",
+      "effort": "5min",
+      "debt": "5min",
+      "tags": [
+        "async",
+        "es2017",
+        "promise",
+        "type-dependent"
+      ],
+      "creationDate": "2026-07-04T12:26:10+0000",
+      "updateDate": "2026-12-17T14:43:03+0000",
+      "type": "BUG",
+      "organization": "defensematrix-is4660",
+      "codeVariants": [],
+      "cleanCodeAttribute": "LOGICAL",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "NovaTask",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "358e916b-443f-48af-9a5d-6118103e83b5",
+      "lastChangeSource": "ANALYSIS",
+      "producer": "SCANNER"
+    },
+    {
+      "key": "AaKEeAlYBoS4jjHNWYt0",
+      "rule": "javascript:S9383",
+      "severity": "MAJOR",
+      "component": "DefenseMatrix-IS4660_NovaTask:frontend/src/pages/DashboardPage.jsx",
+      "project": "DefenseMatrix-IS4660_NovaTask",
+      "line": 92,
+      "hash": "9f2352aaf7cda2c9d3a3a16429698374",
+      "textRange": {
+        "startLine": 92,
+        "endLine": 92,
+        "startOffset": 6,
+        "endOffset": 27
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Promises must be awaited, end with a call to .catch, end with a call to .then with a rejection handler or be explicitly marked as ignored with the `void` operator.",
+      "effort": "5min",
+      "debt": "5min",
+      "tags": [
+        "async",
+        "es2017",
+        "promise",
+        "type-dependent"
+      ],
+      "creationDate": "2026-07-04T12:26:10+0000",
+      "updateDate": "2026-12-17T14:43:03+0000",
+      "type": "BUG",
+      "organization": "defensematrix-is4660",
+      "codeVariants": [],
+      "cleanCodeAttribute": "LOGICAL",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "NovaTask",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "358e916b-443f-48af-9a5d-6118103e83b5",
+      "lastChangeSource": "ANALYSIS",
+      "producer": "SCANNER"
+    },
+    {
+      "key": "AaKEeAlYBoS4jjHNWYt1",
+      "rule": "javascript:S9383",
+      "severity": "MAJOR",
+      "component": "DefenseMatrix-IS4660_NovaTask:frontend/src/pages/DashboardPage.jsx",
+      "project": "DefenseMatrix-IS4660_NovaTask",
+      "line": 95,
+      "hash": "9f2352aaf7cda2c9d3a3a16429698374",
+      "textRange": {
+        "startLine": 95,
+        "endLine": 95,
+        "startOffset": 6,
+        "endOffset": 27
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Promises must be awaited, end with a call to .catch, end with a call to .then with a rejection handler or be explicitly marked as ignored with the `void` operator.",
+      "effort": "5min",
+      "debt": "5min",
+      "tags": [
+        "async",
+        "es2017",
+        "promise",
+        "type-dependent"
+      ],
+      "creationDate": "2026-07-04T12:26:10+0000",
+      "updateDate": "2026-12-17T14:43:03+0000",
+      "type": "BUG",
+      "organization": "defensematrix-is4660",
+      "codeVariants": [],
+      "cleanCodeAttribute": "LOGICAL",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "NovaTask",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "358e916b-443f-48af-9a5d-6118103e83b5",
+      "lastChangeSource": "ANALYSIS",
+      "producer": "SCANNER"
+    },
+    {
+      "key": "AaKEeAlYBoS4jjHNWYt2",
+      "rule": "javascript:S6848",
+      "severity": "MAJOR",
+      "component": "DefenseMatrix-IS4660_NovaTask:frontend/src/pages/DashboardPage.jsx",
+      "project": "DefenseMatrix-IS4660_NovaTask",
+      "line": 788,
+      "hash": "348f8a414d1b13e3b276cca331576a0c",
+      "textRange": {
+        "startLine": 788,
+        "endLine": 788,
+        "startOffset": 12,
+        "endOffset": 144
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Avoid non-native interactive elements. If using native HTML is not possible, add an appropriate role and support for tabbing, mouse, keyboard, and touch inputs to an interactive content element.",
+      "effort": "5min",
+      "debt": "5min",
+      "tags": [
+        "accessibility",
+        "react"
+      ],
+      "creationDate": "2026-07-04T12:26:10+0000",
+      "updateDate": "2026-12-17T14:43:03+0000",
+      "type": "CODE_SMELL",
+      "organization": "defensematrix-is4660",
+      "codeVariants": [],
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "cleanCodeAttributeCategory": "CONSISTENT",
+      "impacts": [
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "MEDIUM"
+        },
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "LOW"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "NovaTask",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "358e916b-443f-48af-9a5d-6118103e83b5",
+      "lastChangeSource": "ANALYSIS",
+      "producer": "SCANNER"
+    },
+    {
+      "key": "AaKEeAlYBoS4jjHNWYt3",
+      "rule": "javascript:S6848",
+      "severity": "MAJOR",
+      "component": "DefenseMatrix-IS4660_NovaTask:frontend/src/pages/DashboardPage.jsx",
+      "project": "DefenseMatrix-IS4660_NovaTask",
+      "line": 823,
+      "hash": "348f8a414d1b13e3b276cca331576a0c",
+      "textRange": {
+        "startLine": 823,
+        "endLine": 823,
+        "startOffset": 12,
+        "endOffset": 144
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Avoid non-native interactive elements. If using native HTML is not possible, add an appropriate role and support for tabbing, mouse, keyboard, and touch inputs to an interactive content element.",
+      "effort": "5min",
+      "debt": "5min",
+      "tags": [
+        "accessibility",
+        "react"
+      ],
+      "creationDate": "2026-07-04T12:26:10+0000",
+      "updateDate": "2026-12-17T14:43:03+0000",
+      "type": "CODE_SMELL",
+      "organization": "defensematrix-is4660",
+      "codeVariants": [],
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "cleanCodeAttributeCategory": "CONSISTENT",
+      "impacts": [
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "MEDIUM"
+        },
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "LOW"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "NovaTask",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "358e916b-443f-48af-9a5d-6118103e83b5",
+      "lastChangeSource": "ANALYSIS",
+      "producer": "SCANNER"
+    },
+    {
+      "key": "AaKEeAlfBoS4jjHNWYt9",
+      "rule": "javascript:S6848",
+      "severity": "MAJOR",
+      "component": "DefenseMatrix-IS4660_NovaTask:frontend/src/pages/LandingPage.jsx",
+      "project": "DefenseMatrix-IS4660_NovaTask",
+      "line": 84,
+      "hash": "ad8b3fd4856edbb3b3573f5c1ecbfd36",
+      "textRange": {
+        "startLine": 84,
+        "endLine": 84,
+        "startOffset": 8,
+        "endOffset": 96
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Avoid non-native interactive elements. If using native HTML is not possible, add an appropriate role and support for tabbing, mouse, keyboard, and touch inputs to an interactive content element.",
+      "effort": "5min",
+      "debt": "5min",
+      "tags": [
+        "accessibility",
+        "react"
+      ],
+      "creationDate": "2026-07-04T12:26:10+0000",
+      "updateDate": "2026-12-17T14:43:03+0000",
+      "type": "CODE_SMELL",
+      "organization": "defensematrix-is4660",
+      "codeVariants": [],
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "cleanCodeAttributeCategory": "CONSISTENT",
+      "impacts": [
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "MEDIUM"
+        },
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "LOW"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "NovaTask",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "35776d12-b900-4152-9c12-2adb184be6e0",
+      "lastChangeSource": "ANALYSIS",
+      "producer": "SCANNER"
+    },
+    {
+      "key": "AaKEeAlwBoS4jjHNWYuX",
+      "rule": "javascript:S6848",
+      "severity": "MAJOR",
+      "component": "DefenseMatrix-IS4660_NovaTask:frontend/src/pages/LoginPage.jsx",
+      "project": "DefenseMatrix-IS4660_NovaTask",
+      "line": 46,
+      "hash": "31df16a5d8d3231e05d28e21cbb0954b",
+      "textRange": {
+        "startLine": 46,
+        "endLine": 46,
+        "startOffset": 10,
+        "endOffset": 96
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Avoid non-native interactive elements. If using native HTML is not possible, add an appropriate role and support for tabbing, mouse, keyboard, and touch inputs to an interactive content element.",
+      "effort": "5min",
+      "debt": "5min",
+      "tags": [
+        "accessibility",
+        "react"
+      ],
+      "creationDate": "2026-07-04T12:26:10+0000",
+      "updateDate": "2026-12-17T14:43:03+0000",
+      "type": "CODE_SMELL",
+      "organization": "defensematrix-is4660",
+      "codeVariants": [],
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "cleanCodeAttributeCategory": "CONSISTENT",
+      "impacts": [
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "MEDIUM"
+        },
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "LOW"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "NovaTask",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "35776d12-b900-4152-9c12-2adb184be6e0",
+      "lastChangeSource": "ANALYSIS",
+      "producer": "SCANNER"
+    },
+    {
+      "key": "AaKEeAliBoS4jjHNWYt-",
+      "rule": "javascript:S9383",
+      "severity": "MAJOR",
+      "component": "DefenseMatrix-IS4660_NovaTask:frontend/src/pages/ProfilePage.jsx",
+      "project": "DefenseMatrix-IS4660_NovaTask",
+      "line": 51,
+      "hash": "eec4c1a42159565f75caea774f0c7371",
+      "textRange": {
+        "startLine": 51,
+        "endLine": 51,
+        "startOffset": 4,
+        "endOffset": 23
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Promises must be awaited, end with a call to .catch, end with a call to .then with a rejection handler or be explicitly marked as ignored with the `void` operator.",
+      "effort": "5min",
+      "debt": "5min",
+      "tags": [
+        "async",
+        "es2017",
+        "promise",
+        "type-dependent"
+      ],
+      "creationDate": "2026-07-04T12:26:10+0000",
+      "updateDate": "2026-12-17T14:43:03+0000",
+      "type": "BUG",
+      "organization": "defensematrix-is4660",
+      "codeVariants": [],
+      "cleanCodeAttribute": "LOGICAL",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "NovaTask",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "35776d12-b900-4152-9c12-2adb184be6e0",
+      "lastChangeSource": "ANALYSIS",
+      "producer": "SCANNER"
+    },
+    {
+      "key": "AaKEeAliBoS4jjHNWYt_",
+      "rule": "javascript:S9383",
+      "severity": "MAJOR",
+      "component": "DefenseMatrix-IS4660_NovaTask:frontend/src/pages/ProfilePage.jsx",
+      "project": "DefenseMatrix-IS4660_NovaTask",
+      "line": 64,
+      "hash": "eec4c1a42159565f75caea774f0c7371",
+      "textRange": {
+        "startLine": 64,
+        "endLine": 64,
+        "startOffset": 6,
+        "endOffset": 25
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Promises must be awaited, end with a call to .catch, end with a call to .then with a rejection handler or be explicitly marked as ignored with the `void` operator.",
+      "effort": "5min",
+      "debt": "5min",
+      "tags": [
+        "async",
+        "es2017",
+        "promise",
+        "type-dependent"
+      ],
+      "creationDate": "2026-07-04T12:26:10+0000",
+      "updateDate": "2026-12-17T14:43:03+0000",
+      "type": "BUG",
+      "organization": "defensematrix-is4660",
+      "codeVariants": [],
+      "cleanCodeAttribute": "LOGICAL",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "NovaTask",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "35776d12-b900-4152-9c12-2adb184be6e0",
+      "lastChangeSource": "ANALYSIS",
+      "producer": "SCANNER"
+    },
+    {
+      "key": "AaKEeAliBoS4jjHNWYuA",
+      "rule": "javascript:S6853",
+      "severity": "MAJOR",
+      "component": "DefenseMatrix-IS4660_NovaTask:frontend/src/pages/ProfilePage.jsx",
+      "project": "DefenseMatrix-IS4660_NovaTask",
+      "line": 146,
+      "hash": "765893207c5dc8fce47990ad3d17f0ed",
+      "textRange": {
+        "startLine": 146,
+        "endLine": 146,
+        "startOffset": 17,
+        "endOffset": 22
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "A form label must be associated with a control.",
+      "effort": "5min",
+      "debt": "5min",
+      "tags": [
+        "accessibility",
+        "react"
+      ],
+      "creationDate": "2026-07-04T12:26:10+0000",
+      "updateDate": "2026-12-17T14:43:03+0000",
+      "type": "CODE_SMELL",
+      "organization": "defensematrix-is4660",
+      "codeVariants": [],
+      "cleanCodeAttribute": "LOGICAL",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "NovaTask",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "35776d12-b900-4152-9c12-2adb184be6e0",
+      "lastChangeSource": "ANALYSIS",
+      "producer": "SCANNER"
+    },
+    {
+      "key": "AaKEeAliBoS4jjHNWYuB",
+      "rule": "javascript:S6853",
+      "severity": "MAJOR",
+      "component": "DefenseMatrix-IS4660_NovaTask:frontend/src/pages/ProfilePage.jsx",
+      "project": "DefenseMatrix-IS4660_NovaTask",
+      "line": 156,
+      "hash": "c88f508996647ed660b667b796410171",
+      "textRange": {
+        "startLine": 156,
+        "endLine": 156,
+        "startOffset": 17,
+        "endOffset": 22
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "A form label must be associated with a control.",
+      "effort": "5min",
+      "debt": "5min",
+      "tags": [
+        "accessibility",
+        "react"
+      ],
+      "creationDate": "2026-07-04T12:26:10+0000",
+      "updateDate": "2026-12-17T14:43:03+0000",
+      "type": "CODE_SMELL",
+      "organization": "defensematrix-is4660",
+      "codeVariants": [],
+      "cleanCodeAttribute": "LOGICAL",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "NovaTask",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "35776d12-b900-4152-9c12-2adb184be6e0",
+      "lastChangeSource": "ANALYSIS",
+      "producer": "SCANNER"
+    },
+    {
+      "key": "AaKEeAliBoS4jjHNWYuC",
+      "rule": "javascript:S6848",
+      "severity": "MAJOR",
+      "component": "DefenseMatrix-IS4660_NovaTask:frontend/src/pages/ProfilePage.jsx",
+      "project": "DefenseMatrix-IS4660_NovaTask",
+      "line": 227,
+      "hash": "7ccbedade2c83b5d09cd3d7c83058759",
+      "textRange": {
+        "startLine": 227,
+        "endLine": 227,
+        "startOffset": 20,
+        "endOffset": 96
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Avoid non-native interactive elements. If using native HTML is not possible, add an appropriate role and support for tabbing, mouse, keyboard, and touch inputs to an interactive content element.",
+      "effort": "5min",
+      "debt": "5min",
+      "tags": [
+        "accessibility",
+        "react"
+      ],
+      "creationDate": "2026-07-04T12:26:10+0000",
+      "updateDate": "2026-12-17T14:43:03+0000",
+      "type": "CODE_SMELL",
+      "organization": "defensematrix-is4660",
+      "codeVariants": [],
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "cleanCodeAttributeCategory": "CONSISTENT",
+      "impacts": [
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "MEDIUM"
+        },
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "LOW"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "NovaTask",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "35776d12-b900-4152-9c12-2adb184be6e0",
+      "lastChangeSource": "ANALYSIS",
+      "producer": "SCANNER"
+    },
+    {
+      "key": "AaKEeAlbBoS4jjHNWYt4",
+      "rule": "javascript:S6848",
+      "severity": "MAJOR",
+      "component": "DefenseMatrix-IS4660_NovaTask:frontend/src/pages/RegisterPage.jsx",
+      "project": "DefenseMatrix-IS4660_NovaTask",
+      "line": 65,
+      "hash": "31df16a5d8d3231e05d28e21cbb0954b",
+      "textRange": {
+        "startLine": 65,
+        "endLine": 65,
+        "startOffset": 10,
+        "endOffset": 96
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Avoid non-native interactive elements. If using native HTML is not possible, add an appropriate role and support for tabbing, mouse, keyboard, and touch inputs to an interactive content element.",
+      "effort": "5min",
+      "debt": "5min",
+      "tags": [
+        "accessibility",
+        "react"
+      ],
+      "creationDate": "2026-07-04T12:26:10+0000",
+      "updateDate": "2026-12-17T14:43:03+0000",
+      "type": "CODE_SMELL",
+      "organization": "defensematrix-is4660",
+      "codeVariants": [],
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "cleanCodeAttributeCategory": "CONSISTENT",
+      "impacts": [
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "MEDIUM"
+        },
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "LOW"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "NovaTask",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "35776d12-b900-4152-9c12-2adb184be6e0",
+      "lastChangeSource": "ANALYSIS",
+      "producer": "SCANNER"
+    },
+    {
+      "key": "AaKEeAlbBoS4jjHNWYt6",
+      "rule": "javascript:S6853",
+      "severity": "MAJOR",
+      "component": "DefenseMatrix-IS4660_NovaTask:frontend/src/pages/RegisterPage.jsx",
+      "project": "DefenseMatrix-IS4660_NovaTask",
+      "line": 126,
+      "hash": "f9bd4a9f605a5f6ef1b2b61593cc46fc",
+      "textRange": {
+        "startLine": 126,
+        "endLine": 126,
+        "startOffset": 17,
+        "endOffset": 22
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "A form label must be associated with a control.",
+      "effort": "5min",
+      "debt": "5min",
+      "tags": [
+        "accessibility",
+        "react"
+      ],
+      "creationDate": "2026-07-04T12:26:10+0000",
+      "updateDate": "2026-12-17T14:43:03+0000",
+      "type": "CODE_SMELL",
+      "organization": "defensematrix-is4660",
+      "codeVariants": [],
+      "cleanCodeAttribute": "LOGICAL",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "NovaTask",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "35776d12-b900-4152-9c12-2adb184be6e0",
+      "lastChangeSource": "ANALYSIS",
+      "producer": "SCANNER"
+    },
+    {
+      "key": "AaKEeAldBoS4jjHNWYt7",
+      "rule": "javascript:S7773",
+      "severity": "MINOR",
+      "component": "DefenseMatrix-IS4660_NovaTask:frontend/src/pages/SettingsPage.jsx",
+      "project": "DefenseMatrix-IS4660_NovaTask",
+      "line": 221,
+      "hash": "cb237b53347216aa604180244caccc39",
+      "textRange": {
+        "startLine": 221,
+        "endLine": 221,
+        "startOffset": 47,
+        "endOffset": 57
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Prefer `Number.parseFloat` over `parseFloat`.",
+      "effort": "2min",
+      "debt": "2min",
+      "tags": [
+        "convention",
+        "editable-source",
+        "es2015"
+      ],
+      "creationDate": "2026-07-04T12:26:10+0000",
+      "updateDate": "2026-12-17T14:43:03+0000",
+      "type": "CODE_SMELL",
+      "organization": "defensematrix-is4660",
+      "codeVariants": [],
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "cleanCodeAttributeCategory": "CONSISTENT",
+      "impacts": [
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "MEDIUM"
+        },
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "LOW"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "NovaTask",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "35776d12-b900-4152-9c12-2adb184be6e0",
+      "lastChangeSource": "ANALYSIS",
+      "producer": "SCANNER"
+    },
+    {
+      "key": "AaKEeAldBoS4jjHNWYt8",
+      "rule": "javascript:S7773",
+      "severity": "MINOR",
+      "component": "DefenseMatrix-IS4660_NovaTask:frontend/src/pages/SettingsPage.jsx",
+      "project": "DefenseMatrix-IS4660_NovaTask",
+      "line": 240,
+      "hash": "9cc9752dba960af64fb969379031a033",
+      "textRange": {
+        "startLine": 240,
+        "endLine": 240,
+        "startOffset": 47,
+        "endOffset": 57
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Prefer `Number.parseFloat` over `parseFloat`.",
+      "effort": "2min",
+      "debt": "2min",
+      "tags": [
+        "convention",
+        "editable-source",
+        "es2015"
+      ],
+      "creationDate": "2026-07-04T12:26:10+0000",
+      "updateDate": "2026-12-17T14:43:03+0000",
+      "type": "CODE_SMELL",
+      "organization": "defensematrix-is4660",
+      "codeVariants": [],
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "cleanCodeAttributeCategory": "CONSISTENT",
+      "impacts": [
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "MEDIUM"
+        },
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "LOW"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "NovaTask",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "35776d12-b900-4152-9c12-2adb184be6e0",
+      "lastChangeSource": "ANALYSIS",
+      "producer": "SCANNER"
+    },
+    {
+      "key": "AaKEeAltBoS4jjHNWYuE",
+      "rule": "javascript:S9383",
+      "severity": "MAJOR",
+      "component": "DefenseMatrix-IS4660_NovaTask:frontend/src/pages/TasksPage.jsx",
+      "project": "DefenseMatrix-IS4660_NovaTask",
+      "line": 200,
+      "hash": "2dd9d13e2e4a4705c9c433b8e92a6f34",
+      "textRange": {
+        "startLine": 200,
+        "endLine": 200,
+        "startOffset": 6,
+        "endOffset": 19
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Promises must be awaited, end with a call to .catch, end with a call to .then with a rejection handler or be explicitly marked as ignored with the `void` operator.",
+      "effort": "5min",
+      "debt": "5min",
+      "tags": [
+        "async",
+        "es2017",
+        "promise",
+        "type-dependent"
+      ],
+      "creationDate": "2026-07-04T12:26:10+0000",
+      "updateDate": "2026-12-17T14:43:03+0000",
+      "type": "BUG",
+      "organization": "defensematrix-is4660",
+      "codeVariants": [],
+      "cleanCodeAttribute": "LOGICAL",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "NovaTask",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "358e916b-443f-48af-9a5d-6118103e83b5",
+      "lastChangeSource": "ANALYSIS",
+      "producer": "SCANNER"
+    },
+    {
+      "key": "AaKEeAltBoS4jjHNWYuF",
+      "rule": "javascript:S9383",
+      "severity": "MAJOR",
+      "component": "DefenseMatrix-IS4660_NovaTask:frontend/src/pages/TasksPage.jsx",
+      "project": "DefenseMatrix-IS4660_NovaTask",
+      "line": 230,
+      "hash": "2dd9d13e2e4a4705c9c433b8e92a6f34",
+      "textRange": {
+        "startLine": 230,
+        "endLine": 230,
+        "startOffset": 6,
+        "endOffset": 19
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Promises must be awaited, end with a call to .catch, end with a call to .then with a rejection handler or be explicitly marked as ignored with the `void` operator.",
+      "effort": "5min",
+      "debt": "5min",
+      "tags": [
+        "async",
+        "es2017",
+        "promise",
+        "type-dependent"
+      ],
+      "creationDate": "2026-07-04T12:26:10+0000",
+      "updateDate": "2026-12-17T14:43:03+0000",
+      "type": "BUG",
+      "organization": "defensematrix-is4660",
+      "codeVariants": [],
+      "cleanCodeAttribute": "LOGICAL",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "NovaTask",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "358e916b-443f-48af-9a5d-6118103e83b5",
+      "lastChangeSource": "ANALYSIS",
+      "producer": "SCANNER"
+    },
+    {
+      "key": "AaKEeAltBoS4jjHNWYuG",
+      "rule": "javascript:S9383",
+      "severity": "MAJOR",
+      "component": "DefenseMatrix-IS4660_NovaTask:frontend/src/pages/TasksPage.jsx",
+      "project": "DefenseMatrix-IS4660_NovaTask",
+      "line": 233,
+      "hash": "2dd9d13e2e4a4705c9c433b8e92a6f34",
+      "textRange": {
+        "startLine": 233,
+        "endLine": 233,
+        "startOffset": 6,
+        "endOffset": 19
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Promises must be awaited, end with a call to .catch, end with a call to .then with a rejection handler or be explicitly marked as ignored with the `void` operator.",
+      "effort": "5min",
+      "debt": "5min",
+      "tags": [
+        "async",
+        "es2017",
+        "promise",
+        "type-dependent"
+      ],
+      "creationDate": "2026-07-04T12:26:10+0000",
+      "updateDate": "2026-12-17T14:43:03+0000",
+      "type": "BUG",
+      "organization": "defensematrix-is4660",
+      "codeVariants": [],
+      "cleanCodeAttribute": "LOGICAL",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "NovaTask",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "358e916b-443f-48af-9a5d-6118103e83b5",
+      "lastChangeSource": "ANALYSIS",
+      "producer": "SCANNER"
+    },
+    {
+      "key": "AaKEeAltBoS4jjHNWYuH",
+      "rule": "javascript:S9383",
+      "severity": "MAJOR",
+      "component": "DefenseMatrix-IS4660_NovaTask:frontend/src/pages/TasksPage.jsx",
+      "project": "DefenseMatrix-IS4660_NovaTask",
+      "line": 316,
+      "hash": "2dd9d13e2e4a4705c9c433b8e92a6f34",
+      "textRange": {
+        "startLine": 316,
+        "endLine": 316,
+        "startOffset": 6,
+        "endOffset": 19
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Promises must be awaited, end with a call to .catch, end with a call to .then with a rejection handler or be explicitly marked as ignored with the `void` operator.",
+      "effort": "5min",
+      "debt": "5min",
+      "tags": [
+        "async",
+        "es2017",
+        "promise",
+        "type-dependent"
+      ],
+      "creationDate": "2026-07-04T12:26:10+0000",
+      "updateDate": "2026-12-17T14:43:03+0000",
+      "type": "BUG",
+      "organization": "defensematrix-is4660",
+      "codeVariants": [],
+      "cleanCodeAttribute": "LOGICAL",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "NovaTask",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "358e916b-443f-48af-9a5d-6118103e83b5",
+      "lastChangeSource": "ANALYSIS",
+      "producer": "SCANNER"
+    },
+    {
+      "key": "AaKEeAltBoS4jjHNWYuI",
+      "rule": "javascript:S9383",
+      "severity": "MAJOR",
+      "component": "DefenseMatrix-IS4660_NovaTask:frontend/src/pages/TasksPage.jsx",
+      "project": "DefenseMatrix-IS4660_NovaTask",
+      "line": 332,
+      "hash": "2dd9d13e2e4a4705c9c433b8e92a6f34",
+      "textRange": {
+        "startLine": 332,
+        "endLine": 332,
+        "startOffset": 6,
+        "endOffset": 19
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Promises must be awaited, end with a call to .catch, end with a call to .then with a rejection handler or be explicitly marked as ignored with the `void` operator.",
+      "effort": "5min",
+      "debt": "5min",
+      "tags": [
+        "async",
+        "es2017",
+        "promise",
+        "type-dependent"
+      ],
+      "creationDate": "2026-07-04T12:26:10+0000",
+      "updateDate": "2026-12-17T14:43:03+0000",
+      "type": "BUG",
+      "organization": "defensematrix-is4660",
+      "codeVariants": [],
+      "cleanCodeAttribute": "LOGICAL",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "NovaTask",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "358e916b-443f-48af-9a5d-6118103e83b5",
+      "lastChangeSource": "ANALYSIS",
+      "producer": "SCANNER"
+    },
+    {
+      "key": "AaKEeAltBoS4jjHNWYuJ",
+      "rule": "javascript:S9383",
+      "severity": "MAJOR",
+      "component": "DefenseMatrix-IS4660_NovaTask:frontend/src/pages/TasksPage.jsx",
+      "project": "DefenseMatrix-IS4660_NovaTask",
+      "line": 370,
+      "hash": "2dd9d13e2e4a4705c9c433b8e92a6f34",
+      "textRange": {
+        "startLine": 370,
+        "endLine": 370,
+        "startOffset": 6,
+        "endOffset": 19
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Promises must be awaited, end with a call to .catch, end with a call to .then with a rejection handler or be explicitly marked as ignored with the `void` operator.",
+      "effort": "5min",
+      "debt": "5min",
+      "tags": [
+        "async",
+        "es2017",
+        "promise",
+        "type-dependent"
+      ],
+      "creationDate": "2026-07-04T12:26:10+0000",
+      "updateDate": "2026-12-17T14:43:03+0000",
+      "type": "BUG",
+      "organization": "defensematrix-is4660",
+      "codeVariants": [],
+      "cleanCodeAttribute": "LOGICAL",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "NovaTask",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "358e916b-443f-48af-9a5d-6118103e83b5",
+      "lastChangeSource": "ANALYSIS",
+      "producer": "SCANNER"
+    },
+    {
+      "key": "AaKEeAltBoS4jjHNWYuR",
+      "rule": "javascript:S6853",
+      "severity": "MAJOR",
+      "component": "DefenseMatrix-IS4660_NovaTask:frontend/src/pages/TasksPage.jsx",
+      "project": "DefenseMatrix-IS4660_NovaTask",
+      "line": 1509,
+      "hash": "0ca18b1c1ae656d1b9fbf928ec408d57",
+      "textRange": {
+        "startLine": 1509,
+        "endLine": 1509,
+        "startOffset": 19,
+        "endOffset": 24
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "A form label must be associated with a control.",
+      "effort": "5min",
+      "debt": "5min",
+      "tags": [
+        "accessibility",
+        "react"
+      ],
+      "creationDate": "2026-07-04T12:26:10+0000",
+      "updateDate": "2026-12-17T14:43:03+0000",
+      "type": "CODE_SMELL",
+      "organization": "defensematrix-is4660",
+      "codeVariants": [],
+      "cleanCodeAttribute": "LOGICAL",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "NovaTask",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "358e916b-443f-48af-9a5d-6118103e83b5",
+      "lastChangeSource": "ANALYSIS",
+      "producer": "SCANNER"
+    },
+    {
+      "key": "AaKEeAltBoS4jjHNWYuS",
+      "rule": "javascript:S6853",
+      "severity": "MAJOR",
+      "component": "DefenseMatrix-IS4660_NovaTask:frontend/src/pages/TasksPage.jsx",
+      "project": "DefenseMatrix-IS4660_NovaTask",
+      "line": 1520,
+      "hash": "0d6d7daf43b8384ba6d760ea17c3f379",
+      "textRange": {
+        "startLine": 1520,
+        "endLine": 1520,
+        "startOffset": 19,
+        "endOffset": 24
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "A form label must be associated with a control.",
+      "effort": "5min",
+      "debt": "5min",
+      "tags": [
+        "accessibility",
+        "react"
+      ],
+      "creationDate": "2026-07-04T12:26:10+0000",
+      "updateDate": "2026-12-17T14:43:03+0000",
+      "type": "CODE_SMELL",
+      "organization": "defensematrix-is4660",
+      "codeVariants": [],
+      "cleanCodeAttribute": "LOGICAL",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "NovaTask",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "358e916b-443f-48af-9a5d-6118103e83b5",
+      "lastChangeSource": "ANALYSIS",
+      "producer": "SCANNER"
+    },
+    {
+      "key": "AaKEeAltBoS4jjHNWYuT",
+      "rule": "javascript:S6853",
+      "severity": "MAJOR",
+      "component": "DefenseMatrix-IS4660_NovaTask:frontend/src/pages/TasksPage.jsx",
+      "project": "DefenseMatrix-IS4660_NovaTask",
+      "line": 1532,
+      "hash": "e2f2583a8935641a44ab56afc12c1a78",
+      "textRange": {
+        "startLine": 1532,
+        "endLine": 1532,
+        "startOffset": 21,
+        "endOffset": 26
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "A form label must be associated with a control.",
+      "effort": "5min",
+      "debt": "5min",
+      "tags": [
+        "accessibility",
+        "react"
+      ],
+      "creationDate": "2026-07-04T12:26:10+0000",
+      "updateDate": "2026-12-17T14:43:03+0000",
+      "type": "CODE_SMELL",
+      "organization": "defensematrix-is4660",
+      "codeVariants": [],
+      "cleanCodeAttribute": "LOGICAL",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "NovaTask",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "358e916b-443f-48af-9a5d-6118103e83b5",
+      "lastChangeSource": "ANALYSIS",
+      "producer": "SCANNER"
+    },
+    {
+      "key": "AaKEeAltBoS4jjHNWYuU",
+      "rule": "javascript:S6853",
+      "severity": "MAJOR",
+      "component": "DefenseMatrix-IS4660_NovaTask:frontend/src/pages/TasksPage.jsx",
+      "project": "DefenseMatrix-IS4660_NovaTask",
+      "line": 1545,
+      "hash": "f8c8d515e755d8b338ffd64099f8c873",
+      "textRange": {
+        "startLine": 1545,
+        "endLine": 1545,
+        "startOffset": 21,
+        "endOffset": 26
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "A form label must be associated with a control.",
+      "effort": "5min",
+      "debt": "5min",
+      "tags": [
+        "accessibility",
+        "react"
+      ],
+      "creationDate": "2026-07-04T12:26:10+0000",
+      "updateDate": "2026-12-17T14:43:03+0000",
+      "type": "CODE_SMELL",
+      "organization": "defensematrix-is4660",
+      "codeVariants": [],
+      "cleanCodeAttribute": "LOGICAL",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "NovaTask",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "358e916b-443f-48af-9a5d-6118103e83b5",
+      "lastChangeSource": "ANALYSIS",
+      "producer": "SCANNER"
+    }
+  ],
+  "components": [
+    {
+      "organization": "defensematrix-is4660",
+      "key": "DefenseMatrix-IS4660_NovaTask:frontend/src/pages/TasksPage.jsx",
+      "uuid": "AaKEeAYSBoS4jjHNWYtA",
+      "enabled": true,
+      "qualifier": "FIL",
+      "name": "TasksPage.jsx",
+      "longName": "frontend/src/pages/TasksPage.jsx",
+      "path": "frontend/src/pages/TasksPage.jsx"
+    },
+    {
+      "organization": "defensematrix-is4660",
+      "key": "DefenseMatrix-IS4660_NovaTask:frontend/src/pages/ProfilePage.jsx",
+      "uuid": "AaKEeAYSBoS4jjHNWYs_",
+      "enabled": true,
+      "qualifier": "FIL",
+      "name": "ProfilePage.jsx",
+      "longName": "frontend/src/pages/ProfilePage.jsx",
+      "path": "frontend/src/pages/ProfilePage.jsx"
+    },
+    {
+      "organization": "defensematrix-is4660",
+      "key": "DefenseMatrix-IS4660_NovaTask:backend/utils/mockStore.js",
+      "uuid": "AaKEeAYSBoS4jjHNWYsc",
+      "enabled": true,
+      "qualifier": "FIL",
+      "name": "mockStore.js",
+      "longName": "backend/utils/mockStore.js",
+      "path": "backend/utils/mockStore.js"
+    },
+    {
+      "organization": "defensematrix-is4660",
+      "key": "DefenseMatrix-IS4660_NovaTask:frontend/src/pages/LoginPage.jsx",
+      "uuid": "AaKEeAYSBoS4jjHNWYtB",
+      "enabled": true,
+      "qualifier": "FIL",
+      "name": "LoginPage.jsx",
+      "longName": "frontend/src/pages/LoginPage.jsx",
+      "path": "frontend/src/pages/LoginPage.jsx"
+    },
+    {
+      "organization": "defensematrix-is4660",
+      "key": "DefenseMatrix-IS4660_NovaTask:frontend/src/components/EmailAuthModal.jsx",
+      "uuid": "AaKEeAYSBoS4jjHNWYtH",
+      "enabled": true,
+      "qualifier": "FIL",
+      "name": "EmailAuthModal.jsx",
+      "longName": "frontend/src/components/EmailAuthModal.jsx",
+      "path": "frontend/src/components/EmailAuthModal.jsx"
+    },
+    {
+      "organization": "defensematrix-is4660",
+      "key": "DefenseMatrix-IS4660_NovaTask",
+      "uuid": "AaKEdLVTGEqqkGQoK3fT",
+      "enabled": true,
+      "qualifier": "TRK",
+      "name": "NovaTask",
+      "longName": "NovaTask"
+    },
+    {
+      "organization": "defensematrix-is4660",
+      "key": "DefenseMatrix-IS4660_NovaTask:frontend/src/pages/LandingPage.jsx",
+      "uuid": "AaKEeAYSBoS4jjHNWYs-",
+      "enabled": true,
+      "qualifier": "FIL",
+      "name": "LandingPage.jsx",
+      "longName": "frontend/src/pages/LandingPage.jsx",
+      "path": "frontend/src/pages/LandingPage.jsx"
+    },
+    {
+      "organization": "defensematrix-is4660",
+      "key": "DefenseMatrix-IS4660_NovaTask:backend/controllers/voiceController.js",
+      "uuid": "AaKEeAYSBoS4jjHNWYst",
+      "enabled": true,
+      "qualifier": "FIL",
+      "name": "voiceController.js",
+      "longName": "backend/controllers/voiceController.js",
+      "path": "backend/controllers/voiceController.js"
+    },
+    {
+      "organization": "defensematrix-is4660",
+      "key": "DefenseMatrix-IS4660_NovaTask:frontend/src/contexts/AuthContext.jsx",
+      "uuid": "AaKEeAYSBoS4jjHNWYtT",
+      "enabled": true,
+      "qualifier": "FIL",
+      "name": "AuthContext.jsx",
+      "longName": "frontend/src/contexts/AuthContext.jsx",
+      "path": "frontend/src/contexts/AuthContext.jsx"
+    },
+    {
+      "organization": "defensematrix-is4660",
+      "key": "DefenseMatrix-IS4660_NovaTask:frontend/src/contexts/ThemeContext.jsx",
+      "uuid": "AaKEeAYSBoS4jjHNWYtS",
+      "enabled": true,
+      "qualifier": "FIL",
+      "name": "ThemeContext.jsx",
+      "longName": "frontend/src/contexts/ThemeContext.jsx",
+      "path": "frontend/src/contexts/ThemeContext.jsx"
+    },
+    {
+      "organization": "defensematrix-is4660",
+      "key": "DefenseMatrix-IS4660_NovaTask:backend/server.js",
+      "uuid": "AaKEeAYSBoS4jjHNWYs1",
+      "enabled": true,
+      "qualifier": "FIL",
+      "name": "server.js",
+      "longName": "backend/server.js",
+      "path": "backend/server.js"
+    },
+    {
+      "organization": "defensematrix-is4660",
+      "key": "DefenseMatrix-IS4660_NovaTask:frontend/src/pages/RegisterPage.jsx",
+      "uuid": "AaKEeAYSBoS4jjHNWYs8",
+      "enabled": true,
+      "qualifier": "FIL",
+      "name": "RegisterPage.jsx",
+      "longName": "frontend/src/pages/RegisterPage.jsx",
+      "path": "frontend/src/pages/RegisterPage.jsx"
+    },
+    {
+      "organization": "defensematrix-is4660",
+      "key": "DefenseMatrix-IS4660_NovaTask:frontend/src/pages/DashboardPage.jsx",
+      "uuid": "AaKEeAYSBoS4jjHNWYs7",
+      "enabled": true,
+      "qualifier": "FIL",
+      "name": "DashboardPage.jsx",
+      "longName": "frontend/src/pages/DashboardPage.jsx",
+      "path": "frontend/src/pages/DashboardPage.jsx"
+    },
+    {
+      "organization": "defensematrix-is4660",
+      "key": "DefenseMatrix-IS4660_NovaTask:frontend/src/layouts/DashboardLayout.jsx",
+      "uuid": "AaKEeAYSBoS4jjHNWYtX",
+      "enabled": true,
+      "qualifier": "FIL",
+      "name": "DashboardLayout.jsx",
+      "longName": "frontend/src/layouts/DashboardLayout.jsx",
+      "path": "frontend/src/layouts/DashboardLayout.jsx"
+    },
+    {
+      "organization": "defensematrix-is4660",
+      "key": "DefenseMatrix-IS4660_NovaTask:backend/tests/auth.test.js",
+      "uuid": "AaKEeAYSBoS4jjHNWYsz",
+      "enabled": true,
+      "qualifier": "UTS",
+      "name": "auth.test.js",
+      "longName": "backend/tests/auth.test.js",
+      "path": "backend/tests/auth.test.js"
+    },
+    {
+      "organization": "defensematrix-is4660",
+      "key": "DefenseMatrix-IS4660_NovaTask:frontend/src/pages/SettingsPage.jsx",
+      "uuid": "AaKEeAYSBoS4jjHNWYs9",
+      "enabled": true,
+      "qualifier": "FIL",
+      "name": "SettingsPage.jsx",
+      "longName": "frontend/src/pages/SettingsPage.jsx",
+      "path": "frontend/src/pages/SettingsPage.jsx"
+    }
+  ],
+  "organizations": [
+    {
+      "key": "defensematrix-is4660",
+      "name": "DefenseMatrix-IS4660"
+    }
+  ],
+  "rules": [
+    {
+      "key": "javascript:S9379",
+      "name": "DOM elements should not use the \"autofocus\" attribute",
+      "lang": "js",
+      "status": "READY",
+      "langName": "JavaScript"
+    },
+    {
+      "key": "jssecurity:S8475",
+      "name": "Browser storage should not be poisoned",
+      "lang": "js",
+      "status": "READY",
+      "langName": "JavaScript"
+    },
+    {
+      "key": "javascript:S8786",
+      "name": "Regular expressions should not cause non-linear backtracking",
+      "lang": "js",
+      "status": "READY",
+      "langName": "JavaScript"
+    },
+    {
+      "key": "javascript:S6848",
+      "name": "Non-interactive DOM elements should not have an interactive handler",
+      "lang": "js",
+      "status": "READY",
+      "langName": "JavaScript"
+    },
+    {
+      "key": "javascript:S7773",
+      "name": "Number static methods and properties should be preferred over global equivalents",
+      "lang": "js",
+      "status": "READY",
+      "langName": "JavaScript"
+    },
+    {
+      "key": "javascript:S6853",
+      "name": "Label elements should have a text label and an associated control",
+      "lang": "js",
+      "status": "READY",
+      "langName": "JavaScript"
+    },
+    {
+      "key": "javascript:S1313",
+      "name": "IP addresses should not be hardcoded",
+      "lang": "js",
+      "status": "READY",
+      "langName": "JavaScript"
+    },
+    {
+      "key": "javascript:S9383",
+      "name": "Promises should not be left unhandled",
+      "lang": "js",
+      "status": "READY",
+      "langName": "JavaScript"
+    },
+    {
+      "key": "javascript:S2187",
+      "name": "Test files should contain at least one test case",
+      "lang": "js",
+      "status": "READY",
+      "langName": "JavaScript"
+    }
+  ],
+  "facets": []
+}
